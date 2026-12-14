@@ -40,8 +40,8 @@ A new folder with any name, such as `ru`, also works this way.
 ## Updating the mod
 
 Updating the mod replaces this folder. Keep a copy of your files, and send them to us as a
-[pull request](https://github.com/haryeongseo-mod/hrs_mod_lua/pulls) so the next release includes them.
-If a pull request is not an option, attach the CSV files to an [issue](https://github.com/haryeongseo-mod/hrs_mod_lua/issues).
+[pull request](https://github.com/haryeongseo-mod/HaRyeongSeoEnhanced/pulls) so the next release includes them.
+If a pull request is not an option, attach the CSV files to an [issue](https://github.com/haryeongseo-mod/HaRyeongSeoEnhanced/issues).
 
 For maintainers: after changing `StringTable.csv` or the story scripts, run `python -X utf8 tools/locale_sync.py`
 to add new lines to every language. Existing translations are kept.
