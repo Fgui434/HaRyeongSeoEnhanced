@@ -9359,8 +9359,10 @@ Story/D_HRS_TH_BICHEON_0731_3,,"그냥, 그 땅에 그걸 묻어다오.
 Story/D_HRS_TH_BICHEON_0731_4,,……알겠어.
 Story/T_HRS_END_MEMORY_1,,"그렇게 괴롭힘을 당하면서도,
 계속 강호에 남아 있고 싶은 건가."
-Story/T_HRS_END_MEMORY_2,,널 얽매고 있는 건 대체 뭐야?
-Story/T_HRS_END_MEMORY_3,,무엇이 네게 그런 의지를 갖게 하는 거야?
+Story/T_HRS_END_MEMORY_2,,"널 얽매고 있는 건 대체 뭐야?
+무엇이 널 그런 의지를 갖게 하는 거야?"
+Story/T_HRS_END_MEMORY_3,,"나처럼, 운명이라는 사슬에 얽매여 있지도 않은데.
+왜 그렇게 처절하게 매달리는 거야?"
 Story/D_HRS_END_REWARD,,"그래, 뭐든 하나 들어줄게. 따라와봐."
 Story/N_HRS_END_WISH,,"당신은 지금이 소원을 말해야 하는 때인가 생각했지만,
 섣불리 입이 떨어지지 않았다."
@@ -9399,8 +9401,18 @@ CombatTalking/HRS_FINAL_ROUND2_2,,정말로 그렇게 생각해?
 CombatTalking/HRS_FINAL_ROUND2_3,,……?
 CombatTalking/HRS_FINAL_THROW2_1,,"제길, 아예 안 맞잖아!!"
 CombatTalking/HRS_FINAL_THROW2_2,,뭔가 잊고 있는 거 아니야?
-CombatTalking/HRS_FINAL_THROW4_1,,……
-CombatTalking/HRS_FINAL_THROW4_2,,"그래, 이까짓것!! 내가 이딴 것 따위!!! 못 맞출거 같냐!!"
+CombatTalking/HRS_FINAL_THROW3_1,,……
+CombatTalking/HRS_FINAL_THROW3_2,,"아냐. 뭔가…… 이게 아니야.
+난 알고 있어."
+CombatTalking/HRS_FINAL_THROW4_1,,"보이지 않는다고 해서, 그래서?
+결국은 너도 그곳에 있고, 나는 이곳에 있지."
+CombatTalking/HRS_FINAL_THROW4_2,,"그래, 나는 너와의 꿈을,
+너는 나와의 꿈을 꾸는 거야."
+CombatTalking/HRS_FINAL_THROW4_3,,"……생각을 뒤집고 나의 신념을,
+나를 이루는 것을 알면."
+CombatTalking/HRS_FINAL_THROW4_4,,우리의 길은 우리가 이끄니.
+CombatTalking/HRS_FINAL_THROW4_5,,"이 길이 나의 길임을 아니,
+가는 길에 두려울 것은 없다."
 CombatTalking/HRS_FINAL_AWAKEN,,"기능, 《아행아도》 각성"
 CombatSkill/Name/HRS_FINAL_DARKNESS,,암영암투
 CombatSkill/Desc/HRS_FINAL_DARKNESS,,상대는 보이지 않는다. 모든 공격의 명중률이 0이 된다.
@@ -21690,6 +21702,7 @@ Story/T_HRS_TH_RECALL_09,,"그저 동굴 속에서 먼지 쌓인 책만 읽을 �
 그 속의 이야기만이 나의 친구가 되었었지."
 Story/T_HRS_TH_RECALL_10,,"너무나 아름다워. 이런 곳이, 이 세상에 얼마나 더 있는 걸까."
 Story/T_HRS_TH_RECALL_11,,"이토록 아름다운 풍경에서, 그저 아무 생각 없이 논다라."
+Story/D_HRS_TH_RECALL_11B,,"후후, 일 년 전의 난 상상도 못 할 광경이네."
 Story/T_HRS_TH_RECALL_12,,"그 책 속에서 본 풍경과 이야기들은, 평생 나와 아무런 인연이 없을 줄 알았어."
 Story/T_HRS_TH_RECALL_13,,"하지만 너는, 항상 나에게 새로운 인연들을 만들어 주었고,
 이 세상에 얼마나 아름다운 것들이 많은지 깨닫게 해 주었지."
@@ -21717,11 +21730,18 @@ Story/N_HRS_TH_RECALL_25,,"하늘의 힘을 빌려 꽃은 말했습니다.
 Story/N_HRS_TH_RECALL_26,,"그대 덕분에 했던 이 모든 여행길이
 제 꽃잎 따위보다 훨씬 아름다운 것들이었으니,
 제가 얼마나 감사하더라도 모자랄 것입니다."
-Story/N_HRS_TH_RECALL_27,,"그리고 꽃은 하늘에게 조 모를 살려 달라고 간청하니,
-하늘이 이를 어여삐 여겨 조 모를 살려 주었다."
+Story/N_HRS_TH_RECALL_27,,"시들어야만 하는 것은 여름의 꽃이나,
+그대는 그 꽃을 끌고 이곳까지 왔으니.
+그대야말로 이 꽃잎을 불태워서라도 빛나야만 하는 불꽃.
+길을 인도하는 나비."
+Story/N_HRS_TH_RECALL_27B,,"그러니 하늘이시여, 이자의 운명을 다시 이끌어 주세요."
 Story/T_HRS_TH_RECALL_28,,"너 덕분에…… 너라는 인연 덕분에.
-이 짧은 기간에, 얼마나 많은 이야기들을
+이 짧은 기간에, 얼마나 많은 이야기들을,
 내 속에 그릴 수 있었던 걸까."
+Story/T_HRS_TH_RECALL_28B,,"그 모든 이야기는 나의 추억이 되었고
+너와의 기억은 어쩔 수 없는 내 짧은 삶의 조각이 되어 버렸지.
+하지만, 더는 안 돼. 내가 너의 조각이 되기 전에,
+이 모든 이야기에는 종지부가 필요하지."
 CombatSkill/Name/HRS_Y4_SURA_H,,하령서
 CombatSkill/Desc/HRS_Y4_SURA_H,,하령서《동혼사》: 매 회합 상대에게 중간 정도의 마비 축적 피해를 입힌다.
 Story/D_HRS_Y2M5_001_SF,,"아활, 있어?"
