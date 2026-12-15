@@ -17708,6 +17708,12 @@ CombatSkill/Name/HRS_Y3M_Mupyo,,무표
 CombatSkill/Desc/HRS_Y3M_Mupyo,,무표: 두 턴에 한 번 적에게 중간 정도의 피해를 준다.
 CombatSkill/Name/HRS_WulingPoison_7,,무령교독술Lv7
 CombatSkill/Desc/HRS_WulingPoison_7,,"무령교독술Lv7: 독, 마비 축적치 17% 상승."
+CombatSkill/Name/HRS_WulingPoison_4,,무령교독술Lv4
+CombatSkill/Desc/HRS_WulingPoison_4,,"무령교독술Lv4: 독, 마비 축적치 10% 상승."
+CombatSkill/Name/HRS_WulingDart_5,,무령교암기Lv5
+CombatSkill/Desc/HRS_WulingDart_5,,"무령교암기Lv5: 암기 명중률 8% 증가, 암기 피해 8% 증가, 암기 주사위 4개 추가."
+CombatSkill/Name/HRS_WulingPoison_5,,무령교독술Lv5
+CombatSkill/Desc/HRS_WulingPoison_5,,"무령교독술Lv5: 독, 마비 축적치 12% 상승."
 CombatSkill/Name/HRS_WulingDart_7,,무령교암기Lv7
 CombatSkill/Desc/HRS_WulingDart_7,,"무령교암기Lv7: 암기 명중률 12% 증가, 암기 피해 12% 증가, 암기 주사위 6개 추가."
 CombatSkill/Name/HRS_Y3M_Yosa,,요사환상
@@ -20818,30 +20824,10 @@ Story/D_HRS_Y4S_SEO_013,,……안다. 천을 다오.
 Story/D_HRS_Y4S_SEO_014,,"령아야, 네 사형 곁에 있지 않고 어찌 이리로 왔느냐."
 Story/D_HRS_Y4S_SEO_015,,"염려 마시오. 그래도 서가의 아이이니 내 손으로 다치게 하지는 않소.
 그대야말로 제 몸부터 살피시오. 서 있는 것조차 용한 꼴이 아니오."
-Story/D_HRS_Y4S_SEO_016,,"강호에 이런저런 소문이 분분하던데요.
-남궁세가 어르신께서 저 사람을 두고 뭐라고 하셨더라……"
-Story/D_HRS_Y4S_SEO_017,,"「덕은 얇은데 자리는 높고, 지혜는 작은데 꾀하는 일은 크며,
-힘은 약한데 짊어진 짐은 무거우니, 화를 면하는 자가 드물다」였던가요.
-남계는 어떻게 생각해요?"
-Story/D_HRS_Y4S_SEO_018,,"……현주(縣主) 대인.
-아무리 이상하게 생겨도 그렇지,
-한 무림맹의 대표인 사람을 얕보시는 건 좀……"
-Story/D_HRS_Y4S_SEO_019,,"네 말에 동의한다, 방독약."
-Story/D_HRS_Y4S_SEO_020,,"남계…… 네가 어찌 다시 돌아왔느냐.
-서랑을 두고 떠난 사람이."
-Story/D_HRS_Y4S_SEO_021,,"령아야, 이제 그만하거라. 날마다 곡기를 끊고 죽겠다 하더니,
-이번에는 또 무엇을 하려는 것이냐. 서랑께서도 들어주실 수 없다 하셨고,
-상관 대인께서도 당문은 멸문을 면할 수 없다 하시지 않았느냐. 이리 오너라."
-Story/D_HRS_Y4S_SEO_022,,"방독약, 손을 놔라. 그녀를 놓아줘."
-Story/D_HRS_Y4S_SEO_023,,이 아이를 죽게 두라는 말이냐?
-Story/D_HRS_Y4S_SEO_024,,"{size=24}당묵령, 방독약은 한 가지 틀린 말을 했다.{/size}"
-Story/D_HRS_Y4S_SEO_025,,"{size=24}……애썼어도 이루지 못했다면, 세상은 애쓰지 않은 것과 똑같이 본다.
-그 차이를 헤아려 주는 이는 없더구나.{/size}"
+Story/D_HRS_Y4S_SEO_021,,이따가 원하는 대로 해. 지금은 가만히 있고.
 Story/D_HRS_Y4S_SEO_026,,……
-Story/D_HRS_Y4S_SEO_027,,"령아야…… 너는 끝내 우리와 한 식구가 아니었구나.
-어찌하여 우리 사이에 들어왔느냐. 나는, 나는 너를 아끼려고 애썼거늘."
-Story/D_HRS_Y4S_SEO_028,,"령아야, 정말로 가고 싶은 것이냐? 나는 네가 그저 낯을 가릴 뿐이라 여겼는데,
-정말 그토록 정이 없었느냐?"
+Story/D_HRS_Y4S_SEO_027,,……
+Story/D_HRS_Y4S_SEO_028,,"그래, 너도 제 갈 길을 가라."
 Story/D_HRS_Y4S_VISIT_001,,"서랑, 벌써 끝나셨습니까?"
 Story/D_HRS_Y4S_VISIT_002,,독약.
 Story/D_HRS_Y4S_VISIT_003,,"다들 서랑이 혼자 산에 오르셨다고 안절부절못해서,
