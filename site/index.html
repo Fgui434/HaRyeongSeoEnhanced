@@ -717,7 +717,8 @@ fetch("https://api.github.com/repos/" + REPO + "/releases/latest", { headers: { 
     let lift = 0, tilt = 0;
     if (s.state !== "pout") { const k = Math.sin(s.t * (s.state === "hurry" ? 16 : s.state === "laugh" ? 11 : 9)); lift = Math.abs(k) * 5; tilt = k * 2.5; }
     else if (s.timer > 1.4) tilt = Math.sin(s.timer * 40) * 4;
-    yh.style.transform = `translate(${s.x}px, ${-lift}px) rotate(${tilt}deg)`;
+    // 그림은 왼쪽을 보고 있으니 오른쪽으로 걸을 때만 좌우를 뒤집는다
+    yh.style.transform = `translate(${s.x}px, ${-lift}px) rotate(${tilt}deg)${s.dir > 0 ? " scaleX(-1)" : ""}`;
 
     const b = s.b;
     if (b) {
@@ -736,7 +737,8 @@ fetch("https://api.github.com/repos/" + REPO + "/releases/latest", { headers: { 
       } else { b.x -= s.dir * 120 * dt; b.y -= 70 * dt; }
       if (b.x < -60 || b.x > innerWidth + 60 || b.y < -60) { s.b = null; bf.hidden = true; }
       else {
-        bf.style.transform = `translate(${b.x - 18}px, ${b.y - 15}px)`;
+        // 나비 그림은 왼쪽을 보고 있고, 나비는 하령서와 반대쪽으로 날아오니 하령서가 왼쪽으로 걸을 때 뒤집는다
+        bf.style.transform = `translate(${b.x - 18}px, ${b.y - 15}px)${s.dir < 0 ? " scaleX(-1)" : ""}`;
         const f = Math.floor(b.t * 9) % 2;
         if (f !== b.f) { b.f = f; bf.src = wing[f]; }
       }
