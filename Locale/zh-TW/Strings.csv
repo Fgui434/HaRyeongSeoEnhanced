@@ -2759,6 +2759,7 @@ PlayerTalent/Desc/825001,,"[결투] 축기가 3 이상일 때, 암기가 산혼�
 Character/special901,,능조
 CombatCharacter/Name/special901,,능조
 Character/special902,,능소
+CombatCharacter/Name/special902,,능소
 CharacterTitle/special902,,은사공자
 Story/HRS_NAME_ILING,,"이령,금섬낭자"
 Story/HRS_NAME_ILING_REVEALED,,"이인서,극락요사"
