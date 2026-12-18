@@ -1948,7 +1948,7 @@ Story/D_extra_haryeongseo_y1m5_6_017,,"아, 내일 결혼식, 축하드리오~ �
 Story/D_extra_haryeongseo_y1m5_6_018,,"이 자식이!!!! 죽여버릴 거다!!! 너도, 그 망할 조무래기도!!!"
 Story/D_extra_haryeongseo_y1m5_6_019,,"히히, 가자 사제야. 덕분에 즐거웠다. 상처는 괜찮으냐?"
 Story/D_extra_haryeongseo_y1m5_6_020,,으…… 버틸 만해요……
-Story/D_extra_haryeongseo_y1m5_6_021,,"하여간, 여자 앞이라고 똥폼 잡기는.
+Story/D_extra_haryeongseo_y1m5_6_021,,"하여간, 여자 앞이라고 허세 부리기는.
 아, 당신이 그 오독교의 무녀구만, 자자, 얼른 도망갑시다.
 뛸 순 있소?"
 Story/D_extra_haryeongseo_y1m5_6_022,,오독교가 아니라 무령교예요. 뛰는 건 가능합니다.
@@ -4716,7 +4716,7 @@ Story/D_HRS_Y2M7_240,,"말 걸 곳 하나 없어, 이렇게 추한 놈한테라�
 Story/D_HRS_Y2M7_241,,"하루 종일 보고만 있었나 보네? 여자를 그렇게 보니까 좋아?
 더럽게 할 짓도 없네. 딱 네가 할 만한 짓이야."
 Story/D_HRS_Y2M7_242,,하루 종일 여자만 보고 있던 주제에 무령교의 명예고 어쩌고 한 거요?
-Story/D_HRS_Y2M7_243,,폼 잡는 주제에 하는 짓은 변태가 따로 없군.
+Story/D_HRS_Y2M7_243,,멋 부리는 주제에 하는 짓은 변태가 따로 없군.
 Story/O_HRS_Y2M7_245,,구공 30이상
 Story/D_HRS_Y2M7_246,,"추물, 끼어들지 마라. 죽여버리는 수가 있으니."
 Story/D_HRS_Y2M7_247,,"뭐 그래서 제가 한 말이 틀립니까?
@@ -5106,17 +5106,17 @@ Story/D_HRS_Y2M7_555,,"지금의 행복에 취하지 말거라.
 Story/D_HRS_Y2M7_556,,……
 Story/D_HRS_Y2M7_557,,……알고 있어.
 CombatSkill/Name/HRS_Y2M7_Mask_1,,복면인
-CombatSkill/Desc/HRS_Y2M7_Mask_1,,복면인《암중습격》: 매 턴 50% 확률로 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_Y2M7_Mask_1,,복면인《암중습격》: 매 회합 50% 확률로 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_Y2M7_Mask_2,,복면인
-CombatSkill/Desc/HRS_Y2M7_Mask_2,,복면인《암중습격》: 매 턴 50% 확률로 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_Y2M7_Mask_2,,복면인《암중습격》: 매 회합 50% 확률로 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_Y2M7_Mask_3,,복면인
-CombatSkill/Desc/HRS_Y2M7_Mask_3,,복면인《암중습격》: 매 턴 50% 확률로 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_Y2M7_Mask_3,,복면인《암중습격》: 매 회합 50% 확률로 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_Y2M7_Mask_4,,복면인
-CombatSkill/Desc/HRS_Y2M7_Mask_4,,복면인《암중습격》: 매 턴 50% 확률로 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_Y2M7_Mask_4,,복면인《암중습격》: 매 회합 50% 확률로 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_Y2M7_Mask_5,,복면인
-CombatSkill/Desc/HRS_Y2M7_Mask_5,,복면인《암중습격》: 매 턴 50% 확률로 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_Y2M7_Mask_5,,복면인《암중습격》: 매 회합 50% 확률로 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_Y2M7_Mask_6,,복면인
-CombatSkill/Desc/HRS_Y2M7_Mask_6,,복면인《암중습격》: 매 턴 50% 확률로 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_Y2M7_Mask_6,,복면인《암중습격》: 매 회합 50% 확률로 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_Y2M7_HealMark,,전투 분기
 CombatSkill/Desc/HRS_Y2M7_HealMark,,
 CombatSkill/Name/HRS_Y2M7_PoisonMark,,전투 분기
@@ -5124,7 +5124,7 @@ CombatSkill/Desc/HRS_Y2M7_PoisonMark,,
 CombatSkill/Name/HRS_Y2M7_HaRyeongSeo,,하령서
 CombatSkill/Desc/HRS_Y2M7_HaRyeongSeo,,하령서《의독쌍전》: 매 회합 50% 확률로 당신을 소량 치료한다. 치료하지 않으면 상대의 중독·마비 축적치를 각각 30% 올린다.
 CombatSkill/Name/HRS_Y2M7_Adept,,령사
-CombatSkill/Desc/HRS_Y2M7_Adept,,령사《무영탈명》: 2턴마다 복면인 조력자 한 명을 제거한다.
+CombatSkill/Desc/HRS_Y2M7_Adept,,령사《무영탈명》: 2회합마다 복면인 조력자 한 명을 제거한다.
 Story/D_HRS_Y2M5_001,,"조 소협, 계십니까?"
 Story/D_HRS_Y2M5_002,,"아, 서생, 무슨 일이오?"
 Story/D_HRS_Y2M5_003,,"가르침을 청하러 왔습니다. 오늘 한가하시다면, 제게 여자를 알려주시지요."
@@ -6983,8 +6983,8 @@ Misc/Desc/825004,,"푹 고아 수육을 만들고, 국물로 국을 끓으면 �
 사용 시 심상 +40 단합 +3"
 CombatSkill/Name/HRS_Y2M9_EXHAUSTED,,격무에 지친 남자
 CombatSkill/Desc/HRS_Y2M9_EXHAUSTED,,"격무에 지친 남자: 뭔가 패배하고 싶어하는 것 같다.
-매턴 자기 자신에게 큰 데미지를 입힌다.
-가하는 데미지가 90퍼센트 감소한다."
+매 회합 자기 자신에게 큰 피해를 입힌다.
+가하는 피해가 90% 감소한다."
 Library/Title/10904,,솜주먹에 죽다.
 Library/Desc/10904,,당신은 솜방망이보다 약한 주먹을 맞고 죽었다.
 Story/D_HRS_Y2M10_001,,"후우, 오늘도 일을 해야겠지.
@@ -7735,10 +7735,10 @@ PlayerTalent/Name/825003,,아행아도
 PlayerTalent/Desc/825003,,"내가 그렇다고 믿는다면,
 그 무엇이 나를 막을 수 있겠는가.
 
-적중하지 않은 암기가 2턴 후 동일한 피해 부여
+적중하지 않은 암기가 2회합 후 동일한 피해 부여
 독·마비 축적치도 함께 적용된다."
 CombatSkill/Name/B825003_1,,아행아도
-CombatSkill/Desc/B825003_1,,"적중하지 않은 암기가 2턴 후 동일한 피해 부여
+CombatSkill/Desc/B825003_1,,"적중하지 않은 암기가 2회합 후 동일한 피해 부여
 독·마비 축적치도 함께 적용된다."
 DiceHeader/HRS_LESSON_FOOD_DEST,,당신이 준비한 장소는
 DiceHeader/HRS_LESSON_FOOD_REACT,,하령서의 반응
@@ -7820,7 +7820,7 @@ Story/N_HRS_FOOD_REVISED_103,,"국물에 푹 적신 살점을 삼키고 나니, 
 하령서는 국물을 맛보자마자 밥그릇을 당겨 앉았다.
 당신이 생선 가시를 발라내는 동안, 그녀는 벌써 밥을 반이나 비웠다."
 Story/N_HRS_FOOD_REVISED_105,,"갓 구운 호병을 가르자 얇은 껍질이 바삭하게 부서지며 뜨거운 김이 피어올랐다.
-속에는 꿀을 머금은 호두와 깨가 가득했고, 부드러운 빵 속까지 달고 고소한 기름이 배어 있었다."
+속에는 꿀을 머금은 호두와 깨가 가득했고, 부드러운 속살까지 달고 고소한 기름이 배어 있었다."
 Story/N_HRS_FOOD_REVISED_106,,"한 입 베어 물면 겉은 파삭하고 속은 쫀득하여, 씹을수록 볶은 깨의 향이 짙어졌다.
 입천장이 데일까 호호 불면서도 다음 한 입을 참기가 어려웠다.
 당신이 손가락에 묻은 꿀을 핥는 사이, 하령서는 벌써 다음 호병을 반으로 가르고 있었다."
@@ -8697,7 +8697,7 @@ Story/D_HRS_TH_IRON_0388,,"거의 예정된 결과였군요. 오 번에 거신 �
 자, 삼 번에 거신 분들은…… 승리한 귀뚜라미의 소유자에게 돌아갈 승리 수수료를 제외하고,
 원금의 오 할에 해당하는 배당금이 돌아갑니다……!!!"
 Story/D_HRS_TH_IRON_0395,,"자, 다음 싸움은~? 바로 일 번과 칠 번!"
-Story/D_HRS_TH_IRON_0397,,"일 번은 누가 봐도 우량아!! 튼실한 다리, 튼튼한 턱, 잘생긴 얼굴!!! 누가 봐도 이 시대의 총아……!!! 무려 이전 귀뚜라미 도박의 챔피언……!!!!!"
+Story/D_HRS_TH_IRON_0397,,"일 번은 누가 봐도 우량아!! 튼실한 다리, 튼튼한 턱, 잘생긴 얼굴!!! 누가 봐도 이 시대의 총아……!!! 무려 이전 귀뚜라미 도박의 우승자……!!!!!"
 Story/D_HRS_TH_IRON_0399,,"칠 번은…… 그냥 길거리에서 주워온 쓰레기~!! 눈도 짓뭉개졌고, 턱도 무너졌다네~!!"
 Story/D_HRS_TH_IRON_0403,,뭐야. 딱 봐도 상대도 안 되잖아. 돈 걸 가치도 없네.
 Story/D_HRS_TH_IRON_0405,,"제정신 박힌 사람이 아니면, 누가 칠 번에 걸어?"
@@ -9230,7 +9230,7 @@ Library/Title/10921,,이곳까지의 여정이 보물이었던 거야
 Library/Desc/10921,,당신은 보물을 찾다 죽었다.
 Library/Title/10922,,백만 장자의 꿈.
 Library/Desc/10922,,"복권에 당첨되도, 주변인에게 알리지 말것."
-Character/hrsCricketChampion,,챔피언
+Character/hrsCricketChampion,,우승자
 Character/hrsCricketThree,,3번 귀뚜라미
 Character/hrsCricketFive,,5번 귀뚜라미
 Character/hrsCricketSeven,,7번 귀뚜라미
@@ -9394,10 +9394,10 @@ CombatTalking/HRS_FINAL_AWAKEN,,"기능, 《아행아도》 각성"
 CombatSkill/Name/HRS_FINAL_DARKNESS,,암영암투
 CombatSkill/Desc/HRS_FINAL_DARKNESS,,상대는 보이지 않는다. 모든 공격의 명중률이 0이 된다.
 CombatSkill/Name/HRS_FINAL_TIDE,,검은 물결
-CombatSkill/Desc/HRS_FINAL_TIDE,,"암기 외의 모든 데미지가 먹히지 않는다.
-이번턴에 상대가 암기를 사용했다면 공격이 빚나간다."
+CombatSkill/Desc/HRS_FINAL_TIDE,,"암기 외의 모든 피해가 먹히지 않는다.
+이번 회합에 상대가 암기를 사용했다면 공격이 빗나간다."
 CombatSkill/Name/HRS_MYDEFINITION_DART,,잔영암기
-CombatSkill/Desc/HRS_MYDEFINITION_DART,,빗나간 암기의 피해와 독·마비 축적치가 2턴 뒤 적용된다.
+CombatSkill/Desc/HRS_MYDEFINITION_DART,,빗나간 암기의 피해와 독·마비 축적치가 2회합 뒤 적용된다.
 PlayerTalent/Name/825090,,무령교암기
 CombatSkill/Name/HRS_WulingDart_3,,무령교암기Lv3
 PlayerTalent/Desc/825090,,"[결투]
@@ -9882,10 +9882,10 @@ Story/O_HRS_WL_FINALE_REFUTE,,반박한다.
 Story/O_HRS_WL_WINDOW_SHY,,쑥스러워한다.
 Story/O_HRS_WL_WINDOW_KICK,,걷어차인다.
 CombatSkill/Name/HRS_WL_SnakeReserve,,독사
-CombatSkill/Desc/HRS_WL_SnakeReserve,,독사《교대공격》: 매 턴 소량의 피해를 입힌다. 앞의 독사가 쓰러지면 대신 전장에 들어온다.
+CombatSkill/Desc/HRS_WL_SnakeReserve,,독사《교대공격》: 매 회합 소량의 피해를 입힌다. 앞의 독사가 쓰러지면 대신 전장에 들어온다.
 CombatSkill/Name/HRS_WL_Reserve,,오선진
 CombatSkill/Desc/HRS_WL_Reserve,,"오선진《독사 지원》: 쓰러진 뱀을 다른 뱀이 대신한다.
-2턴마다 새로운 뱀이 추가된다."
+2회합마다 새로운 뱀이 추가된다."
 CombatSkill/Name/HRS_WL_FourSnakes,,오선진
 CombatSkill/Desc/HRS_WL_FourSnakes,,오선진《독사의 교대》: 독사를 쓰러뜨리면 다음 독사가 나타난다. 네 번째 독사를 쓰러뜨리면 승리한다.
 CombatTalking/HRS_WL_Formation_Growing_01,,"젠장, 이거 끝도 없겠는데, 뱀이 점점 더 모여들잖아……!!"
@@ -9893,43 +9893,43 @@ CombatTalking/HRS_WL_Formation_Rescue_Talk_01,,"크햐햐!! 어떤 멍청이가 
 너, 뭐 하는 놈이냐?"
 CombatTalking/HRS_WL_Formation_Rescue_Talk_02,,……! 당신은 누구시오?
 CombatSkill/Name/HRS_WL_Group_Snake,,뱀 무리
-CombatSkill/Desc/HRS_WL_Group_Snake,,뱀 무리《독진 협공》: 2턴마다 중간 정도의 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Group_Snake,,뱀 무리《독진 협공》: 2회합마다 중간 정도의 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Group_Toad,,두꺼비 무리
-CombatSkill/Desc/HRS_WL_Group_Toad,,두꺼비 무리《독진 협공》: 2턴마다 중간 정도의 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Group_Toad,,두꺼비 무리《독진 협공》: 2회합마다 중간 정도의 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Spider_Pulse,,거미 무리
-CombatSkill/Desc/HRS_WL_Spider_Pulse,,거미 무리《독진 협공》: 2턴마다 중간 정도의 마비 축적 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Spider_Pulse,,거미 무리《독진 협공》: 2회합마다 중간 정도의 마비 축적 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Group_Spider,,거미 무리
-CombatSkill/Desc/HRS_WL_Group_Spider,,거미 무리《독진 협공》: 2턴마다 중간 정도의 마비 축적 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Group_Spider,,거미 무리《독진 협공》: 2회합마다 중간 정도의 마비 축적 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Scorpion_Pulse,,전갈 무리
-CombatSkill/Desc/HRS_WL_Scorpion_Pulse,,전갈 무리《독진 협공》: 2턴마다 중간 정도의 독 축적 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Scorpion_Pulse,,전갈 무리《독진 협공》: 2회합마다 중간 정도의 독 축적 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Group_Scorpion,,전갈 무리
-CombatSkill/Desc/HRS_WL_Group_Scorpion,,전갈 무리《독진 협공》: 2턴마다 중간 정도의 독 축적 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Group_Scorpion,,전갈 무리《독진 협공》: 2회합마다 중간 정도의 독 축적 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Centipede_D004,,혼미
-CombatSkill/Desc/HRS_WL_Centipede_D004,,혼미: 지네 무리가 가한 상태. 1턴 동안 지속된다.
+CombatSkill/Desc/HRS_WL_Centipede_D004,,혼미: 지네 무리가 가한 상태. 1회합 동안 지속된다.
 CombatSkill/Name/HRS_WL_Centipede_B001,,분노
-CombatSkill/Desc/HRS_WL_Centipede_B001,,분노: 지네 무리가 가한 상태. 1턴 동안 지속된다.
+CombatSkill/Desc/HRS_WL_Centipede_B001,,분노: 지네 무리가 가한 상태. 1회합 동안 지속된다.
 CombatSkill/Name/HRS_WL_Centipede_D017,,균형 상실
-CombatSkill/Desc/HRS_WL_Centipede_D017,,균형 상실: 지네 무리가 가한 상태. 1턴 동안 지속된다.
+CombatSkill/Desc/HRS_WL_Centipede_D017,,균형 상실: 지네 무리가 가한 상태. 1회합 동안 지속된다.
 CombatSkill/Name/HRS_WL_Centipede_D005,,공포
-CombatSkill/Desc/HRS_WL_Centipede_D005,,공포: 지네 무리가 가한 상태. 1턴 동안 지속된다.
+CombatSkill/Desc/HRS_WL_Centipede_D005,,공포: 지네 무리가 가한 상태. 1회합 동안 지속된다.
 CombatSkill/Name/HRS_WL_Centipede_Pulse,,지네 무리
 CombatSkill/Desc/HRS_WL_Centipede_Pulse,,지네 무리《독기》: [환각]·[분노]·[균형 상실]·[겁에 질림] 중 하나를 부여한다.
 CombatSkill/Name/HRS_WL_Group_Centipede,,지네 무리
-CombatSkill/Desc/HRS_WL_Group_Centipede,,지네 무리《독기》: 3턴마다 [환각]·[분노]·[균형 상실]·[겁에 질림] 중 하나를 부여한다.
+CombatSkill/Desc/HRS_WL_Group_Centipede,,지네 무리《독기》: 3회합마다 [환각]·[분노]·[균형 상실]·[겁에 질림] 중 하나를 부여한다.
 CombatCharacter/Name/hrsWulingSojuja,,소주자
 CombatCharacter/Name/hrsWulingDiscipleM3,,무령교 제자
 CombatSkill/Name/HRS_WL_Cave_Guard_1,,무령교 제자
-CombatSkill/Desc/HRS_WL_Cave_Guard_1,,무령교 제자《포위》: 매 턴 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Cave_Guard_1,,무령교 제자《포위》: 매 회합 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Cave_Guard_2,,무령교 제자
-CombatSkill/Desc/HRS_WL_Cave_Guard_2,,무령교 제자《포위》: 매 턴 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Cave_Guard_2,,무령교 제자《포위》: 매 회합 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Cave_Guard_3,,무령교 제자
-CombatSkill/Desc/HRS_WL_Cave_Guard_3,,무령교 제자《포위》: 매 턴 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Cave_Guard_3,,무령교 제자《포위》: 매 회합 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_WL_CarryH,,좌수령서
-CombatSkill/Desc/HRS_WL_CarryH,,좌수령서《한 손의 무게》: 한 손에 하령서를 들고 있어 홀수 턴에는 행동할 수 없다.
+CombatSkill/Desc/HRS_WL_CarryH,,좌수령서《한 손의 무게》: 한 손에 하령서를 들고 있어 홀수 회합에는 행동할 수 없다.
 CombatSkill/Name/HRS_WL_Rescuer_Remove,,정체불명의 구원자
 CombatSkill/Desc/HRS_WL_Rescuer_Remove,,정체불명의 구원자《독침》: 상대 조력자 하나를 제거한다.
 CombatSkill/Name/HRS_WL_UnknownRescuer,,정체불명의 구원자
-CombatSkill/Desc/HRS_WL_UnknownRescuer,,정체불명의 구원자《독침》: 매 턴 중간 정도의 피해를 입히고 상대의 독 축적치를 50% 올린다. 2턴마다 상대 조력자 하나를 제거한다.
+CombatSkill/Desc/HRS_WL_UnknownRescuer,,정체불명의 구원자《독침》: 매 회합 중간 정도의 피해를 입히고 상대의 독 축적치를 50% 올린다. 2회합마다 상대 조력자 하나를 제거한다.
 CombatTalking/HRS_WL_Cave_Guard_T1_Talk_01,,"성녀님을 내려놔라, 이놈!!!"
 CombatTalking/HRS_WL_Cave_Guard_T1_Talk_02,,닥치고 비켜!! 저리 꺼지란 말이야!!
 CombatTalking/HRS_WL_Cave_Guard_T4_Talk_01,,으악!!! 누구야! 누가 독침을 나한테……!!
@@ -9940,13 +9940,13 @@ CombatSkill/Desc/HRS_WL_MadNeedle,,"광룡침《광란》: 항상 분노하며, 
 CombatSkill/Name/HRS_WL_ArtificialMonster,,인공의 괴물
 CombatSkill/Desc/HRS_WL_ArtificialMonster,,인공의 괴물《독 면역》: 독 축적과 중독 상태에 면역이다. 마비는 통한다.
 CombatSkill/Name/HRS_WL_DeepWound,,깊은 내상
-CombatSkill/Desc/HRS_WL_DeepWound,,깊은 내상《행동 불능》: 짝수 턴에는 행동할 수 없다.
+CombatSkill/Desc/HRS_WL_DeepWound,,깊은 내상《행동 불능》: 짝수 회합에는 행동할 수 없다.
 CombatSkill/Name/HRS_WL_DeepWound_Pulse,,깊은 내상
-CombatSkill/Desc/HRS_WL_DeepWound_Pulse,,깊은 내상《행동 불능》: 이번 턴은 행동할 수 없다.
+CombatSkill/Desc/HRS_WL_DeepWound_Pulse,,깊은 내상《행동 불능》: 이번 회합은 행동할 수 없다.
 CombatSkill/Name/HRS_WL_Mercy,,봐주기
-CombatSkill/Desc/HRS_WL_Mercy,,봐주기《힘을 거두다》: 이번 턴 찌르기와 암기는 피해를 입히지 않는다. 절초는 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Mercy,,봐주기《힘을 거두다》: 이번 회합 찌르기와 암기는 피해를 입히지 않는다. 절초는 피해를 입힌다.
 CombatSkill/Name/HRS_WL_RescuePlan,,구출 작전
-CombatSkill/Desc/HRS_WL_RescuePlan,,구출 작전《봐주기》: 맞을 준비가 봐주기로 변화한다. 사용 시 다음 턴 찌르기와 암기 피해가 사라진다.
+CombatSkill/Desc/HRS_WL_RescuePlan,,구출 작전《봐주기》: 맞을 준비가 봐주기로 변화한다. 사용 시 다음 회합 찌르기와 암기 피해가 사라진다.
 CombatAction/HRS_WL_mercy,,봐주기
 CombatSkill/Name/HRS_WL_SnakeInsert,,사호침
 CombatSkill/Desc/HRS_WL_SnakeInsert,,사호침《동혼사 삽입》: 찌르기를 명중 시키면 동혼사를 삽입한다. 한 번만 사용할 수 있다.
@@ -10053,7 +10053,7 @@ CombatTalking/HRS_WL_F_SnakeTalk_02,,"……령서의 동혼사다.
 혼란을 틈타 바짓단으로 숨어들었군."
 CombatTalking/HRS_WL_F_SnakeTalk_03,,"이 녀석이 교룡의 입속으로 안전하게 들어가려면……
 교룡을 마비시킬 필요가 있어."
-CombatTalking/HRS_WL_F_SnakeTalk_04,,구출 작전《봐주기》: 맞을 준비가 봐주기로 변화한다. 사용 시 다음 턴 찌르기와 암기 피해가 사라진다.
+CombatTalking/HRS_WL_F_SnakeTalk_04,,구출 작전《봐주기》: 맞을 준비가 봐주기로 변화한다. 사용 시 다음 회합 찌르기와 암기 피해가 사라진다.
 CombatTalking/HRS_WL_F_ReadyTalk_01,,"……됐다!! 이제 접근해서, 령서의 동혼사를 목에 집어넣으면 돼!"
 CombatTalking/HRS_WL_F_InsertTalk_01,,"……됐다! 성공이다!
 후…… 하마터면 먹힐 뻔했네."
@@ -17679,7 +17679,7 @@ CombatTalking/HRS_Y3M_NJ_T3_05,,"제길, 제길……!!"
 CombatSkill/Name/HRS_Y3M_HaRyeongSeo,,하령서
 CombatSkill/Desc/HRS_Y3M_HaRyeongSeo,,"하령서《만독배증》: 매 회합 상대의 중독·마비 축적치를 두 배로 만들고, 소량의 피해를 입힌다."
 CombatSkill/Name/HRS_Y3M_Mupyo,,무표
-CombatSkill/Desc/HRS_Y3M_Mupyo,,무표: 두 턴에 한 번 적에게 중간 정도의 피해를 준다.
+CombatSkill/Desc/HRS_Y3M_Mupyo,,무표: 두 회합에 한 번 적에게 중간 정도의 피해를 준다.
 CombatSkill/Name/HRS_WulingPoison_7,,무령교독술Lv7
 CombatSkill/Desc/HRS_WulingPoison_7,,"무령교독술Lv7: 독, 마비 축적치 17% 상승."
 CombatSkill/Name/HRS_WulingPoison_4,,무령교독술Lv4
@@ -21151,7 +21151,7 @@ LegendInfo/HRS_LG_Y1M7_011,,"그럼 산채에서는 무엇을 먹고 버텼느�
 LegendInfo/HRS_LG_Y1M7_012,,"다른 것은 맛있게 먹던 하령서는, 만두만은 사람 머리 같다며 질색을 했다. 대신 그녀는 호병을 한 입 베어 물고는 눈이 둥그렇게 커졌다. 속이 꽉 찬 호병은 열 개 중 하나뿐인 당첨이라는 당신의 농을 그녀는 철석같이 믿었고, 꿀과 잣을 넣어도 맛있겠다며 연신 입맛을 다셨다."
 LegendInfo/HRS_LG_Y1M7_013,,"꿀호병 가게 위치를 혼잣말처럼 일러 준 당신에게 그녀는 얄팍한 수작이라며 또 독설을 퍼부었다. 참다못한 당신은 거대한 모자나 쓰고 원숭이와 싸우는 주제에 누가 누구를 욕하느냐고 맞받아쳤다. 묘족 은관을 모자 취급한 것에 발끈한 그녀와 한바탕 입씨름이 오갔으나, 정작 그녀의 두 손은 한시도 수저를 놓지 않았다."
 LegendInfo/HRS_LG_Y1M7_014,,당신은 독설을 삼키고 국수나 식기 전에 드시라 권했다. 파촉 사람에게 국수가 불어 터지는 것은 참을 수 없는 무례라는 말에 하령서는 콧방귀를 뀌고 수저를 들었다. 다만 이것으로 빚진 것은 아니라는 말만은 잊지 않았다.
-LegendInfo/HRS_LG_Y1M7_015,,"싸가지 없는 사람의 호감 따위 바라지 않는다는 당신의 말에, 하령서는 같은 편이었던 공동과 당문조차 허구한 날 반목한다며 그저 코웃음을 쳤다. 당신을 나쁘게 보는 것은 아니나 좋게 볼 이유도 없다는 것이다. 당신을 부르는 독물고기의 메뉴는 그 사이 또 바뀌어 있었다."
+LegendInfo/HRS_LG_Y1M7_015,,"싸가지 없는 사람의 호감 따위 바라지 않는다는 당신의 말에, 하령서는 같은 편이었던 공동과 당문조차 허구한 날 반목한다며 그저 코웃음을 쳤다. 당신을 나쁘게 보는 것은 아니나 좋게 볼 이유도 없다는 것이다. 당신을 부르는 독물고기의 종류는 그 사이 또 바뀌어 있었다."
 LegendInfo/HRS_LG_Y1M7_016,,"하령서는 당신 몫의 호병도 집어 들었고, 이번에도 속이 찬 호병을 골랐다며 오늘은 운이 트이는 날이라 기뻐했다. 사실 이 객잔 호병은 전부 속이 차 있었으나, 당신은 멀리서 온 이가 이런 거짓말에 속는 것이 제법 재미있어 끝내 말하지 않았다."
 LegendInfo/HRS_LG_Y1M7_017,,"하령서가 당신이 사겠다는 걸 한사코 거절하고, 사람이 없는 곳에서 밥을 찾으며 다녔던 것에는 까닭이 있었다. 그녀는 언젠가 무령교로 돌아가야 하고, 한번 돌아가면 다시는 나올 수 없다는 것이다. 갚을 길이 없는 빚은 평생 마음에 응어리로 남는다고, 그녀는 말했다."
 Story/D_extra_haryeongseo_y1m7_2_047_V1,,"이거, 이거라도 다 드십시오. 산적 소굴도 버티셨는데 이제 배라도 든든해야지요."
@@ -22838,7 +22838,7 @@ Story/D_HRS_Y2M1_102,,"미안하다고 사죄까지 했는데 사람한테 말�
 정 그러면 네가 열두 시진 하루 종일 경비라도 서고 있든가.
 장형사면 뭐, 내가 함부로 올라왔으니 내가 내려가겠다니까?"
 Story/D_HRS_Y2M1_103,,"정 처벌할 거면 날 처벌하면 되는 거지
-왜 애먼 사람을 건드리는 건데? 귀는 폼으로 달고 다녀?"
+왜 애먼 사람을 건드리는 건데? 귀는 장식으로 달고 다녀?"
 Story/D_HRS_Y2M1_104,,"네놈이야말로 저 쓰레기가 하는 말을 듣기나 했나?
 저놈은 사파가 감히 이 본문을 돌아다니도록 용인했다.
 네놈을 곱게 보내 주는 것 자체가

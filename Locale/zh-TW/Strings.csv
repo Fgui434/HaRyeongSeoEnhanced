@@ -2587,7 +2587,7 @@ Story/D_extra_haryeongseo_y1m5_6_019,嘻嘻，走啦師弟。多虧有你，這�
 Story/D_extra_haryeongseo_y1m5_6_020,唔……還撐得住……,으…… 버틸 만해요……
 Story/D_extra_haryeongseo_y1m5_6_021,"真是的，在姑娘面前就愛硬撐耍帥。
 啊，妳就是那五毒教的巫女吧？來來來，咱們趕緊溜吧。
-還能跑嗎？","하여간, 여자 앞이라고 똥폼 잡기는.
+還能跑嗎？","하여간, 여자 앞이라고 허세 부리기는.
 아, 당신이 그 오독교의 무녀구만, 자자, 얼른 도망갑시다.
 뛸 순 있소?"
 Story/D_extra_haryeongseo_y1m5_6_022,不是五毒教，是巫靈教。跑是沒問題。,오독교가 아니라 무령교예요. 뛰는 건 가능합니다.
@@ -6193,7 +6193,7 @@ Story/D_HRS_Y2M7_241,"看來你偷窺了一整天啊？盯著人家姑娘看很�
 真是下流又無聊，果然是你的作風。","하루 종일 보고만 있었나 보네? 여자를 그렇게 보니까 좋아?
 더럽게 할 짓도 없네. 딱 네가 할 만한 짓이야."
 Story/D_HRS_Y2M7_242,整天只會偷看女子的傢伙，也好意思提巫靈教的名聲？,하루 종일 여자만 보고 있던 주제에 무령교의 명예고 어쩌고 한 거요?
-Story/D_HRS_Y2M7_243,裝得人模人樣，幹的卻是登徒子的勾當。,폼 잡는 주제에 하는 짓은 변태가 따로 없군.
+Story/D_HRS_Y2M7_243,裝得人模人樣，幹的卻是登徒子的勾當。,멋 부리는 주제에 하는 짓은 변태가 따로 없군.
 Story/O_HRS_Y2M7_245,嘴功30以上,구공 30이상
 Story/D_HRS_Y2M7_246,醜八怪，少多嘴！再囉嗦連你一塊宰了。,"추물, 끼어들지 마라. 죽여버리는 수가 있으니."
 Story/D_HRS_Y2M7_247,"怎麼，在下哪句說錯了？
@@ -6705,17 +6705,17 @@ Story/D_HRS_Y2M7_555,"莫要沉溺於眼前的歡愉。
 Story/D_HRS_Y2M7_556,……,……
 Story/D_HRS_Y2M7_557,……我知道。,……알고 있어.
 CombatSkill/Name/HRS_Y2M7_Mask_1,蒙面人,복면인
-CombatSkill/Desc/HRS_Y2M7_Mask_1,蒙面人《暗中襲擊》：每回合50%機率造成少量傷害。,복면인《암중습격》: 매 턴 50% 확률로 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_Y2M7_Mask_1,蒙面人《暗中襲擊》：每回合50%機率造成少量傷害。,복면인《암중습격》: 매 회합 50% 확률로 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_Y2M7_Mask_2,蒙面人,복면인
-CombatSkill/Desc/HRS_Y2M7_Mask_2,蒙面人《暗中襲擊》：每回合50%機率造成少量傷害。,복면인《암중습격》: 매 턴 50% 확률로 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_Y2M7_Mask_2,蒙面人《暗中襲擊》：每回合50%機率造成少量傷害。,복면인《암중습격》: 매 회합 50% 확률로 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_Y2M7_Mask_3,蒙面人,복면인
-CombatSkill/Desc/HRS_Y2M7_Mask_3,蒙面人《暗中襲擊》：每回合50%機率造成少量傷害。,복면인《암중습격》: 매 턴 50% 확률로 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_Y2M7_Mask_3,蒙面人《暗中襲擊》：每回合50%機率造成少量傷害。,복면인《암중습격》: 매 회합 50% 확률로 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_Y2M7_Mask_4,蒙面人,복면인
-CombatSkill/Desc/HRS_Y2M7_Mask_4,蒙面人《暗中襲擊》：每回合50%機率造成少量傷害。,복면인《암중습격》: 매 턴 50% 확률로 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_Y2M7_Mask_4,蒙面人《暗中襲擊》：每回合50%機率造成少量傷害。,복면인《암중습격》: 매 회합 50% 확률로 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_Y2M7_Mask_5,蒙面人,복면인
-CombatSkill/Desc/HRS_Y2M7_Mask_5,蒙面人《暗中襲擊》：每回合50%機率造成少量傷害。,복면인《암중습격》: 매 턴 50% 확률로 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_Y2M7_Mask_5,蒙面人《暗中襲擊》：每回合50%機率造成少量傷害。,복면인《암중습격》: 매 회합 50% 확률로 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_Y2M7_Mask_6,蒙面人,복면인
-CombatSkill/Desc/HRS_Y2M7_Mask_6,蒙面人《暗中襲擊》：每回合50%機率造成少量傷害。,복면인《암중습격》: 매 턴 50% 확률로 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_Y2M7_Mask_6,蒙面人《暗中襲擊》：每回合50%機率造成少量傷害。,복면인《암중습격》: 매 회합 50% 확률로 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_Y2M7_HealMark,戰鬥分支,전투 분기
 CombatSkill/Desc/HRS_Y2M7_HealMark,,
 CombatSkill/Name/HRS_Y2M7_PoisonMark,戰鬥分支,전투 분기
@@ -6723,7 +6723,7 @@ CombatSkill/Desc/HRS_Y2M7_PoisonMark,,
 CombatSkill/Name/HRS_Y2M7_HaRyeongSeo,夏靈犀,하령서
 CombatSkill/Desc/HRS_Y2M7_HaRyeongSeo,夏靈犀《醫毒雙全》：每回合50%機率少量治療你。若未治療，則使對手的中毒、麻痺累積值各提升30%。,하령서《의독쌍전》: 매 회합 50% 확률로 당신을 소량 치료한다. 치료하지 않으면 상대의 중독·마비 축적치를 각각 30% 올린다.
 CombatSkill/Name/HRS_Y2M7_Adept,靈師,령사
-CombatSkill/Desc/HRS_Y2M7_Adept,靈師《無影奪命》：每2回合清除一名蒙面人助陣者。,령사《무영탈명》: 2턴마다 복면인 조력자 한 명을 제거한다.
+CombatSkill/Desc/HRS_Y2M7_Adept,靈師《無影奪命》：每2回合清除一名蒙面人助陣者。,령사《무영탈명》: 2회합마다 복면인 조력자 한 명을 제거한다.
 Story/D_HRS_Y2M5_001,趙少俠，在嗎？,"조 소협, 계십니까?"
 Story/D_HRS_Y2M5_002,喔，瑞笙，有什麼事？,"아, 서생, 무슨 일이오?"
 Story/D_HRS_Y2M5_003,特來向您請教。今日若得空，還請您教我女人吧。,"가르침을 청하러 왔습니다. 오늘 한가하시다면, 제게 여자를 알려주시지요."
@@ -9197,8 +9197,8 @@ CombatSkill/Name/HRS_Y2M9_EXHAUSTED,操勞過度的男人,격무에 지친 남�
 CombatSkill/Desc/HRS_Y2M9_EXHAUSTED,"操勞過度的男人：總覺得他一副想輸的樣子。
 每回合對自身造成巨大傷害。
 造成的傷害減少90%。","격무에 지친 남자: 뭔가 패배하고 싶어하는 것 같다.
-매턴 자기 자신에게 큰 데미지를 입힌다.
-가하는 데미지가 90퍼센트 감소한다."
+매 회합 자기 자신에게 큰 피해를 입힌다.
+가하는 피해가 90% 감소한다."
 Library/Title/10904,死於棉花拳。,솜주먹에 죽다.
 Library/Desc/10904,你被比棉花棒還軟弱的拳頭打死了。,당신은 솜방망이보다 약한 주먹을 맞고 죽었다.
 Story/D_HRS_Y2M10_001,"呼，今天也得上工了吧。
@@ -10225,11 +10225,11 @@ PlayerTalent/Desc/825003,"只要我信其為真，
 毒、麻痺累積值亦一併生效。","내가 그렇다고 믿는다면,
 그 무엇이 나를 막을 수 있겠는가.
 
-적중하지 않은 암기가 2턴 후 동일한 피해 부여
+적중하지 않은 암기가 2회합 후 동일한 피해 부여
 독·마비 축적치도 함께 적용된다."
 CombatSkill/Name/B825003_1,我行我道,아행아도
 CombatSkill/Desc/B825003_1,"未命中的暗器於2回合後造成相同傷害
-毒、麻痺累積值亦一併生效。","적중하지 않은 암기가 2턴 후 동일한 피해 부여
+毒、麻痺累積值亦一併生效。","적중하지 않은 암기가 2회합 후 동일한 피해 부여
 독·마비 축적치도 함께 적용된다."
 DiceHeader/HRS_LESSON_FOOD_DEST,你準備的地點是,당신이 준비한 장소는
 DiceHeader/HRS_LESSON_FOOD_REACT,夏靈犀的反應,하령서의 반응
@@ -10334,7 +10334,7 @@ Story/N_HRS_FOOD_REVISED_103,"嚥下吸飽湯汁的魚肉，餘韻裡的酸勁�
 당신이 생선 가시를 발라내는 동안, 그녀는 벌써 밥을 반이나 비웠다."
 Story/N_HRS_FOOD_REVISED_105,"掰開剛出爐的胡餅，薄脆的外皮應聲碎裂，熱氣騰騰冒出。
 裡頭塞滿裹著蜜糖的核桃與芝麻，連鬆軟的餅心都滲透了香甜油潤。","갓 구운 호병을 가르자 얇은 껍질이 바삭하게 부서지며 뜨거운 김이 피어올랐다.
-속에는 꿀을 머금은 호두와 깨가 가득했고, 부드러운 빵 속까지 달고 고소한 기름이 배어 있었다."
+속에는 꿀을 머금은 호두와 깨가 가득했고, 부드러운 속살까지 달고 고소한 기름이 배어 있었다."
 Story/N_HRS_FOOD_REVISED_106,"咬上一口，外酥內韌，越嚼越能品出炒芝麻的濃香。
 就算怕燙得直呼氣，手卻還是忍不住接著咬。
 趁你舔著指尖蜜糖的當口，夏靈犀已將下一張胡餅掰成兩半。","한 입 베어 물면 겉은 파삭하고 속은 쫀득하여, 씹을수록 볶은 깨의 향이 짙어졌다.
@@ -11506,7 +11506,7 @@ Story/D_HRS_TH_IRON_0388,"這結果毫無懸念啊！押五號的各位看到那
 자, 삼 번에 거신 분들은…… 승리한 귀뚜라미의 소유자에게 돌아갈 승리 수수료를 제외하고,
 원금의 오 할에 해당하는 배당금이 돌아갑니다……!!!"
 Story/D_HRS_TH_IRON_0395,那麼，下一場對決是～？一號對上七號！,"자, 다음 싸움은~? 바로 일 번과 칠 번!"
-Story/D_HRS_TH_IRON_0397,一號任誰看都是頭等貨色！！粗壯的大腿、強健的大顎、威風的長相！！！堪稱當代蟲王……！！！還是上屆鬥蟋蟀的衛冕霸主……！！！！！,"일 번은 누가 봐도 우량아!! 튼실한 다리, 튼튼한 턱, 잘생긴 얼굴!!! 누가 봐도 이 시대의 총아……!!! 무려 이전 귀뚜라미 도박의 챔피언……!!!!!"
+Story/D_HRS_TH_IRON_0397,一號任誰看都是頭等貨色！！粗壯的大腿、強健的大顎、威風的長相！！！堪稱當代蟲王……！！！還是上屆鬥蟋蟀的衛冕霸主……！！！！！,"일 번은 누가 봐도 우량아!! 튼실한 다리, 튼튼한 턱, 잘생긴 얼굴!!! 누가 봐도 이 시대의 총아……!!! 무려 이전 귀뚜라미 도박의 우승자……!!!!!"
 Story/D_HRS_TH_IRON_0399,至於七號嘛……根本是路邊撿來的廢物～！！眼睛也爛了，大顎也歪了～！！,"칠 번은…… 그냥 길거리에서 주워온 쓰레기~!! 눈도 짓뭉개졌고, 턱도 무너졌다네~!!"
 Story/D_HRS_TH_IRON_0403,搞什麼，一看就知道沒得打，連下注都嫌浪費錢。,뭐야. 딱 봐도 상대도 안 되잖아. 돈 걸 가치도 없네.
 Story/D_HRS_TH_IRON_0405,腦袋沒壞的人，誰會去押七號啊？,"제정신 박힌 사람이 아니면, 누가 칠 번에 걸어?"
@@ -12216,7 +12216,7 @@ Library/Title/10921,這一路走來就是寶藏,이곳까지의 여정이 보물
 Library/Desc/10921,你為了尋寶而丟了性命。,당신은 보물을 찾다 죽었다.
 Library/Title/10922,百萬富翁的美夢。,백만 장자의 꿈.
 Library/Desc/10922,就算中了彩券，也千萬別讓身邊的人知道。,"복권에 당첨되도, 주변인에게 알리지 말것."
-Character/hrsCricketChampion,冠軍,챔피언
+Character/hrsCricketChampion,冠軍,우승자
 Character/hrsCricketThree,3號蟋蟀,3번 귀뚜라미
 Character/hrsCricketFive,5號蟋蟀,5번 귀뚜라미
 Character/hrsCricketSeven,7號蟋蟀,7번 귀뚜라미
@@ -12434,10 +12434,10 @@ CombatSkill/Name/HRS_FINAL_DARKNESS,暗影暗鬥,암영암투
 CombatSkill/Desc/HRS_FINAL_DARKNESS,看不見對手。所有攻擊的命中率變為0。,상대는 보이지 않는다. 모든 공격의 명중률이 0이 된다.
 CombatSkill/Name/HRS_FINAL_TIDE,黑潮,검은 물결
 CombatSkill/Desc/HRS_FINAL_TIDE,"除了暗器以外，所有傷害皆無效。
-若對手本回合使用過暗器，攻擊將會落空。","암기 외의 모든 데미지가 먹히지 않는다.
-이번턴에 상대가 암기를 사용했다면 공격이 빚나간다."
+若對手本回合使用過暗器，攻擊將會落空。","암기 외의 모든 피해가 먹히지 않는다.
+이번 회합에 상대가 암기를 사용했다면 공격이 빗나간다."
 CombatSkill/Name/HRS_MYDEFINITION_DART,殘影暗器,잔영암기
-CombatSkill/Desc/HRS_MYDEFINITION_DART,落空暗器的傷害與毒、麻痺累積值，將於2回合後生效。,빗나간 암기의 피해와 독·마비 축적치가 2턴 뒤 적용된다.
+CombatSkill/Desc/HRS_MYDEFINITION_DART,落空暗器的傷害與毒、麻痺累積值，將於2回合後生效。,빗나간 암기의 피해와 독·마비 축적치가 2회합 뒤 적용된다.
 PlayerTalent/Name/825090,巫靈教暗器,무령교암기
 CombatSkill/Name/HRS_WulingDart_3,巫靈教暗器Lv3,무령교암기Lv3
 PlayerTalent/Desc/825090,"[決鬥]
@@ -13076,11 +13076,11 @@ Story/O_HRS_WL_FINALE_REFUTE,反駁。,반박한다.
 Story/O_HRS_WL_WINDOW_SHY,害羞。,쑥스러워한다.
 Story/O_HRS_WL_WINDOW_KICK,被踹飛。,걷어차인다.
 CombatSkill/Name/HRS_WL_SnakeReserve,毒蛇,독사
-CombatSkill/Desc/HRS_WL_SnakeReserve,毒蛇《輪番進攻》：每回合造成少量傷害。前一條毒蛇倒下後，便會替補進入戰場。,독사《교대공격》: 매 턴 소량의 피해를 입힌다. 앞의 독사가 쓰러지면 대신 전장에 들어온다.
+CombatSkill/Desc/HRS_WL_SnakeReserve,毒蛇《輪番進攻》：每回合造成少量傷害。前一條毒蛇倒下後，便會替補進入戰場。,독사《교대공격》: 매 회합 소량의 피해를 입힌다. 앞의 독사가 쓰러지면 대신 전장에 들어온다.
 CombatSkill/Name/HRS_WL_Reserve,五仙陣,오선진
 CombatSkill/Desc/HRS_WL_Reserve,"五仙陣《毒蛇支援》：倒下的毒蛇將由其他蛇替補。
 每2回合追加一條新毒蛇。","오선진《독사 지원》: 쓰러진 뱀을 다른 뱀이 대신한다.
-2턴마다 새로운 뱀이 추가된다."
+2회합마다 새로운 뱀이 추가된다."
 CombatSkill/Name/HRS_WL_FourSnakes,五仙陣,오선진
 CombatSkill/Desc/HRS_WL_FourSnakes,五仙陣《毒蛇替換》：擊倒毒蛇後，下一條毒蛇便會現身。擊倒第四條毒蛇即獲勝。,오선진《독사의 교대》: 독사를 쓰러뜨리면 다음 독사가 나타난다. 네 번째 독사를 쓰러뜨리면 승리한다.
 CombatTalking/HRS_WL_Formation_Growing_01,可惡，這沒完沒了啊，蛇越聚越多了……！！,"젠장, 이거 끝도 없겠는데, 뱀이 점점 더 모여들잖아……!!"
@@ -13089,43 +13089,43 @@ CombatTalking/HRS_WL_Formation_Rescue_Talk_01,"桀哈哈哈！！我還道是哪
 너, 뭐 하는 놈이냐?"
 CombatTalking/HRS_WL_Formation_Rescue_Talk_02,……！閣下是何人？,……! 당신은 누구시오?
 CombatSkill/Name/HRS_WL_Group_Snake,蛇群,뱀 무리
-CombatSkill/Desc/HRS_WL_Group_Snake,蛇群《毒陣夾擊》：每2回合造成中等傷害。,뱀 무리《독진 협공》: 2턴마다 중간 정도의 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Group_Snake,蛇群《毒陣夾擊》：每2回合造成中等傷害。,뱀 무리《독진 협공》: 2회합마다 중간 정도의 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Group_Toad,蟾蜍群,두꺼비 무리
-CombatSkill/Desc/HRS_WL_Group_Toad,蟾蜍群《毒陣夾擊》：每2回合造成中等傷害。,두꺼비 무리《독진 협공》: 2턴마다 중간 정도의 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Group_Toad,蟾蜍群《毒陣夾擊》：每2回合造成中等傷害。,두꺼비 무리《독진 협공》: 2회합마다 중간 정도의 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Spider_Pulse,蜘蛛群,거미 무리
-CombatSkill/Desc/HRS_WL_Spider_Pulse,蜘蛛群《毒陣夾擊》：每2回合造成中等麻痺累積傷害。,거미 무리《독진 협공》: 2턴마다 중간 정도의 마비 축적 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Spider_Pulse,蜘蛛群《毒陣夾擊》：每2回合造成中等麻痺累積傷害。,거미 무리《독진 협공》: 2회합마다 중간 정도의 마비 축적 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Group_Spider,蜘蛛群,거미 무리
-CombatSkill/Desc/HRS_WL_Group_Spider,蜘蛛群《毒陣夾擊》：每2回合造成中等麻痺累積傷害。,거미 무리《독진 협공》: 2턴마다 중간 정도의 마비 축적 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Group_Spider,蜘蛛群《毒陣夾擊》：每2回合造成中等麻痺累積傷害。,거미 무리《독진 협공》: 2회합마다 중간 정도의 마비 축적 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Scorpion_Pulse,蠍群,전갈 무리
-CombatSkill/Desc/HRS_WL_Scorpion_Pulse,蠍群《毒陣夾擊》：每2回合造成中等毒累積傷害。,전갈 무리《독진 협공》: 2턴마다 중간 정도의 독 축적 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Scorpion_Pulse,蠍群《毒陣夾擊》：每2回合造成中等毒累積傷害。,전갈 무리《독진 협공》: 2회합마다 중간 정도의 독 축적 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Group_Scorpion,蠍群,전갈 무리
-CombatSkill/Desc/HRS_WL_Group_Scorpion,蠍群《毒陣夾擊》：每2回合造成中等毒累積傷害。,전갈 무리《독진 협공》: 2턴마다 중간 정도의 독 축적 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Group_Scorpion,蠍群《毒陣夾擊》：每2回合造成中等毒累積傷害。,전갈 무리《독진 협공》: 2회합마다 중간 정도의 독 축적 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Centipede_D004,昏迷,혼미
-CombatSkill/Desc/HRS_WL_Centipede_D004,昏迷：蜈蚣群施加的狀態。持續1回合。,혼미: 지네 무리가 가한 상태. 1턴 동안 지속된다.
+CombatSkill/Desc/HRS_WL_Centipede_D004,昏迷：蜈蚣群施加的狀態。持續1回合。,혼미: 지네 무리가 가한 상태. 1회합 동안 지속된다.
 CombatSkill/Name/HRS_WL_Centipede_B001,憤怒,분노
-CombatSkill/Desc/HRS_WL_Centipede_B001,憤怒：蜈蚣群施加的狀態。持續1回合。,분노: 지네 무리가 가한 상태. 1턴 동안 지속된다.
+CombatSkill/Desc/HRS_WL_Centipede_B001,憤怒：蜈蚣群施加的狀態。持續1回合。,분노: 지네 무리가 가한 상태. 1회합 동안 지속된다.
 CombatSkill/Name/HRS_WL_Centipede_D017,失衡,균형 상실
-CombatSkill/Desc/HRS_WL_Centipede_D017,失衡：蜈蚣群施加的狀態。持續1回合。,균형 상실: 지네 무리가 가한 상태. 1턴 동안 지속된다.
+CombatSkill/Desc/HRS_WL_Centipede_D017,失衡：蜈蚣群施加的狀態。持續1回合。,균형 상실: 지네 무리가 가한 상태. 1회합 동안 지속된다.
 CombatSkill/Name/HRS_WL_Centipede_D005,恐懼,공포
-CombatSkill/Desc/HRS_WL_Centipede_D005,恐懼：蜈蚣群施加的狀態，持續1回合。,공포: 지네 무리가 가한 상태. 1턴 동안 지속된다.
+CombatSkill/Desc/HRS_WL_Centipede_D005,恐懼：蜈蚣群施加的狀態，持續1回合。,공포: 지네 무리가 가한 상태. 1회합 동안 지속된다.
 CombatSkill/Name/HRS_WL_Centipede_Pulse,蜈蚣群,지네 무리
 CombatSkill/Desc/HRS_WL_Centipede_Pulse,蜈蚣群《毒氣》：附加[幻覺]、[憤怒]、[失衡]、[恐懼]其中之一。,지네 무리《독기》: [환각]·[분노]·[균형 상실]·[겁에 질림] 중 하나를 부여한다.
 CombatSkill/Name/HRS_WL_Group_Centipede,蜈蚣群,지네 무리
-CombatSkill/Desc/HRS_WL_Group_Centipede,蜈蚣群《毒氣》：每3回合附加[幻覺]、[憤怒]、[失衡]、[恐懼]其中之一。,지네 무리《독기》: 3턴마다 [환각]·[분노]·[균형 상실]·[겁에 질림] 중 하나를 부여한다.
+CombatSkill/Desc/HRS_WL_Group_Centipede,蜈蚣群《毒氣》：每3回合附加[幻覺]、[憤怒]、[失衡]、[恐懼]其中之一。,지네 무리《독기》: 3회합마다 [환각]·[분노]·[균형 상실]·[겁에 질림] 중 하나를 부여한다.
 CombatCharacter/Name/hrsWulingSojuja,小珠子,소주자
 CombatCharacter/Name/hrsWulingDiscipleM3,巫靈教弟子,무령교 제자
 CombatSkill/Name/HRS_WL_Cave_Guard_1,巫靈教弟子,무령교 제자
-CombatSkill/Desc/HRS_WL_Cave_Guard_1,巫靈教弟子《包圍》：每回合造成少量傷害。,무령교 제자《포위》: 매 턴 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Cave_Guard_1,巫靈教弟子《包圍》：每回合造成少量傷害。,무령교 제자《포위》: 매 회합 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Cave_Guard_2,巫靈教弟子,무령교 제자
-CombatSkill/Desc/HRS_WL_Cave_Guard_2,巫靈教弟子《包圍》：每回合造成少量傷害。,무령교 제자《포위》: 매 턴 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Cave_Guard_2,巫靈教弟子《包圍》：每回合造成少量傷害。,무령교 제자《포위》: 매 회합 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Cave_Guard_3,巫靈教弟子,무령교 제자
-CombatSkill/Desc/HRS_WL_Cave_Guard_3,巫靈教弟子《包圍》：每回合造成少量傷害。,무령교 제자《포위》: 매 턴 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Cave_Guard_3,巫靈教弟子《包圍》：每回合造成少量傷害。,무령교 제자《포위》: 매 회합 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_WL_CarryH,左手靈犀,좌수령서
-CombatSkill/Desc/HRS_WL_CarryH,左手靈犀《單手負重》：單手抱著夏靈犀，奇數回合無法行動。,좌수령서《한 손의 무게》: 한 손에 하령서를 들고 있어 홀수 턴에는 행동할 수 없다.
+CombatSkill/Desc/HRS_WL_CarryH,左手靈犀《單手負重》：單手抱著夏靈犀，奇數回合無法行動。,좌수령서《한 손의 무게》: 한 손에 하령서를 들고 있어 홀수 회합에는 행동할 수 없다.
 CombatSkill/Name/HRS_WL_Rescuer_Remove,神秘救星,정체불명의 구원자
 CombatSkill/Desc/HRS_WL_Rescuer_Remove,神秘救星《毒針》：解決一名敵方幫手。,정체불명의 구원자《독침》: 상대 조력자 하나를 제거한다.
 CombatSkill/Name/HRS_WL_UnknownRescuer,神秘救星,정체불명의 구원자
-CombatSkill/Desc/HRS_WL_UnknownRescuer,神秘救星《毒針》：每回合造成中等傷害，並使敵方毒累積值上升50%。每2回合解決一名敵方幫手。,정체불명의 구원자《독침》: 매 턴 중간 정도의 피해를 입히고 상대의 독 축적치를 50% 올린다. 2턴마다 상대 조력자 하나를 제거한다.
+CombatSkill/Desc/HRS_WL_UnknownRescuer,神秘救星《毒針》：每回合造成中等傷害，並使敵方毒累積值上升50%。每2回合解決一名敵方幫手。,정체불명의 구원자《독침》: 매 회합 중간 정도의 피해를 입히고 상대의 독 축적치를 50% 올린다. 2회합마다 상대 조력자 하나를 제거한다.
 CombatTalking/HRS_WL_Cave_Guard_T1_Talk_01,快把聖女放下，你這狂徒！！！,"성녀님을 내려놔라, 이놈!!!"
 CombatTalking/HRS_WL_Cave_Guard_T1_Talk_02,閉嘴讓開！！全都給我滾開！！,닥치고 비켜!! 저리 꺼지란 말이야!!
 CombatTalking/HRS_WL_Cave_Guard_T4_Talk_01,呃啊！！！是誰！誰對我射毒針……！！,으악!!! 누구야! 누가 독침을 나한테……!!
@@ -13136,13 +13136,13 @@ CombatSkill/Desc/HRS_WL_MadNeedle,狂龍針《狂亂》：始終處於憤怒狀�
 CombatSkill/Name/HRS_WL_ArtificialMonster,人造怪物,인공의 괴물
 CombatSkill/Desc/HRS_WL_ArtificialMonster,人造怪物《毒免疫》：免疫毒累積與中毒狀態，但麻痺有效。,인공의 괴물《독 면역》: 독 축적과 중독 상태에 면역이다. 마비는 통한다.
 CombatSkill/Name/HRS_WL_DeepWound,嚴重內傷,깊은 내상
-CombatSkill/Desc/HRS_WL_DeepWound,嚴重內傷《無法行動》：偶數回合無法行動。,깊은 내상《행동 불능》: 짝수 턴에는 행동할 수 없다.
+CombatSkill/Desc/HRS_WL_DeepWound,嚴重內傷《無法行動》：偶數回合無法行動。,깊은 내상《행동 불능》: 짝수 회합에는 행동할 수 없다.
 CombatSkill/Name/HRS_WL_DeepWound_Pulse,嚴重內傷,깊은 내상
-CombatSkill/Desc/HRS_WL_DeepWound_Pulse,嚴重內傷《無法行動》：本回合無法行動。,깊은 내상《행동 불능》: 이번 턴은 행동할 수 없다.
+CombatSkill/Desc/HRS_WL_DeepWound_Pulse,嚴重內傷《無法行動》：本回合無法行動。,깊은 내상《행동 불능》: 이번 회합은 행동할 수 없다.
 CombatSkill/Name/HRS_WL_Mercy,手下留情,봐주기
-CombatSkill/Desc/HRS_WL_Mercy,手下留情《收力》：本回合捅人與暗器不造成傷害，絕招仍會造成傷害。,봐주기《힘을 거두다》: 이번 턴 찌르기와 암기는 피해를 입히지 않는다. 절초는 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Mercy,手下留情《收力》：本回合捅人與暗器不造成傷害，絕招仍會造成傷害。,봐주기《힘을 거두다》: 이번 회합 찌르기와 암기는 피해를 입히지 않는다. 절초는 피해를 입힌다.
 CombatSkill/Name/HRS_WL_RescuePlan,營救作戰,구출 작전
-CombatSkill/Desc/HRS_WL_RescuePlan,營救作戰《手下留情》：備揍轉變為手下留情。使用後，下回合捅人與暗器的傷害歸零。,구출 작전《봐주기》: 맞을 준비가 봐주기로 변화한다. 사용 시 다음 턴 찌르기와 암기 피해가 사라진다.
+CombatSkill/Desc/HRS_WL_RescuePlan,營救作戰《手下留情》：備揍轉變為手下留情。使用後，下回合捅人與暗器的傷害歸零。,구출 작전《봐주기》: 맞을 준비가 봐주기로 변화한다. 사용 시 다음 회합 찌르기와 암기 피해가 사라진다.
 CombatAction/HRS_WL_mercy,手下留情,봐주기
 CombatSkill/Name/HRS_WL_SnakeInsert,蛇護針,사호침
 CombatSkill/Desc/HRS_WL_SnakeInsert,蛇護針《種入同魂蛇》：捅人命中時將同魂蛇打入體內，限用1次。,사호침《동혼사 삽입》: 찌르기를 명중 시키면 동혼사를 삽입한다. 한 번만 사용할 수 있다.
@@ -13273,7 +13273,7 @@ CombatTalking/HRS_WL_F_SnakeTalk_02,"……是靈犀的同魂蛇。
 CombatTalking/HRS_WL_F_SnakeTalk_03,"要讓這小傢伙安穩溜進蛟龍嘴裡……
 得先把蛟龍弄麻痺才行。","이 녀석이 교룡의 입속으로 안전하게 들어가려면……
 교룡을 마비시킬 필요가 있어."
-CombatTalking/HRS_WL_F_SnakeTalk_04,營救作戰《手下留情》：備揍變為手下留情。使用時下回合捅人與暗器傷害消失。,구출 작전《봐주기》: 맞을 준비가 봐주기로 변화한다. 사용 시 다음 턴 찌르기와 암기 피해가 사라진다.
+CombatTalking/HRS_WL_F_SnakeTalk_04,營救作戰《手下留情》：備揍變為手下留情。使用時下回合捅人與暗器傷害消失。,구출 작전《봐주기》: 맞을 준비가 봐주기로 변화한다. 사용 시 다음 회합 찌르기와 암기 피해가 사라진다.
 CombatTalking/HRS_WL_F_ReadyTalk_01,……成了！！現在只要靠近，把靈犀的同魂蛇送進牠喉嚨裡就行！,"……됐다!! 이제 접근해서, 령서의 동혼사를 목에 집어넣으면 돼!"
 CombatTalking/HRS_WL_F_InsertTalk_01,"……成了！成功了！
 呼……差點就被一口吞了。","……됐다! 성공이다!
@@ -23301,7 +23301,7 @@ CombatTalking/HRS_Y3M_NJ_T3_05,可惡，可惡……！！,"제길, 제길……
 CombatSkill/Name/HRS_Y3M_HaRyeongSeo,夏靈犀,하령서
 CombatSkill/Desc/HRS_Y3M_HaRyeongSeo,夏靈犀《萬毒倍增》：每回合使對手的中毒、麻痺累積值翻倍，並造成少量傷害。,"하령서《만독배증》: 매 회합 상대의 중독·마비 축적치를 두 배로 만들고, 소량의 피해를 입힌다."
 CombatSkill/Name/HRS_Y3M_Mupyo,武彪,무표
-CombatSkill/Desc/HRS_Y3M_Mupyo,武彪：每兩回合對敵人造成中等傷害。,무표: 두 턴에 한 번 적에게 중간 정도의 피해를 준다.
+CombatSkill/Desc/HRS_Y3M_Mupyo,武彪：每兩回合對敵人造成中等傷害。,무표: 두 회합에 한 번 적에게 중간 정도의 피해를 준다.
 CombatSkill/Name/HRS_WulingPoison_7,巫靈教毒術Lv7,무령교독술Lv7
 CombatSkill/Desc/HRS_WulingPoison_7,巫靈教毒術Lv7：毒、麻痺累積值提升17%。,"무령교독술Lv7: 독, 마비 축적치 17% 상승."
 CombatSkill/Name/HRS_WulingPoison_4,巫靈教毒術Lv4,무령교독술Lv4
@@ -27915,7 +27915,7 @@ LegendInfo/HRS_LG_Y1M7_011,問起她在山寨裡都吃什麼撐過來的，夏�
 LegendInfo/HRS_LG_Y1M7_012,其他東西夏靈犀都吃得津津有味，唯獨看到包子時嫌惡直呼長得像人頭。倒是咬了一口胡餅後，她雙眼頓時睜得渾圓。你隨口打趣說十個胡餅裡只有一個餡料飽滿的頭彩，她竟信以為真，直說若加點蜂蜜和松子肯定更美味，連連咂嘴回味。,"다른 것은 맛있게 먹던 하령서는, 만두만은 사람 머리 같다며 질색을 했다. 대신 그녀는 호병을 한 입 베어 물고는 눈이 둥그렇게 커졌다. 속이 꽉 찬 호병은 열 개 중 하나뿐인 당첨이라는 당신의 농을 그녀는 철석같이 믿었고, 꿀과 잣을 넣어도 맛있겠다며 연신 입맛을 다셨다."
 LegendInfo/HRS_LG_Y1M7_013,你像是自言自語般報出賣蜜胡餅的鋪子在哪，她卻又毒舌起來，罵你這點小伎倆拙劣得很。你忍無可忍，回嘴說一個頂著大帽子跟猴子打架的傢伙，有什麼資格罵人。她被你把苗族銀冠當成帽子給惹毛了，兩人又是一陣唇槍舌劍，偏偏她那雙手自始至終都沒放下過碗筷。,"꿀호병 가게 위치를 혼잣말처럼 일러 준 당신에게 그녀는 얄팍한 수작이라며 또 독설을 퍼부었다. 참다못한 당신은 거대한 모자나 쓰고 원숭이와 싸우는 주제에 누가 누구를 욕하느냐고 맞받아쳤다. 묘족 은관을 모자 취급한 것에 발끈한 그녀와 한바탕 입씨름이 오갔으나, 정작 그녀의 두 손은 한시도 수저를 놓지 않았다."
 LegendInfo/HRS_LG_Y1M7_014,你嚥下反唇相譏的衝動，勸她趁麵還沒涼趕緊吃。聽你說對巴蜀人而言，麵條糊掉是天大的無禮，夏靈犀冷哼一聲便舉起了筷子，只是嘴上仍不忘補一句，這可不算欠你人情。,당신은 독설을 삼키고 국수나 식기 전에 드시라 권했다. 파촉 사람에게 국수가 불어 터지는 것은 참을 수 없는 무례라는 말에 하령서는 콧방귀를 뀌고 수저를 들었다. 다만 이것으로 빚진 것은 아니라는 말만은 잊지 않았다.
-LegendInfo/HRS_LG_Y1M7_015,你說自己才不稀罕沒禮貌傢伙的好感，夏靈犀卻只是嗤之以鼻，說就連曾是一夥的崆峒和唐門都整天反目成仇，她對你沒什麼惡感，但也找不出半點好看的理由。而在這當口，她用來稱呼你的毒魚菜名又換了一個。,"싸가지 없는 사람의 호감 따위 바라지 않는다는 당신의 말에, 하령서는 같은 편이었던 공동과 당문조차 허구한 날 반목한다며 그저 코웃음을 쳤다. 당신을 나쁘게 보는 것은 아니나 좋게 볼 이유도 없다는 것이다. 당신을 부르는 독물고기의 메뉴는 그 사이 또 바뀌어 있었다."
+LegendInfo/HRS_LG_Y1M7_015,你說自己才不稀罕沒禮貌傢伙的好感，夏靈犀卻只是嗤之以鼻，說就連曾是一夥的崆峒和唐門都整天反目成仇，她對你沒什麼惡感，但也找不出半點好看的理由。而在這當口，她用來稱呼你的毒魚菜名又換了一個。,"싸가지 없는 사람의 호감 따위 바라지 않는다는 당신의 말에, 하령서는 같은 편이었던 공동과 당문조차 허구한 날 반목한다며 그저 코웃음을 쳤다. 당신을 나쁘게 보는 것은 아니나 좋게 볼 이유도 없다는 것이다. 당신을 부르는 독물고기의 종류는 그 사이 또 바뀌어 있었다."
 LegendInfo/HRS_LG_Y1M7_016,夏靈犀連你那份胡餅也拿了起來，見這回又挑到餡料飽滿的，高興得直說今天真是鴻運當頭。其實這家客棧的胡餅個個餡料十足，但你看這遠道而來的姑娘被這點小謊騙得團團轉，實在有趣得很，便始終沒戳破。,"하령서는 당신 몫의 호병도 집어 들었고, 이번에도 속이 찬 호병을 골랐다며 오늘은 운이 트이는 날이라 기뻐했다. 사실 이 객잔 호병은 전부 속이 차 있었으나, 당신은 멀리서 온 이가 이런 거짓말에 속는 것이 제법 재미있어 끝내 말하지 않았다."
 LegendInfo/HRS_LG_Y1M7_017,夏靈犀之所以死活不肯讓你請客，寧可躲到沒人的地方自己找吃的，其實是有緣故的。她說自己總有一天得回巫靈教，而一旦回去便再也出不來了。無從償還的恩情，會一輩子梗在心頭成為疙瘩，她是這麼說的。,"하령서가 당신이 사겠다는 걸 한사코 거절하고, 사람이 없는 곳에서 밥을 찾으며 다녔던 것에는 까닭이 있었다. 그녀는 언젠가 무령교로 돌아가야 하고, 한번 돌아가면 다시는 나올 수 없다는 것이다. 갚을 길이 없는 빚은 평생 마음에 응어리로 남는다고, 그녀는 말했다."
 Story/D_extra_haryeongseo_y1m7_2_047_V1,這、這些就請您全吃了吧。連山賊窩都撐過來了，眼下總得把肚子填飽才行。,"이거, 이거라도 다 드십시오. 산적 소굴도 버티셨는데 이제 배라도 든든해야지요."
@@ -30122,7 +30122,7 @@ Story/D_HRS_Y2M1_102,"人家都賠不是了，你說話有必要這麼難聽嗎�
 장형사면 뭐, 내가 함부로 올라왔으니 내가 내려가겠다니까?"
 Story/D_HRS_Y2M1_103,"真要罰就衝著我來啊，
 幹嘛找無辜的人出氣？你耳朵是長好看的嗎？","정 처벌할 거면 날 처벌하면 되는 거지
-왜 애먼 사람을 건드리는 건데? 귀는 폼으로 달고 다녀?"
+왜 애먼 사람을 건드리는 건데? 귀는 장식으로 달고 다녀?"
 Story/D_HRS_Y2M1_104,"妳才沒聽見那垃圾剛才說了什麼嗎？
 他竟敢放任邪派在本門內隨意走動。
 沒當場把妳拿下、讓妳安然下山，
