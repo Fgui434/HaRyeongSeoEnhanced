@@ -8109,9 +8109,9 @@ Story/D_HRS_Y2M9_0477,"野郎ども！！　見張りを固めろ。いつあの
 蟻の子一匹通すんじゃねえ！！","얘들아!! 경계를 철저히 해라. 언제든 그 망할 당포의가 나타날 수도 있다.
 개미 새끼 하나 들어오지 못하게 막아!!"
 Story/D_HRS_Y2M9_0479,へいっ！！！　お頭、今日こそ祝言を挙げられるんですかい？,"넵!!! 두목, 오늘이야말로 장가를 가시는 겁니까?"
-Story/D_HRS_Y2M9_0481,"おう、天がこの国州平定を祝い俺様へ嫁を授けてくださったのだ、
+Story/D_HRS_Y2M9_0481,"おう、天がこの黔州平定を祝い俺様へ嫁を授けてくださったのだ、
 今宵のうちに、ちゃっちゃと祝言を挙げるぞ！
-客なんぞいらん！　俺様にはお前らがいりゃ十分だ。","그래, 하늘이 이 국주를 평정한 것을 축하하며 내게 아내를 내려주었으니,
+客なんぞいらん！　俺様にはお前らがいりゃ十分だ。","그래, 하늘이 이 검주를 평정한 것을 축하하며 내게 아내를 내려주었으니,
 오늘 밤, 속전속결로 빠르게 식을 올린다!
 하객 따위 필요 없다! 나는 니들만 있으면 된다."
 Story/D_HRS_Y2M9_0482,"だがお前らとて大切な客、
@@ -8140,8 +8140,8 @@ Story/D_HRS_Y2M9_0507,"あの黒洞寨主って男は、無意味な殺生を好
 自分に楯突く連中や、他の悪党を叩きのめして奪うほうでして。","저 흑동채주란 이는 기본적으로 무의미한 살생을 좋아하지 않소.
 노략질도 상단이나 일반 농민들을 노리는 게 아닌……
 본인한테 대적하거나 다른 노략질을 한 무리들을 때려죽이고 뺏는 편이지."
-Story/D_HRS_Y2M9_0508,"あいつが死ねばこの国州一帯と巴朗山あたりが余計物騒になります。
-むやみに殺すよりは生かしておいたほうがいいでしょう。","저자가 죽으면 이 국주 일대와 바랑산 일대가 오히려 더 위험해지니,
+Story/D_HRS_Y2M9_0508,"あいつが死ねばこの黔州一帯と巴朗山あたりが余計物騒になります。
+むやみに殺すよりは生かしておいたほうがいいでしょう。","저자가 죽으면 이 검주 일대와 바랑산 일대가 오히려 더 위험해지니,
 함부로 죽이는 것보단 살려두는 게 나을 것이요."
 Story/D_HRS_Y2M9_0510,"ほう……それは存じませんでした。承知しました。
 手加減すればよいのですな？","오호…… 그것까진 몰랐군요. 잘 알아들었습니다.
@@ -13101,25 +13101,25 @@ CombatSkill/Desc/HRS_WL_Scorpion_Pulse,蠍の群れ《毒陣挟撃》：2回合�
 CombatSkill/Name/HRS_WL_Group_Scorpion,蠍の群れ,전갈 무리
 CombatSkill/Desc/HRS_WL_Group_Scorpion,蠍の群れ《毒陣挟撃》：2回合ごとに中程度の毒蓄積ダメージを与える。,전갈 무리《독진 협공》: 2회합마다 중간 정도의 독 축적 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Centipede_D004,昏迷,혼미
-CombatSkill/Desc/HRS_WL_Centipede_D004,昏迷：ムカデの群れが付与した状態。1回合持続する。,혼미: 지네 무리가 가한 상태. 1턴 동안 지속된다.
+CombatSkill/Desc/HRS_WL_Centipede_D004,昏迷：ムカデの群れが付与した状態。1回合持続する。,혼미: 지네 무리가 가한 상태. 1회합 동안 지속된다.
 CombatSkill/Name/HRS_WL_Centipede_B001,怒り,분노
-CombatSkill/Desc/HRS_WL_Centipede_B001,怒り：ムカデの群れが付与した状態。1回合持続する。,분노: 지네 무리가 가한 상태. 1턴 동안 지속된다.
+CombatSkill/Desc/HRS_WL_Centipede_B001,怒り：ムカデの群れが付与した状態。1回合持続する。,분노: 지네 무리가 가한 상태. 1회합 동안 지속된다.
 CombatSkill/Name/HRS_WL_Centipede_D017,体勢崩し,균형 상실
-CombatSkill/Desc/HRS_WL_Centipede_D017,体勢崩し：ムカデの群れが付与した状態。1回合持続する。,균형 상실: 지네 무리가 가한 상태. 1턴 동안 지속된다.
+CombatSkill/Desc/HRS_WL_Centipede_D017,体勢崩し：ムカデの群れが付与した状態。1回合持続する。,균형 상실: 지네 무리가 가한 상태. 1회합 동안 지속된다.
 CombatSkill/Name/HRS_WL_Centipede_D005,恐怖,공포
 CombatSkill/Desc/HRS_WL_Centipede_D005,恐怖：ムカデの群れが付与した状態。1回合持続する。,공포: 지네 무리가 가한 상태. 1회합 동안 지속된다.
 CombatSkill/Name/HRS_WL_Centipede_Pulse,ムカデの群れ,지네 무리
 CombatSkill/Desc/HRS_WL_Centipede_Pulse,ムカデの群れ《毒気》：[幻覚]・[怒り]・[体勢崩し]・[恐怖]のいずれかを付与する。,지네 무리《독기》: [환각]·[분노]·[균형 상실]·[겁에 질림] 중 하나를 부여한다.
 CombatSkill/Name/HRS_WL_Group_Centipede,ムカデの群れ,지네 무리
-CombatSkill/Desc/HRS_WL_Group_Centipede,ムカデの群れ《毒気》：3回合ごとに[幻覚]・[怒り]・[体勢崩し]・[恐怖]のいずれかを付与する。,지네 무리《독기》: 3턴마다 [환각]·[분노]·[균형 상실]·[겁에 질림] 중 하나를 부여한다.
+CombatSkill/Desc/HRS_WL_Group_Centipede,ムカデの群れ《毒気》：3回合ごとに[幻覚]・[怒り]・[体勢崩し]・[恐怖]のいずれかを付与する。,지네 무리《독기》: 3회합마다 [환각]·[분노]·[균형 상실]·[겁에 질림] 중 하나를 부여한다.
 CombatCharacter/Name/hrsWulingSojuja,小珠子,소주자
 CombatCharacter/Name/hrsWulingDiscipleM3,巫霊教弟子,무령교 제자
 CombatSkill/Name/HRS_WL_Cave_Guard_1,巫霊教弟子,무령교 제자
-CombatSkill/Desc/HRS_WL_Cave_Guard_1,巫霊教弟子《包囲》：毎回合、少量のダメージを与える。,무령교 제자《포위》: 매 턴 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Cave_Guard_1,巫霊教弟子《包囲》：毎回合、少量のダメージを与える。,무령교 제자《포위》: 매 회합 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Cave_Guard_2,巫霊教弟子,무령교 제자
-CombatSkill/Desc/HRS_WL_Cave_Guard_2,巫霊教弟子《包囲》：毎回合、少量のダメージを与える。,무령교 제자《포위》: 매 턴 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Cave_Guard_2,巫霊教弟子《包囲》：毎回合、少量のダメージを与える。,무령교 제자《포위》: 매 회합 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Cave_Guard_3,巫霊教弟子,무령교 제자
-CombatSkill/Desc/HRS_WL_Cave_Guard_3,巫霊教弟子《包囲》：毎回合、少量のダメージを与える。,무령교 제자《포위》: 매 턴 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Cave_Guard_3,巫霊教弟子《包囲》：毎回合、少量のダメージを与える。,무령교 제자《포위》: 매 회합 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_WL_CarryH,左手霊犀,좌수령서
 CombatSkill/Desc/HRS_WL_CarryH,左手霊犀《片手の重み》：片手に夏霊犀を抱えているため、奇数回合は行動できない。,좌수령서《한 손의 무게》: 한 손에 하령서를 들고 있어 홀수 회합에는 행동할 수 없다.
 CombatSkill/Name/HRS_WL_Rescuer_Remove,正体不明の救援者,정체불명의 구원자
@@ -13273,7 +13273,7 @@ CombatTalking/HRS_WL_F_SnakeTalk_02,"……霊犀の同魂蛇だ。
 CombatTalking/HRS_WL_F_SnakeTalk_03,"こいつを安全に蛟龍の口の中へ送り込むには……
 蛟龍を痺れさせる必要があるな。","이 녀석이 교룡의 입속으로 안전하게 들어가려면……
 교룡을 마비시킬 필요가 있어."
-CombatTalking/HRS_WL_F_SnakeTalk_04,救出作戦《手加減》：備揍が手加減に変化する。使用すると次の回合の捅人と暗器のダメージがなくなる。,구출 작전《봐주기》: 맞을 준비가 봐주기로 변화한다. 사용 시 다음 턴 찌르기와 암기 피해가 사라진다.
+CombatTalking/HRS_WL_F_SnakeTalk_04,救出作戦《手加減》：備揍が手加減に変化する。使用すると次の回合の捅人と暗器のダメージがなくなる。,구출 작전《봐주기》: 맞을 준비가 봐주기로 변화한다. 사용 시 다음 회합 찌르기와 암기 피해가 사라진다.
 CombatTalking/HRS_WL_F_ReadyTalk_01,……よし！！　あとは近づいて、霊犀の同魂蛇を喉に放り込めばいい！,"……됐다!! 이제 접근해서, 령서의 동혼사를 목에 집어넣으면 돼!"
 CombatTalking/HRS_WL_F_InsertTalk_01,"……よし！　成功だ！
 ふう……危うく食われるところだったぜ。","……됐다! 성공이다!
