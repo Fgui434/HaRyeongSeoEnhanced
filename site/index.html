@@ -13,7 +13,7 @@
 <meta name="twitter:image" content="https://haryeongseo-mod.github.io/HaRyeongSeoEnhanced/readme-banner.ko.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;900&family=Noto+Serif+SC:wght@400;600;900&family=Noto+Serif+JP:wght@400;600;900&family=Noto+Sans+SC:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;900&family=Noto+Serif+SC:wght@400;600;900&family=Noto+Serif+TC:wght@400;600;900&family=Noto+Serif+JP:wght@400;600;900&family=Noto+Sans+SC:wght@400;500&family=Noto+Sans+TC:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <script>document.documentElement.classList.add("js")</script>
 <style>
@@ -38,13 +38,14 @@
     --silver: #d9d5e1;
     --cuff: #b8505a;
     --rule: rgba(31, 27, 58, .16);
-    --serif: "Noto Serif KR", "Noto Serif SC", "Noto Serif JP", serif;
-    --sans: "Pretendard Variable", Pretendard, "Noto Sans SC", "Noto Sans JP", system-ui, sans-serif;
+    --serif: "Noto Serif KR", "Noto Serif SC", "Noto Serif TC", "Noto Serif JP", serif;
+    --sans: "Pretendard Variable", Pretendard, "Noto Sans SC", "Noto Sans TC", "Noto Sans JP", system-ui, sans-serif;
     --mono: "Geist Mono", ui-monospace, Consolas, monospace;
     --pad: clamp(20px, 4vw, 56px);
   }
   html[lang="zh-CN"] { --serif: "Noto Serif SC", "Noto Serif KR", serif; --sans: "Noto Sans SC", "Pretendard Variable", system-ui, sans-serif; }
-  html[lang="zh-CN"] body, html[lang="ja"] body { word-break: normal; line-break: strict; }
+  html[lang="zh-TW"] { --serif: "Noto Serif TC", "Noto Serif KR", serif; --sans: "Noto Sans TC", "Pretendard Variable", system-ui, sans-serif; }
+  html[lang="zh-CN"] body, html[lang="zh-TW"] body, html[lang="ja"] body { word-break: normal; line-break: strict; }
   html[lang="ja"] { --serif: "Noto Serif JP", "Noto Serif KR", serif; --sans: "Noto Sans JP", "Pretendard Variable", system-ui, sans-serif; }
 
   * { box-sizing: border-box; }
@@ -85,7 +86,7 @@
   .mast .vol { text-align: center; }
   .mast .right { display: flex; justify-content: flex-end; align-items: center; gap: 22px; }
   .lang { display: flex; gap: 14px; }
-  .lang button { border: 0; background: none; padding: 4px 0; cursor: pointer; font: 500 12px/1 var(--sans); color: var(--muted); }
+  .lang button { border: 0; background: none; padding: 4px 0; cursor: pointer; font: 500 12px/1 var(--sans); color: var(--muted); white-space: nowrap; }
   .lang button[aria-pressed="true"] { color: var(--ink); box-shadow: inset 0 -1px 0 var(--ink); }
   .mast .cta { font-size: 12px; font-weight: 600; text-decoration: none; color: var(--paper); background: var(--ink); padding: 9px 16px; border-radius: 999px; }
   .mast .cta:hover { background: var(--violet); }
@@ -247,6 +248,7 @@
     .dark .sec { padding-top: 90px; padding-bottom: 90px; }
   }
   @media (max-width: 520px) {
+    .lang { gap: 10px; }
     .steps { grid-template-columns: 1fr; }
     .entry { grid-template-columns: 1fr; }
     .entry .go { display: none; }
@@ -262,6 +264,7 @@
     <nav class="lang" aria-label="Language">
       <button type="button" data-lang="ko">한국어</button>
       <button type="button" data-lang="zh-CN">简体中文</button>
+      <button type="button" data-lang="zh-TW">繁體中文</button>
       <button type="button" data-lang="ja">日本語</button>
     </nav>
     <a class="cta" href="#download" data-i18n="navDownload">내려받기</a>
@@ -563,6 +566,64 @@ const T = {
     ai4: "如制作方提出要求，可能会修改内容或停止发布。",
     ticker: ["夏灵犀", "非官方更新模组"]
   },
+  "zh-TW": {
+    title: "夏靈犀非官方更新模組",
+    navDownload: "下載",
+    heroName: "夏靈犀",
+    hanja: "夏靈犀",
+    hanjaSub: "活俠傳",
+    roman: "Xia Lingxi",
+    heroSub: "讓夏靈犀的故事更加豐富的模組。",
+    lead: "夏靈犀非官方更新",
+    disclaimer: "《活俠傳》是 Obb Studio 的遊戲，特此聲明本模組並非官方作品，而是非官方同人模組。",
+    dlInstaller: "下載安裝程式",
+    otherWays: "其他下載方式",
+    scroll: "向下",
+    released: "發布",
+    hDownload: "下載",
+    recommended: "推薦",
+    dlInstallerSub: "執行後會自動下載並安裝最新版本。之後只需再次執行即可更新。",
+    entInstaller: "使用安裝程式",
+    entZip: "下載 zip 檔案",
+    fullFiles: "完整檔案",
+    zipDesc: "網路較慢或安裝程式無法下載時使用。完整解壓縮後，執行其中的「하령서 모드 설치기.exe」。",
+    allReleases: "舊版本",
+    notes: "本版本的更新內容（韓文）",
+    hFeatures: "模組內容",
+    f1: "與夏靈犀相識、加深緣分的約 55 萬字專屬劇情與結緣路線",
+    f2: "新戰鬥、戰鬥背景與團體戰技能",
+    f3: "新武學秘笈、道具與專屬技能",
+    f4: "新角色與新表情等",
+    hInstall: "安裝",
+    i1: "下載安裝程式 <code>HRS-Installer.exe</code>。",
+    i2: "關閉《活俠傳》後執行安裝程式。",
+    i3: "確認遊戲資料夾後點選「安裝」。安裝程式會自動下載並安裝最新版本。",
+    i4: "啟動遊戲。",
+    t0: "安裝程式預設顯示韓文。在視窗右上角的「언어 / Language」中選擇「繁體中文」即可切換。",
+    t2: "如果出現「Windows 已保護您的電腦」，請點選「其他資訊」，再點選「仍要執行」。如果提示無法寫入遊戲資料夾，請在安裝程式上按右鍵，選擇「以系統管理員身分執行」。",
+    hNotes: "注意事項",
+    hUpdate: "更新與移除",
+    u1: "更新：再次執行安裝程式，點選「更新」。",
+    u2: "移除：在安裝程式中點選「移除」。存檔不會被刪除。",
+    hBefore: "開始之前",
+    n1: "本模組支援韓文、繁體中文、簡體中文與日文，會隨遊戲語言自動切換。",
+    n2: "本模組規模較大，與其他模組同時使用可能出現問題。在安裝程式中勾選其他模組後，安裝時會將其移至資源回收筒。",
+    n4: "",
+    n3: "建議開始新遊戲。",
+    hTips: "遊玩提示",
+    tips: "1. 第一年六月前往伙房<br>2. 之後前往後山挑柴<br>3. 前往崆峒派留學",
+    tipEnd: "依這個順序進行，就能體驗夏靈犀路線！",
+    hHelp: "遇到問題時",
+    help: "請在 GitHub Issues 留言。附上遊戲資料夾中的 <code>BepInEx\\LogOutput.log</code> 檔案，將非常有助於找出原因。",
+    footer1: "《活俠傳》是 Obb Studio 的遊戲。本模組為非官方同人模組。",
+    footerAi: "本模組的程式碼與設計素材等在製作過程中借助了 AI 輔助。",
+    hAi: "關於 AI 的使用",
+    ai1: "本模組在程式碼撰寫及部分圖片、影片製作中借助了 AI。",
+    ai2: "不會用 AI 生成的內容替換原版遊戲的圖片、音樂和台詞。",
+    ai3: "原版的劇情內容全部完整保留在遊戲中，本模組新增與夏靈犀相關的劇情。",
+    ai4: "如製作方提出要求，可能會修改內容或停止發布。",
+    ticker: ["夏靈犀", "非官方更新模組"]
+  },
   ja: {
     title: "夏霊犀 非公式アップデートMOD",
     navDownload: "ダウンロード",
@@ -625,10 +686,15 @@ const T = {
 
 let release = null;
 
+function isZhTW(code) {
+  return /(?:^|[-_])(tw|hk|mo|hant)(?:$|[-_])/.test(code);
+}
+
 function pickLang() {
-  // 주소로 언어 지정: ?lang=ja, ?lang=zh-CN, ?lang=ko (대소문자와 zh, cn, jp, kr 같은 줄임도 받는다)
+  // 주소로 언어 지정: ?lang=ja, ?lang=zh-CN, ?lang=zh-TW, ?lang=ko (대소문자와 zh, cn, tw, jp, kr 같은 줄임도 받는다)
   const q = (new URLSearchParams(location.search).get("lang") || "").toLowerCase();
   if (q) {
+    if (q === "tw" || q === "hk" || q === "tc" || (q.startsWith("zh") && isZhTW(q))) return "zh-TW";
     if (q.startsWith("zh") || q === "cn") return "zh-CN";
     if (q.startsWith("ja") || q === "jp") return "ja";
     if (q.startsWith("ko") || q === "kr") return "ko";
@@ -636,7 +702,7 @@ function pickLang() {
   const saved = localStorage.getItem("hrs-lang");
   if (saved && T[saved]) return saved;
   const nav = (navigator.language || "ko").toLowerCase();
-  if (nav.startsWith("zh")) return "zh-CN";
+  if (nav.startsWith("zh")) return isZhTW(nav) ? "zh-TW" : "zh-CN";
   if (nav.startsWith("ja")) return "ja";
   return "ko";
 }

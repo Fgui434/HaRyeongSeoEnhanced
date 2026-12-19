@@ -2,7 +2,7 @@
 
 ![夏灵犀非官方更新模组](site/readme-banner.zh-CN.jpg)
 
-[한국어](README.md) | **简体中文** | [日本語](README.ja.md)
+[한국어](README.md) | **简体中文** | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md)
 
 让夏灵犀的故事更加丰富的模组。
 《活侠传》是 Obb Studio 的游戏，特此声明本模组并非官方作品，而是非官方同人模组。
