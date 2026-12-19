@@ -2,7 +2,7 @@
 
 ![夏霊犀 非公式アップデートMOD](site/readme-banner.ja.jpg)
 
-[한국어](README.md) | [简体中文](README.zh-CN.md) | **日本語**
+[한국어](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | **日本語**
 
 夏霊犀の物語をより豊かにするMODです。
 『活侠伝』は Obb Studio のゲームであり、このMODは公式のものではない非公式ファンMODであることをお断りしておきます。
