@@ -13140,12 +13140,12 @@ CombatSkill/Desc/HRS_WL_DeepWound,深い内傷《行動不能》：偶数回合�
 CombatSkill/Name/HRS_WL_DeepWound_Pulse,深い内傷,깊은 내상
 CombatSkill/Desc/HRS_WL_DeepWound_Pulse,深い内傷《行動不能》：この回合は行動できない。,깊은 내상《행동 불능》: 이번 회합은 행동할 수 없다.
 CombatSkill/Name/HRS_WL_Mercy,手加減,봐주기
-CombatSkill/Desc/HRS_WL_Mercy,手加減《力を収める》：この回合、捅人と暗器はダメージを与えない。絶招はダメージを与える。,봐주기《힘을 거두다》: 이번 회합 찌르기와 암기는 피해를 입히지 않는다. 절초는 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Mercy,手加減《力を収める》：この回合、攻撃と暗器はダメージを与えない。絶招はダメージを与える。,봐주기《힘을 거두다》: 이번 회합 찌르기와 암기는 피해를 입히지 않는다. 절초는 피해를 입힌다.
 CombatSkill/Name/HRS_WL_RescuePlan,救出作戦,구출 작전
-CombatSkill/Desc/HRS_WL_RescuePlan,救出作戦《手加減》：備揍が手加減に変化する。使用すると次の回合の捅人と暗器のダメージがなくなる。,구출 작전《봐주기》: 맞을 준비가 봐주기로 변화한다. 사용 시 다음 회합 찌르기와 암기 피해가 사라진다.
+CombatSkill/Desc/HRS_WL_RescuePlan,救出作戦《手加減》：防御が手加減に変化する。使用すると次の回合の攻撃と暗器のダメージがなくなる。,구출 작전《봐주기》: 맞을 준비가 봐주기로 변화한다. 사용 시 다음 회합 찌르기와 암기 피해가 사라진다.
 CombatAction/HRS_WL_mercy,手加減,봐주기
 CombatSkill/Name/HRS_WL_SnakeInsert,蛇護針,사호침
-CombatSkill/Desc/HRS_WL_SnakeInsert,蛇護針《同魂蛇挿入》：捅人を命中させると同魂蛇を挿入する。一度しか使えない。,사호침《동혼사 삽입》: 찌르기를 명중 시키면 동혼사를 삽입한다. 한 번만 사용할 수 있다.
+CombatSkill/Desc/HRS_WL_SnakeInsert,蛇護針《同魂蛇挿入》：攻撃を命中させると同魂蛇を挿入する。一度しか使えない。,사호침《동혼사 삽입》: 찌르기를 명중 시키면 동혼사를 삽입한다. 한 번만 사용할 수 있다.
 CombatAction/HRS_WL_insert,蛇護針,사호침
 PlayerTalent/Name/825211,龍飛天閃,용비천섬
 PlayerTalent/Desc/825211,"[決闘]
@@ -13273,7 +13273,7 @@ CombatTalking/HRS_WL_F_SnakeTalk_02,"……霊犀の同魂蛇だ。
 CombatTalking/HRS_WL_F_SnakeTalk_03,"こいつを安全に蛟龍の口の中へ送り込むには……
 蛟龍を痺れさせる必要があるな。","이 녀석이 교룡의 입속으로 안전하게 들어가려면……
 교룡을 마비시킬 필요가 있어."
-CombatTalking/HRS_WL_F_SnakeTalk_04,救出作戦《手加減》：備揍が手加減に変化する。使用すると次の回合の捅人と暗器のダメージがなくなる。,구출 작전《봐주기》: 맞을 준비가 봐주기로 변화한다. 사용 시 다음 회합 찌르기와 암기 피해가 사라진다.
+CombatTalking/HRS_WL_F_SnakeTalk_04,救出作戦《手加減》：防御が手加減に変化する。使用すると次の回合の攻撃と暗器のダメージがなくなる。,구출 작전《봐주기》: 맞을 준비가 봐주기로 변화한다. 사용 시 다음 회합 찌르기와 암기 피해가 사라진다.
 CombatTalking/HRS_WL_F_ReadyTalk_01,……よし！　あとは近づいて、霊犀の同魂蛇を喉に放り込めばいい！,"……됐다! 이제 접근해서, 령서의 동혼사를 목에 집어넣으면 돼!"
 CombatTalking/HRS_WL_F_InsertTalk_01,"……よし！　成功だ！
 ふう……危うく食われるところだったぜ。","……됐다! 성공이다!
@@ -22671,7 +22671,7 @@ CombatTalking/HRS_Y3W_RAGE_T3_09,ぐ……ぐおおっ。,끄…… 끄어억.
 CombatSkill/Name/HRS_Y3W_RAGE_1,頭まで煮えくり返る怒り,머리 끝까지 차오른 분노
 CombatSkill/Desc/HRS_Y3W_RAGE_1,攻撃の命中率が大幅に低下する。見境なく振り回している。,공격의 명중률이 대폭 감소한다. 마구잡이로 휘두르고 있다.
 CombatSkill/Name/HRS_Y3W_RAGE_2,怒り,분노
-CombatSkill/Desc/HRS_Y3W_RAGE_2,"ダメージ1.5倍増加、捅人以外のコマンドを……
+CombatSkill/Desc/HRS_Y3W_RAGE_2,"ダメージ1.5倍増加、攻撃以外のコマンドを……
 あれ、もうかかってる？","피해 1.5배 증가, 찌르기 외의 명령을……
 어라, 이미 걸렸는데?"
 CombatSkill/Name/HRS_Y3W_RAGE_3,怒り,분노
@@ -29509,10 +29509,10 @@ Story/N_HRS_Y4D_RETIRE_006,"夏霊犀はそんなあなたを見つめ、
 조용한 땅에 작은 집을 짓고 마침내 뿌리를 내리고 평생을 살았다."
 PlayerTalent/Name/825219,蚩尤霧,치우무
 PlayerTalent/Desc/825219,"[決闘]
-境界2以上の時、備揍が蚩尤霧に変化","[결투]
+境界2以上の時、防御が蚩尤霧に変化","[결투]
 축기가 2 이상일 때, 맞을 준비가 치우무로 변화"
 CombatSkill/Name/HRS_WL_ChiyouFog_1,蚩尤霧,치우무
-CombatSkill/Desc/HRS_WL_ChiyouFog_1,境界2以上の時、備揍が蚩尤霧に変化する。気力を20消費して高確率で攻撃を回避し、今回の戦闘中、相手の抗毒・抗麻を30下げる（累積可能）。相手が攻撃に成功すると元に戻る。,"축기가 2 이상일 때, 맞을 준비가 치우무로 변화한다. 기력 20을 소모하며 공격을 높은 확률로 회피하고, 이번 전투 동안 상대의 항독, 항마를 30 깎는다(누적 가능). 상대가 공격에 성공하면 원래대로 돌아온다."
+CombatSkill/Desc/HRS_WL_ChiyouFog_1,境界2以上の時、防御が蚩尤霧に変化する。気力を20消費して高確率で攻撃を回避し、今回の戦闘中、相手の抗毒・抗麻を30下げる（累積可能）。相手が攻撃に成功すると元に戻る。,"축기가 2 이상일 때, 맞을 준비가 치우무로 변화한다. 기력 20을 소모하며 공격을 높은 확률로 회피하고, 이번 전투 동안 상대의 항독, 항마를 30 깎는다(누적 가능). 상대가 공격에 성공하면 원래대로 돌아온다."
 CombatAction/HRS_WL_chiyou,蚩尤霧,치우무
 CombatSkill/Name/HRS_WL_ChiyouFogDebuff,蚩尤霧,치우무
 CombatSkill/Desc/HRS_WL_ChiyouFogDebuff,蚩尤霧の霧に包まれ、抗毒・抗麻が下がった。攻撃に成功すると元に戻る。,치우무의 안개에 휩싸여 항독·항마가 깎였다. 공격에 성공하면 원래대로 돌아온다.
