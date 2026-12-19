@@ -42,9 +42,9 @@ CombatSkill/Desc/HRS_Support_825,,"하령서《독공 같은 구공》: 상대�
 Story/O_extra_999_changeheart_002,,거침없고 솔직해야지
 Story/D_extra_999_changeheart_001,,"거침없고 솔직하며, 모든 일에 신념을 가져야지."
 Story/D_extra_999_changeheart_003,,서방님. 빨리 가시죠. 어머님이 기다리시겠어요.
-Story/D_extra_999_changeheart_004,,령서? 정말 너가 내 아내야?
+Story/D_extra_999_changeheart_004,,령서? 정말 네가 내 아내야?
 Story/D_extra_999_changeheart_005,,이제 와서 무슨 소릴 하는 거야? 당연하지. 혼례를 올린 게 벌써 몇 년 전 일인데.
-Story/D_extra_999_changeheart_006,,"……아하하, 그랬지?! 나도 참 복이 많아, 너가 내 아내라니, 무척이나 행복해."
+Story/D_extra_999_changeheart_006,,"……아하하, 그랬지?! 나도 참 복이 많아, 네가 내 아내라니, 무척이나 행복해."
 Story/D_extra_999_changeheart_007,,"갑자기 부끄럽게 왜 그래? 서방님도 참 질리지도 않는구나. 알겠어, 특별히 오늘은 내가 저녁을 할게, 네 부모께도 잘 보이고 싶으니까."
 Story/D_extra_999_changeheart_008,,오? 진짜? 어떤 걸 만들 건데?
 Story/D_extra_999_changeheart_009,,응? 만들다니?
@@ -52,7 +52,7 @@ Story/D_extra_999_changeheart_010,,"산에서 독지네랑 독개구리, 독새�
 Story/D_extra_999_changeheart_011,,??! 그걸 어떻게 먹어? 적어도 요리는 하는 거지?!
 Story/D_extra_999_changeheart_012,,"무슨 소리 하는 거야? 당연히 생으로 먹어야지! 통째로 입안에 넣고, 바로 그대로 삼켜 목구멍으로 넘기는 거야."
 Story/D_extra_999_changeheart_013,,"그 살아있는 그 생물 특유의 꿈틀거리는 촉감과, 생 마지막 순간에 뽑아내는 최고의 독을 즐기는 거지."
-Story/D_extra_999_changeheart_014,,"따라와, 서방님 너가 바위를 옮기면, 내가 싹 다 잡아줄게!"
+Story/D_extra_999_changeheart_014,,"따라와, 서방님 네가 바위를 옮기면, 내가 싹 다 잡아줄게!"
 Story/D_extra_999_changeheart_015,,"{size=40}……자, 잠깐 기다려!{/size}"
 Story/N_extra_999_changeheart_001,,당신은 입안에 독의 쓴맛과 비린맛이 느껴진 채로 일어났다.
 Story/N_extra_999_changeheart_002,,"깨어났을 때는 아무것도 기억나지 않았으니, 다행인지 불행인지 알 수 없었다."
@@ -148,7 +148,7 @@ Story/D_extra_haryeongseo_feast_table_045,,"소개할게. 이 사람은 이령 �
 나랑 마찬가지로 묘강 무령교의 무녀야.
 우연히 마주쳐서 같이 들어왔어."
 Story/D_extra_haryeongseo_feast_table_047,,"그 적사부가, 아무래도 ‘그것’인가 보네."
-Story/D_extra_haryeongseo_feast_table_048,,그게 너가 말한 무령교의 침투하는 방법이야?
+Story/D_extra_haryeongseo_feast_table_048,,그게 네가 말한 무령교의 침투하는 방법이야?
 Story/D_extra_haryeongseo_feast_table_049,,"소리가 전혀 안 들리던데, 당문의 무음향과 되게 비슷하네."
 Story/D_extra_haryeongseo_feast_table_050,,"대체 어떻게 들어온 거야?
 방금 소리가 전혀 안 들린 거랑 관련 있어?"
@@ -274,7 +274,7 @@ Story/D_extra_haryeongseo_feast_study_045,,"마침 좋은 기회다~ 싶었지.
 Story/D_extra_haryeongseo_feast_study_046,,언…… 언니……
 Story/D_extra_haryeongseo_feast_study_047,,난 언니한테 해준 것도 없는데…… 왜 이렇게 잘해주는 거야.
 Story/D_extra_haryeongseo_feast_study_048,,어머~ 이 기지배~
-Story/D_extra_haryeongseo_feast_study_049,,이 망할 기지배~ 이젠 너가 무령교의 얼굴인데~ 당당해져야지~?
+Story/D_extra_haryeongseo_feast_study_049,,이 망할 기지배~ 이젠 네가 무령교의 얼굴인데~ 당당해져야지~?
 Story/D_extra_haryeongseo_feast_study_050,,알아. 잠시만……
 Story/T_extra_haryeongseo_feast_study_051,,……
 Story/T_extra_haryeongseo_feast_study_052,,난 이제 제자리로 돌아가야겠다.
@@ -493,7 +493,7 @@ Story/D_extra_haryeongseo_fortress_bokon_085,,어떻습니까? 대답을 해주�
 Story/D_extra_haryeongseo_fortress_bokon_086,,……소승은……
 Story/D_extra_haryeongseo_fortress_bokon_087,,"자, 자. 여기까지 하시지요. 이미 결판은 난 거 같으니,
 이쯤에서 모두 해산하시는 게 좋을 것 같습니다."
-Story/D_extra_haryeongseo_fortress_bokon_088,,{size=40}너가 뭔데 껴들어? 복온의 대답을 들어야겠다!{/size}
+Story/D_extra_haryeongseo_fortress_bokon_088,,{size=40}네가 뭔데 껴들어? 복온의 대답을 들어야겠다!{/size}
 Story/D_extra_haryeongseo_fortress_bokon_089,,"그래! 왜 조정의 썩은 놈들은 냅두고, 여기 와서 설법인데?!
 깨달음은 그 놈들이 필요하지, 우리가 필요하냐?"
 Story/D_extra_haryeongseo_fortress_bokon_090,,"그 대답은 제가 해드리겠습니다. 이곳은 촉중 당문의 영역입니다.
@@ -549,7 +549,7 @@ Story/D_extra_haryeongseo_fortress_bokon_111,,"괜찮아? 아니…… 왜 껴�
 Story/D_extra_haryeongseo_fortress_bokon_112,,"자, 마셔."
 Story/D_extra_haryeongseo_fortress_bokon_113,,"오, 진짜 괜찮은데? 고마워, 령서야."
 Story/D_extra_haryeongseo_fortress_bokon_114,,"아오…… 저 땡중놈을 쳐맞게 하려 한 건데,
-왜 너가 대신 맞고 난리야."
+왜 네가 대신 맞고 난리야."
 Story/D_extra_haryeongseo_fortress_bokon_115,,고맙습니다. 두 분 다.
 Story/D_extra_haryeongseo_fortress_bokon_116,,응? 난 왜?
 Story/D_extra_haryeongseo_fortress_bokon_117,,"부끄럽게도, 소승이 반박할 수가 없더군요. 령서 낭자가 감복했다고
@@ -630,7 +630,7 @@ Story/D_extra_haryeongseo_fortress_friend_015,,"아니, 이번엔 좀 달라."
 Story/D_extra_haryeongseo_fortress_friend_016,,"아, 돈이구나, 잠깐만, 전낭이……"
 Story/D_extra_haryeongseo_fortress_friend_017,,"조활, 우리 친구할래?"
 Story/D_extra_haryeongseo_fortress_friend_018,,어? 갑자기?
-Story/D_extra_haryeongseo_fortress_friend_019,,"너가 억지로 내 마음을 편하게 해준다고
+Story/D_extra_haryeongseo_fortress_friend_019,,"네가 억지로 내 마음을 편하게 해준다고
 호의를 베풀려는 걸 전부 거래와 연관 짓는 게 마음에 안 들어."
 Story/D_extra_haryeongseo_fortress_friend_020,,"이제 충분히 알았어. 넌 좋은 사람이야.
 산채에서부터 쭉 나를 도와주려 하고 있지.
@@ -724,10 +724,10 @@ Story/D_extra_haryeongseo_gangneung_hangout_020,,"고맙다고 말할 시간에 
 어디 가서 친구라고 좀 자랑스럽게 말할 수 있게."
 Story/D_extra_haryeongseo_gangneung_hangout_021,,"고마워. 령서. 하지만 이런 건 일상이라……
 굳이 화내주지 않아도 돼."
-Story/D_extra_haryeongseo_gangneung_hangout_022,,"그런 걸 당연하게 여기지 마. 너가 뭐가 꿀릴 게 있다고 그래?
+Story/D_extra_haryeongseo_gangneung_hangout_022,,"그런 걸 당연하게 여기지 마. 네가 뭐가 꿀릴 게 있다고 그래?
 남을 함부로 욕하는 이들이야말로 꿀릴 게 있으니
 남을 까내려야 직성이 풀리는 사람들이야.
-너가 부족한 점이 뭐가 있어?"
+네가 부족한 점이 뭐가 있어?"
 Story/D_extra_haryeongseo_gangneung_hangout_023,,……못생겼지.
 Story/D_extra_haryeongseo_gangneung_hangout_024,,그런 걸 신경 쓰는 거야? 한심하긴.
 Story/D_extra_haryeongseo_gangneung_hangout_025,,"넌 겨우 외견으로 판단하기엔 너무 괜찮은 사람이니까,
@@ -735,7 +735,7 @@ Story/D_extra_haryeongseo_gangneung_hangout_025,,"넌 겨우 외견으로 판단
 Story/D_extra_haryeongseo_gangneung_hangout_026,,……!!
 Story/T_extra_haryeongseo_gangneung_hangout_027,,령서가 이런 말을 한다고……?
 Story/D_extra_haryeongseo_gangneung_hangout_028,,"그리고 생각보다 네 외모를 보고도 괜찮다고 생각하는 사람들이 있어.
-너가 그렇게 생각하는 건 그 사람들에게 잘못하는 거라고."
+네가 그렇게 생각하는 건 그 사람들에게 잘못하는 거라고."
 Story/D_extra_haryeongseo_gangneung_hangout_029,,"내 친부모도 나를 못생겼다고 버렸는데……
 내가 어찌 그런 사람이 있을 거라 기대하겠어."
 Story/D_extra_haryeongseo_gangneung_hangout_030,,"어휴, 왜케 징징대? 적어도 나는 못생겼다고 생각 안 해."
@@ -793,7 +793,7 @@ Story/D_extra_haryeongseo_gangneung_hangout_063,,"후후, 그래, 좋아. 바로
 그리고 그다음에는……"
 Story/D_extra_haryeongseo_gangneung_hangout_064,,응~ 니가 뭘 할 수 있는데~
 Story/D_extra_haryeongseo_gangneung_hangout_065,,그뜨구로 츠믈흐믄~ 그믄 은들 줄 을아~
-Story/D_extra_haryeongseo_gangneung_hangout_066,,"말만 그렇게 하면 너가 센 줄 알아?
+Story/D_extra_haryeongseo_gangneung_hangout_066,,"말만 그렇게 하면 네가 센 줄 알아?
 누가 보면 무림맹주인 줄 알겠어? 꼬우면 한 번 붙어보던가."
 Story/D_extra_haryeongseo_gangneung_hangout_067,,"아, 남을 해치지 않겠다고 말해버려서 못 싸우던가? 하하하!
 진짜 바보 같네."
@@ -808,7 +808,7 @@ Story/D_extra_haryeongseo_gangneung_hangout_072,,"내가 사람을 잘못 봤나
 이딴 버러지 같은 놈을 친구로 여기다니."
 Story/D_extra_haryeongseo_gangneung_hangout_073,,"그래, 네 소문과 난폭함을 알고 있었는데도 신의를 가진 내가 잘못이겠지."
 Story/D_extra_haryeongseo_gangneung_hangout_074,,"그래도 너 같은 쓰레기와 한 약속도 약속이라,
-너가 말한 대로 남을 해치지 않겠다는 약조를 했으니
+네가 말한 대로 남을 해치지 않겠다는 약조를 했으니
 너와 어찌 싸우겠어? 그저 마음의 연을 끊고 넘어갈 수밖에 없겠네."
 Story/D_extra_haryeongseo_gangneung_hangout_075,,앞으로 나한테 아는 척하지 마. 쓰레기.
 Story/O_extra_haryeongseo_gangneung_hangout_076,,비웃고 넘긴다.
@@ -869,7 +869,7 @@ Story/D_extra_haryeongseo_gangneung_iling_017,,"놀래켜주려고~ 했지~
 Story/D_extra_haryeongseo_gangneung_iling_018,,어째~ 사내까지 끼고 잘 놀구만 있냐~ 연락은 하나도 안 하고선~
 Story/D_extra_haryeongseo_gangneung_iling_019,,"그건 미안, 무령교 사람들이 워낙 독해야지.
 편지를 보냈다간 주술로 내 위치를 점치는 건 일도 아니니까."
-Story/D_extra_haryeongseo_gangneung_iling_020,,그래도 너가~ 생각이라는 걸~~
+Story/D_extra_haryeongseo_gangneung_iling_020,,그래도 네가~ 생각이라는 걸~~
 Story/D_extra_haryeongseo_gangneung_iling_021,,하는구나~ 이 언니는 기뻐~
 Story/D_extra_haryeongseo_gangneung_iling_022,,요새도 생쥐나 지네~ 날로 먹고 다니는 건 아니지~?
 Story/D_extra_haryeongseo_gangneung_iling_023,,그…… 그건 수련이잖아. 무령교 사람이면 다 하는……!
@@ -995,7 +995,7 @@ Story/D_extra_haryeongseo_gangneung_iling_112,,"정말? 그래, 부탁 좀 하�
 중원 요리 몇 개 좀 가르쳐줘. 맛 좋은 걸로.
 나중에 무령교에 돌아가서도 동생들과 언니들한테 한번 해주면 다들 좋아할 거야.
 한 번도 귀주를 벗어난 적 없는 이들이 태반이니까."
-Story/D_extra_haryeongseo_gangneung_iling_113,,"아, 그러고 보니 너가 중원에 온 지도 벌써 몇 달이 지났네.
+Story/D_extra_haryeongseo_gangneung_iling_113,,"아, 그러고 보니 네가 중원에 온 지도 벌써 몇 달이 지났네.
 슬슬 무령교 생활이 그리운 거 아냐?"
 Story/D_extra_haryeongseo_gangneung_iling_114,,"후훗, 그럴 일은 없어.
 이제야 겨우 내가 우물에 갇혀있던 뱀이라는 걸 느끼고 있는걸?"
@@ -1118,7 +1118,7 @@ Story/D_extra_haryeongseo_gangneung_iling_alba_073,,좀 짜긴 했지만~
 Story/D_extra_haryeongseo_gangneung_iling_alba_074,,"예, 제가 가르쳐주긴 했죠. 금방 배우던데요."
 Story/D_extra_haryeongseo_gangneung_iling_alba_075,,돌아가면 사저들한테 해주겠다 그러더라고요. 참 착하단 말이죠.
 Story/D_extra_haryeongseo_gangneung_iling_alba_076,,서아도 말야~ 남들한테 막말은 하지만~ 마음이 참 여려~
-Story/D_extra_haryeongseo_gangneung_iling_alba_077,,"중원에서~ 정파들 사이로~ 괜찮을까 생각했는데~ 독개굴 너가~
+Story/D_extra_haryeongseo_gangneung_iling_alba_077,,"중원에서~ 정파들 사이로~ 괜찮을까 생각했는데~ 독개굴 네가~
 그래도 하인 노릇을~ 좀 해줘서 다행이야~"
 Story/D_extra_haryeongseo_gangneung_iling_alba_078,,니 목숨은 알 바 아니니~ 그 목숨을 바쳐서라도~ 잘 챙겨주렴~
 Story/D_extra_haryeongseo_gangneung_iling_alba_079,,어찌 말씀을 그렇게 하십니까!
@@ -1221,7 +1221,7 @@ Story/D_extra_haryeongseo_gangneung_scholar_005,,아니……
 Story/D_extra_haryeongseo_gangneung_scholar_006,,"이렇게 말을 들어도 할 수 있는 말이 없어 그렇게 저느냐?
 네놈들이 무공도 못하는 것이, 언변도 딸려 말도 못하니,
 내가 이 강릉에 와 너처럼 쓸모없는 쓰레기는 처음 보는구나."
-Story/D_extra_haryeongseo_gangneung_scholar_007,,"그래, 왜 너가 앞담을 깠는지 이제 알겠다.
+Story/D_extra_haryeongseo_gangneung_scholar_007,,"그래, 왜 네가 앞담을 깠는지 이제 알겠다.
 평생을 유명해지지 못할 자기 처지를 깨닫고 남들에 대한 자격지심만 뇌수에 차올라 빠지지 않는 거겠지."
 Story/D_extra_haryeongseo_gangneung_scholar_008,,"저기 저 내 친구는 남궁세가의 친구로 와 네놈들이 평생 들여 만나지 못할 이들과 얼굴을 맞대고 대화할 것인데, 니들은 그런 기회조차 있었느냐?
 얼굴 꼬라지를 보아하니 나이가 환갑은 되어 보이거늘,
@@ -1272,9 +1272,9 @@ Story/D_extra_haryeongseo_y1m10_pre_003,,{size=40}령서야!{/size}
 Story/D_extra_haryeongseo_y1m10_pre_004,,!!
 Story/D_extra_haryeongseo_y1m10_pre_005,,조활. 깜짝 놀랐네.
 Story/D_extra_haryeongseo_y1m10_pre_006,,"응, 준비해야 할 게 이것저것 있어서 마침 외성 근처로 나왔는데,
-너가 보이길래."
+네가 보이길래."
 Story/D_extra_haryeongseo_y1m10_pre_007,,어라? 방금 뭔가 숨기지 않았어?
-Story/D_extra_haryeongseo_y1m10_pre_008,,내가 숨기든 말든 너가 무슨 상관인데?
+Story/D_extra_haryeongseo_y1m10_pre_008,,내가 숨기든 말든 네가 무슨 상관인데?
 Story/D_extra_haryeongseo_y1m10_pre_009,,"야, 말 튼 지 이제 한두 달은 됐는데
 슬슬 이 정도는 상관해도 되는 거 아니야? 거참 너무하네."
 Story/D_extra_haryeongseo_y1m10_pre_010,,"말 튼 지 한 달이 됐든 일 년이 됐든, 네 외모가 변하니?
@@ -1334,7 +1334,7 @@ Story/D_extra_haryeongseo_y1m10_pre_045,,"그러네? 그건 생각 못했네.
 어쩐지 네가 점점 독지네를 삼킨 독노린재로 보이더라."
 Story/D_extra_haryeongseo_y1m10_pre_046,,이젠 곤충이냐? 으…… 냄새. 한동안 코 막힐 일은 없겠네.
 Story/D_extra_haryeongseo_y1m10_pre_047,,오호…… 뭐야? 제법인데?
-Story/D_extra_haryeongseo_y1m10_pre_048,,"너가 봐줘서잖아.
+Story/D_extra_haryeongseo_y1m10_pre_048,,"네가 봐줘서잖아.
 중간중간 일부러 이상한 데 암기 던지는 거 다 봤거든?"
 Story/D_extra_haryeongseo_y1m10_pre_049,,어라? 그걸 눈치챘어? 제법인데?
 Story/D_extra_haryeongseo_y1m10_pre_050,,너한테 몇 번을 수업받았는데 그것도 모르겠냐?
@@ -1386,7 +1386,7 @@ Story/D_extra_haryeongseo_y1m10_pre_082,,감히 내가 어찌 그러겠어.
 Story/D_extra_haryeongseo_y1m10_pre_083,,좋아. 약속한 거다. 가서 모른 척하면 가만 안 둘 줄 알아.
 Story/D_extra_haryeongseo_y1m10_pre_084,,"다름 아닌 파촉설왕의 말인데, 당연히 그래야지."
 Story/D_extra_haryeongseo_y1m10_pre_085,,뭐야? 그 별호는? 나 설마 여기서 그렇게 불려?
-Story/D_extra_haryeongseo_y1m10_pre_086,,"어? 응, 너가 그 복온 스님을 상대로 구공으로 이겼다고
+Story/D_extra_haryeongseo_y1m10_pre_086,,"어? 응, 네가 그 복온 스님을 상대로 구공으로 이겼다고
 파촉설왕이라고 하던데?"
 Story/D_extra_haryeongseo_y1m10_pre_087,,틀림없이 너도 아는 줄 알았는데.
 Story/D_extra_haryeongseo_y1m10_pre_088,,"안타깝지만, 처음 들어."
@@ -1472,7 +1472,7 @@ Story/T_extra_haryeongseo_y1m10_pre_142,,"약속까지 한다니, 이건 또 의
 뭐…… 령서가 함부로 약속을 어길 거 같지는 않고……"
 Story/O_extra_haryeongseo_y1m10_pre_143,,그걸로 됐다
 Story/O_extra_haryeongseo_y1m10_pre_144,,아직 부족하다.
-Story/D_extra_haryeongseo_y1m10_pre_145,,"그래, 너가 그렇게까지 말한다면.
+Story/D_extra_haryeongseo_y1m10_pre_145,,"그래, 네가 그렇게까지 말한다면.
 근데 진짜 무슨 방법인지 궁금해지긴 하네."
 Story/D_extra_haryeongseo_y1m10_pre_146,,"나 조활은, 하령서를 강릉에서 만나면 절대 모른 척하지 않을 것을 맹세한다."
 Story/D_extra_haryeongseo_y1m10_pre_147,,"안 돼, 그 맹세론 좀 부족해."
@@ -1487,11 +1487,11 @@ Story/D_extra_haryeongseo_y1m10_pre_151,,"나, 하령서는 강릉에서 다쳐�
 Story/D_extra_haryeongseo_y1m10_pre_152,,억지를 들어줘서 고마워. 그럼 나도……
 Story/D_extra_haryeongseo_y1m10_pre_153,,"나 조활은, 하령서를 강릉에서 만나면 절대 모른 척하지 않을 것을 맹세한다."
 Story/D_extra_haryeongseo_y1m10_pre_154,,그리고 하령서가 다치지 않고 돌아오게 할 것을 맹세한다.
-Story/D_extra_haryeongseo_y1m10_pre_155,,너가 굳이 그래줄 필요까진 없는데 말이지.
+Story/D_extra_haryeongseo_y1m10_pre_155,,네가 굳이 그래줄 필요까진 없는데 말이지.
 Story/D_extra_haryeongseo_y1m10_pre_156,,그냥 내 나름의 각오야.
 Story/D_extra_haryeongseo_y1m10_pre_157,,"한 번 뱉은 말은 맹독과 같다.
 약속은 그릇이고, 맹세는 뚜껑이니, 깨지지 않도록 조심해야 할 것이다."
-Story/D_extra_haryeongseo_y1m10_pre_158,,"너가 한 말이니, 난 이 약속을 꼭 지켜야 해."
+Story/D_extra_haryeongseo_y1m10_pre_158,,"네가 한 말이니, 난 이 약속을 꼭 지켜야 해."
 Story/D_extra_haryeongseo_y1m10_pre_159,,……
 Story/D_extra_haryeongseo_y1m10_pre_160,,"후후, 너 말야. 내 비위를 꽤나 잘 맞추는구나."
 Story/D_extra_haryeongseo_y1m10_pre_161,,"강릉에서 보자, 조활. 원래는 거래 핑계 대고 좀 놀려고 했는데,
@@ -1582,7 +1582,7 @@ Story/D_extra_haryeongseo_y1m5_042,,"뭐 채주도 생각이 있겠지.
 Story/D_extra_haryeongseo_y1m5_043,,주술이 별거냐. 기껏해야 손발이 저리고 심장이 멈추는 정도 아닐까?
 Story/D_extra_haryeongseo_y1m5_044,,아니! 죽는 거잖아!
 Story/D_extra_haryeongseo_y1m5_045,,"에이, 솔직히 나도 오독교랑은 연이 없어서 자세한 건 모르겠다."
-Story/D_extra_haryeongseo_y1m5_046,,"저주가 있는지는 그건 너가 한번 뺏어봐라.
+Story/D_extra_haryeongseo_y1m5_046,,"저주가 있는지는 그건 네가 한번 뺏어봐라.
 자 사제야, 빨리 가자꾸나!"
 Story/D_extra_haryeongseo_y1m5_047,,예? 아니 저주 받이로 쓰려는 거였습니까?!
 Story/D_extra_haryeongseo_y1m5_048,,"아니 저주는 그렇다 쳐도, 대사형이면 모를까 저는 산적투성이인데
@@ -1615,7 +1615,7 @@ Story/D_extra_haryeongseo_y1m5_068,,앗…… 두목! 죄송합니다. 제가 �
 Story/D_extra_haryeongseo_y1m5_069,,개똥이 네놈이렸다?!
 Story/D_extra_haryeongseo_y1m5_070,,"두목, 한 번만 봐주……"
 Story/D_extra_haryeongseo_y1m5_071,,잘했다!
-Story/D_extra_haryeongseo_y1m5_072,,"개똥이 너가 아주 한량인 줄 알았는데,
+Story/D_extra_haryeongseo_y1m5_072,,"개똥이 네가 아주 한량인 줄 알았는데,
 알고 보니 이런 재주가 있었구나."
 Story/D_extra_haryeongseo_y1m5_073,,네놈은 이제 내 전속 목수다! 아주 그냥 네 솜씨를 바짝 발휘해보라!
 Story/D_extra_haryeongseo_y1m5_074,,……!
@@ -1903,7 +1903,7 @@ Story/D_extra_haryeongseo_y1m5_5_043,,……!
 Story/T_extra_haryeongseo_y1m5_5_044,,아니…… 두목이 거의 울 분위기잖아!
 Story/D_extra_haryeongseo_y1m5_5_045,,"너…… 너 이년, 내가 얼마나 잘해줬는데…… 나를 그렇게 생각하고 있었……"
 Story/D_extra_haryeongseo_y1m5_5_046,,"용서 못한다! 이 조무래기 자식! 너 때문이지?
-너가 부인한테 나쁜 영향을 준 거지!
+네가 부인한테 나쁜 영향을 준 거지!
 당포의보다 널 먼저 족쳐주마!"
 Story/D_extra_haryeongseo_y1m5_5_047,,난 아무 말도 안 했는데.
 Story/D_extra_haryeongseo_y1m5_5_048,,{size=50}어쩌라고! 너부터 죽어!{/size}
@@ -1959,7 +1959,7 @@ Story/D_extra_haryeongseo_y1m5_6_024,,"괜찮습니다. 정파들 사이에선 �
 Story/D_extra_haryeongseo_y1m5_6_025,,으잉?
 Story/D_extra_haryeongseo_y1m5_6_026,,"어이, 멧돼지."
 Story/D_extra_haryeongseo_y1m5_6_027,,으……으윽.
-Story/D_extra_haryeongseo_y1m5_6_028,,"비록 너가 날 감금하고 모욕하려 한 건 맞지만,
+Story/D_extra_haryeongseo_y1m5_6_028,,"비록 네가 날 감금하고 모욕하려 한 건 맞지만,
 넌 나를 납치한 사람들을 죽여주고 또 나쁘지 않은 대우를 해주려고
 노력을 했지."
 Story/D_extra_haryeongseo_y1m5_6_029,,"그러니까 경고 정돈 해줄게, 오늘 준비한 결혼식 음식들,
@@ -1967,7 +1967,7 @@ Story/D_extra_haryeongseo_y1m5_6_029,,"그러니까 경고 정돈 해줄게, 오
 Story/D_extra_haryeongseo_y1m5_6_030,,!!
 Story/D_extra_haryeongseo_y1m5_6_031,,뭣……! 어느 틈에……? 넌 창고에만 있었는데……
 Story/D_extra_haryeongseo_y1m5_6_032,,"무령교의 무녀가 그 정도도 못할까?
-너가 날 진심으로 취하려 했다면 바로 죽였을 건데."
+네가 날 진심으로 취하려 했다면 바로 죽였을 건데."
 Story/D_extra_haryeongseo_y1m5_6_033,,"못생긴 주제에 쓸데없이 친절해가지고. 암튼, 난 경고했어.
 당문 제자들, 고마워, 이제 볼일 다 봤어."
 Story/D_extra_haryeongseo_y1m5_6_034,,"하하, 저 여자, 농담이 아닌 거 같은데?"
@@ -2029,7 +2029,7 @@ Story/D_extra_haryeongseo_y1m5_7_032,,이 매정한 녀석!
 Story/D_extra_haryeongseo_y1m5_7_033,,"다행히 여인이 한 명 있어서 헷갈릴 일은 없었는데……
 산적을 잘못 데려온 걸 수도요."
 Story/D_extra_haryeongseo_y1m5_7_034,,"헉! 그럼 우리가 저 녹림호걸의 부하를 한 명 뺏은 꼴이로구나!
-사제야, 너가 빨리 돌아가서 채주의 부하가 돼 주거라.
+사제야, 네가 빨리 돌아가서 채주의 부하가 돼 주거라.
 채주의 오른팔까지는 무리고,
 아마 오른 엄지발가락쯤은 될 수 있지 않겠냐?"
 Story/D_extra_haryeongseo_y1m5_7_035,,"개뿔, 그럼 대사형은 산적의 부인을 뺏었으니
@@ -2116,7 +2116,7 @@ Story/D_extra_haryeongseo_y1m5_7_080,,"령서 아가씨. 그런 말 마십쇼. �
 이는 마땅히 손님이라 할 만합니다."
 Story/D_extra_haryeongseo_y1m5_7_081,,"아니, 진짜로 나는……"
 Story/D_extra_haryeongseo_y1m5_7_082,,"그래그래, 사제야. 이 사형은 이제 어디를 좀 들러야겠으니,
-너가 손님대접을 좀 해라."
+네가 손님대접을 좀 해라."
 Story/T_extra_haryeongseo_y1m5_7_083,,"저 여자, 아까부터 날 의심스러운 눈초리로 보는 것이 아무래도……
 내가 누군지 눈치챈 모양이니 빠르게 튀어야겠어."
 Story/D_extra_haryeongseo_y1m5_7_084,,예? 아니 어디를 또 그렇게 가십니까?
@@ -2142,7 +2142,7 @@ Story/T_extra_haryeongseo_y1m5_7_097,,"이 이상 빚지면…… 무령교에 �
 근처 산골짜기에서 먹을 걸 좀 찾아봐야겠다.
 창고보단 벌레나 산짐승들이 더 많을 테니……"
 Story/T_extra_haryeongseo_y1m5_7_098,,"무령교에도 어차피 금방 돌아가야 하고, 굳이 빚을 늘리지는 말자."
-Story/D_extra_haryeongseo_y1m5_7_099,,"먼저 일어나 볼게. 아, 그리고 너가 창고에서 챙겼던 그 비급,
+Story/D_extra_haryeongseo_y1m5_7_099,,"먼저 일어나 볼게. 아, 그리고 네가 창고에서 챙겼던 그 비급,
 가져도 돼. 어차피 난 다 익히기도 했고."
 Story/D_extra_haryeongseo_y1m5_7_100,,"아, 역시 아가씨 거였나요."
 Story/T_extra_haryeongseo_y1m5_7_101,,"역시 경계를 하시는군…… 하긴,
@@ -2174,7 +2174,7 @@ Story/D_extra_haryeongseo_y1m7_013,,"젠장, 암기도 다 떨어졌고…… �
 진짜 힘들어 죽겠네. 가출하면 개고생이라더니……"
 Story/D_extra_haryeongseo_y1m7_014,,"어라, 령서 아가씨. 여기서 뭐 하시는 겁니까?"
 Story/D_extra_haryeongseo_y1m7_015,,"……? 아, 그때의 당문 제자……"
-Story/D_extra_haryeongseo_y1m7_016,,뭐야. 너가 왜 여기 있어? 내 뒤를 밟은 거야?
+Story/D_extra_haryeongseo_y1m7_016,,뭐야. 네가 왜 여기 있어? 내 뒤를 밟은 거야?
 Story/D_extra_haryeongseo_y1m7_017,,"아뇨. 나무하러 왔는데요.
 제 뒤에 가득 담긴 땔감은 장식으로 보이십니까?"
 Story/D_extra_haryeongseo_y1m7_018,,"누가 산 한복판에서 원숭이랑 말싸움하고 있길래.
@@ -2194,7 +2194,7 @@ Story/D_extra_haryeongseo_y1m7_023,,"여기 뒷산의 벌레들은 죄다 원숭
 당문 사람들도 여기서 벌레 채집은 안 한다고요."
 Story/D_extra_haryeongseo_y1m7_024,,"하아, 독개구리를 삼킨 독물고기 같이 생겨놓고선,
 남의 일에 왜 그리 참견이니?
-너가 그때 산적들한테서 구해준 건 감사도 표했고,
+네가 그때 산적들한테서 구해준 건 감사도 표했고,
 그래서 비급도 줬잖아. 그냥 내버려둬. 내가 알아서 하려니까."
 Story/D_extra_haryeongseo_y1m7_025,,독개구리를 삼킨 독물고기……?
 Story/N_extra_haryeongseo_y1m7_002,,끼익! 킥 끽 끼익!
@@ -2205,7 +2205,7 @@ Story/D_extra_haryeongseo_y1m7_027,,"아니…… 애초에 왜 벌레를 자꾸
 그냥 제가 밥 한번 사드릴게요. 따라오세요."
 Story/D_extra_haryeongseo_y1m7_028,,"애초에 그쪽 덕분에 번 돈이 있으니까.
 뭘 주실 필요도 없어요. 제가 은혜 한 번 갚는다고 생각하세요."
-Story/D_extra_haryeongseo_y1m7_029,,"뭐? 너가 언제 나 덕분에 돈을 벌었어?
+Story/D_extra_haryeongseo_y1m7_029,,"뭐? 네가 언제 나 덕분에 돈을 벌었어?
 너랑 나랑 한 번밖에 안 봤는데."
 Story/D_extra_haryeongseo_y1m7_030,,"거 참 말 많네, 아가씨랑 대사형이랑 셋이서 산적 토벌을 했는데,
 몫을 나랑 대사형이랑만 나눠가졌잖아요.
@@ -2346,7 +2346,7 @@ Story/D_extra_haryeongseo_y1m7_2_048,,"이래봬도 나름 익숙해. 이것도 
 Story/D_extra_haryeongseo_y1m7_2_049,,"무령교의 무녀는 독충을 직접 먹으며 독에 대한 저항력을 단련하거든,
 살아있고 생생할수록 효과가 있다고 믿고."
 Story/D_extra_haryeongseo_y1m7_2_050,,"그리고 이거…… 만두라는 거 사람 머리 같아서 징그러운데……
-그냥 너가 먹어."
+그냥 네가 먹어."
 Story/T_extra_haryeongseo_y1m7_2_006,,벌레는 괜찮은데…… 만두는 안 괜찮은 건가? 거참…… 신기하네.
 Story/D_extra_haryeongseo_y1m7_2_051,,"약선요리를 먹으며 항독, 항마를 단련하기는 하죠.
 그래도 그건 요리의 일종인걸요.
@@ -2436,7 +2436,7 @@ Story/D_extra_haryeongseo_y1m7_2_094,,"아무튼, 령서라고 부르면 되는 
 Story/D_extra_haryeongseo_y1m7_2_095,,"그래, 좋네. 하, 진짜 살 거 같다…… 그래,
 거래를 하면 되는 거구나, 그러면 누구한테 빚질 걱정이 없네."
 Story/D_extra_haryeongseo_y1m7_2_096,,빚지는 게 싫어?
-Story/D_extra_haryeongseo_y1m7_2_097,,너가 신경 쓸 게 아냐. 독새를 삼킨 독개구리 같은 게.
+Story/D_extra_haryeongseo_y1m7_2_097,,네가 신경 쓸 게 아냐. 독새를 삼킨 독개구리 같은 게.
 Story/D_extra_haryeongseo_y1m7_2_098,,……
 Story/D_extra_haryeongseo_y1m7_2_099,,적어도 하나로 통일을 하던가. 독개구리 그놈 참 삼킨 것도 많네.
 Story/D_extra_haryeongseo_y1m7_2_100,,"네 표정이 워낙 다양해서 하나로 비유를 못하겠는걸,
@@ -2461,7 +2461,7 @@ Story/D_extra_haryeongseo_y1m7_2_110,,"그거 다행이네. 좀 대화나 하자
 Story/D_extra_haryeongseo_y1m7_3_001,,"아, 령서야. 지금까지 어디서 머무르고 있었어?"
 Story/D_extra_haryeongseo_y1m7_3_002,,"산가의 동굴에서 머물렀지.
 물이 흐르는 동굴이 있길래, 그곳에 자리를 잡고 있어."
-Story/D_extra_haryeongseo_y1m7_3_003,,그럼 안 되지. 너가 당문의 영역에 온 이상 넌 당문의 손님이야.
+Story/D_extra_haryeongseo_y1m7_3_003,,그럼 안 되지. 네가 당문의 영역에 온 이상 넌 당문의 손님이야.
 Story/D_extra_haryeongseo_y1m7_3_004,,"당문의 외성에서 머무는 건 어때? 머물기에도 안전하고,
 교통이 좋은 파촉 땅에 있으니 이곳저곳 돌아보기에도 좋을 거야."
 Story/D_extra_haryeongseo_y1m7_3_005,,"우리가 지키기도 하고, 거기 있는 자들도 실력 있는 자들밖에 없으니,
@@ -2471,7 +2471,7 @@ Story/D_extra_haryeongseo_y1m7_3_007,,하지만 이 이상 빚지고 싶진 않�
 Story/D_extra_haryeongseo_y1m7_3_008,,당연히 집세를 내야지. 무슨 소리야?
 Story/D_extra_haryeongseo_y1m7_3_009,,"거기다 나한테 내는 것도 아닌, 당문의 자산으로 들어가는 거야.
 나는 지금 당문의 제자로서, 너에게 외성이란 상품을 팔고 있는 거지."
-Story/D_extra_haryeongseo_y1m7_3_010,,이걸 빚이라 생각하는 건 아마 너가 너무 순수하기 때문이겠지.
+Story/D_extra_haryeongseo_y1m7_3_010,,이걸 빚이라 생각하는 건 아마 네가 너무 순수하기 때문이겠지.
 Story/D_extra_haryeongseo_y1m7_3_011,,순수하다고? 내가?
 Story/D_extra_haryeongseo_y1m7_3_012,,……진짜 별소리를 다 듣네.
 Story/D_extra_haryeongseo_y1m7_3_013,,"내가 곧바로 방을 하나 마련해볼게.
@@ -2515,7 +2515,7 @@ Story/D_extra_haryeongseo_y1m7_qa_004,,혹시 그 사람이 비협 당포의가 
 Story/D_extra_haryeongseo_y1m7_qa_005,,"어? 응, 맞는데?"
 Story/D_extra_haryeongseo_y1m7_qa_006,,아…… 그렇군. 나쁜 사람은 아니던데……
 Story/D_extra_haryeongseo_y1m7_qa_007,,어? 우리 대사형을 알아?
-Story/D_extra_haryeongseo_y1m7_qa_008,,너가 신경 쓸 건 없어.
+Story/D_extra_haryeongseo_y1m7_qa_008,,네가 신경 쓸 건 없어.
 Story/D_extra_haryeongseo_y1m7_qa_009,,"거 참, 섭섭하게……"
 Story/T_extra_haryeongseo_y1m7_qa_001,,"령서가 되게 심란한 표정이네, 혹시 우리 대사형이 마음에 들었나?"
 Story/T_extra_haryeongseo_y1m7_qa_002,,"대사형이 매력 있는 건 알지만……
@@ -2590,9 +2590,9 @@ Story/D_extra_haryeongseo_y1m7_qa_046,,"또 소사매가 있단 말이지.
 얼굴은 토끼처럼 귀엽고 움직이는 건 다람쥐처럼 날래서,
 보고만 있으면 마음이 착 가라앉는다니까,
 아무리 힘들어도 소사매를 보면 항상 기운이 나."
-Story/D_extra_haryeongseo_y1m7_qa_047,,"흠…… 그래, 너가 그렇다면 그런 거겠지."
+Story/D_extra_haryeongseo_y1m7_qa_047,,"흠…… 그래, 네가 그렇다면 그런 거겠지."
 Story/D_extra_haryeongseo_y1m7_qa_048,,뭐야? 웃지 마.
-Story/D_extra_haryeongseo_y1m7_qa_049,,"아니, 설마 너가 편들어 줄지는 몰랐네. 깜짝 놀랐어."
+Story/D_extra_haryeongseo_y1m7_qa_049,,"아니, 설마 네가 편들어 줄지는 몰랐네. 깜짝 놀랐어."
 Story/D_extra_haryeongseo_y1m7_qa_050,,"넌 내가 그런 이야기를 듣고도 아무 얘기도 안 할 사람으로 보이니?
 불합리한 이야기를 들으면 나도 당연히 화가 나지."
 Story/D_extra_haryeongseo_y1m7_qa_051,,웃지 말라고.
@@ -2721,7 +2721,7 @@ Story/D_extra_haryeongseo_y1m7_qa_120,,"미리 말해두지만 이것도 너에�
 뭐가 흔하고 뭐가 귀한지, 거긴 무슨 값에 팔리는지."
 Story/D_extra_haryeongseo_y1m7_qa_121,,그런 걸로 거래가 돼?
 Story/D_extra_haryeongseo_y1m7_qa_122,,"당연하지, 우리 사사형한테 팔면 은자 몇 개는 받을 수 있는 정보인걸?
-너가 흔히 아는 것도, 잘만 하면 큰 가치를 가지는 법이야."
+네가 흔히 아는 것도, 잘만 하면 큰 가치를 가지는 법이야."
 Story/D_extra_haryeongseo_y1m7_qa_123,,……좋아. 생각해볼게.
 Story/N_extra_haryeongseo_y1m7_qa_001,,당신은 그렇게 말하며 만두를 크게 한입 베어 물었다.
 Story/T_extra_haryeongseo_y1m7_qa_015,,으…… 끔찍해. 진짜 사람 머리를 뜯어먹는 거 같아.
@@ -2835,7 +2835,7 @@ Story/D_extra_haryeongseo_zhaohua_050,,어머…… 이게 뭔 일이래.
 Story/D_extra_haryeongseo_zhaohua_051,,손님~ 환불은 안 됩니다~
 Story/D_extra_haryeongseo_zhaohua_052,,"에휴, 당화 저 놈, 한낮부터 계집질이라니. 이사형한테 또 죽도록 혼나야 정신 차리지."
 Story/D_extra_haryeongseo_zhaohua_053,,……
-Story/D_extra_haryeongseo_zhaohua_054,,너가 아니었구나.
+Story/D_extra_haryeongseo_zhaohua_054,,네가 아니었구나.
 Story/D_extra_haryeongseo_zhaohua_055,,"? 뭐가? 아, 쟤?"
 Story/D_extra_haryeongseo_zhaohua_056,,"에휴, 너도 헷갈려하는구나. 
 사형들도 그래가지곤, 가끔 저 놈이 잘못한 거에 내가 혼나니. 얼마나 억울한지 몰라."
@@ -21282,7 +21282,7 @@ Story/D_extra_haryeongseo_y1m10_pre_147_V1,,그…… 그 맹세론 좀 불안�
 Story/D_extra_haryeongseo_y1m10_pre_147_V2,,"에이, 그걸로는 내가 손해 보는 장사지. 하나 더 얹어 줘야 공평하지."
 Story/D_extra_haryeongseo_y1m10_pre_E01,,"하하하! 기왕 죽일 거면 말로 한번 죽여 보는 건 어때? 그놈의 애비 애미, 사촌의 팔촌까지 전부 욕해 가며 머리에 모든 피가 쏠릴 때까지 욕을 쏟아붓는 거야."
 Story/D_extra_haryeongseo_y1m10_pre_E02,,그거 나쁘지 않은걸. 황제를 말로 죽이는 여자는 내가 최초가 되는 건가?
-Story/D_extra_haryeongseo_y1m10_pre_E03,,"그래, 우리 장문인도 해내지 못한 걸, 중원에 처음 나온 너가 해내는 거지.
+Story/D_extra_haryeongseo_y1m10_pre_E03,,"그래, 우리 장문인도 해내지 못한 걸, 중원에 처음 나온 네가 해내는 거지.
 얼마나 대단해?"
 Story/N_extra_haryeongseo_y1m10_pre_E04,,"당신들은 그렇게 한동안 말로 황제를 죽이니 뭐니 하며 대화를 했고,
 아무리 이곳이 파촉 땅이라 해도 대송의 일부인 만큼, 당신의 대화를 듣던 외성의 주민들은 기겁을 했다. 그들은 당문의 기세가 다시 돌아왔다는 생각을 멈추지 못했고, 당문의 명성은 조금 올랐다."

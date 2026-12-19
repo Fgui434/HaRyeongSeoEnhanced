@@ -50,10 +50,10 @@ CombatSkill/Desc/HRS_Support_825,夏靈犀《宛如毒功的嘴功》：使對�
 Story/O_extra_999_changeheart_002,坦率直爽點好,거침없고 솔직해야지
 Story/D_extra_999_changeheart_001,做人就該坦率直爽，凡事有自己的信念。,"거침없고 솔직하며, 모든 일에 신념을 가져야지."
 Story/D_extra_999_changeheart_003,夫君，快走吧，娘該等急了。,서방님. 빨리 가시죠. 어머님이 기다리시겠어요.
-Story/D_extra_999_changeheart_004,靈犀？妳真的是我娘子嗎？,령서? 정말 너가 내 아내야?
+Story/D_extra_999_changeheart_004,靈犀？妳真的是我娘子嗎？,령서? 정말 네가 내 아내야?
 Story/D_extra_999_changeheart_005,這會兒說什麼傻話呢？那還用說，咱們都拜堂成親幾年了。,이제 와서 무슨 소릴 하는 거야? 당연하지. 혼례를 올린 게 벌써 몇 년 전 일인데.
 Story/D_extra_999_changeheart_006,"……啊哈哈，說得也是啊！我可真是好福氣，能娶到妳當娘子，
-真是快活死了。","……아하하, 그랬지?! 나도 참 복이 많아, 너가 내 아내라니, 무척이나 행복해."
+真是快活死了。","……아하하, 그랬지?! 나도 참 복이 많아, 네가 내 아내라니, 무척이나 행복해."
 Story/D_extra_999_changeheart_007,"突然說這些怪肉麻的，夫君你還真是說不膩呢。好啦，
 今晚就破例由我下廚，也想在爹娘面前好好表現嘛。","갑자기 부끄럽게 왜 그래? 서방님도 참 질리지도 않는구나. 알겠어, 특별히 오늘은 내가 저녁을 할게, 네 부모께도 잘 보이고 싶으니까."
 Story/D_extra_999_changeheart_008,喔？真的嗎？妳打算做什麼菜？,오? 진짜? 어떤 걸 만들 건데?
@@ -63,7 +63,7 @@ Story/D_extra_999_changeheart_011,啥？！那玩意兒怎麼吃啊？好歹會�
 Story/D_extra_999_changeheart_012,你在胡說什麼呀？當然是生吃啊！整隻塞進嘴裡，就這麼直接吞下肚。,"무슨 소리 하는 거야? 당연히 생으로 먹어야지! 통째로 입안에 넣고, 바로 그대로 삼켜 목구멍으로 넘기는 거야."
 Story/D_extra_999_changeheart_013,"就是要細細品嘗活物在嘴裡蠕動的滋味，
 還有牠臨死前榨出的那口極品劇毒啊。","그 살아있는 그 생물 특유의 꿈틀거리는 촉감과, 생 마지막 순간에 뽑아내는 최고의 독을 즐기는 거지."
-Story/D_extra_999_changeheart_014,跟上來，夫君你負責搬石頭，我來把牠們一網打盡！,"따라와, 서방님 너가 바위를 옮기면, 내가 싹 다 잡아줄게!"
+Story/D_extra_999_changeheart_014,跟上來，夫君你負責搬石頭，我來把牠們一網打盡！,"따라와, 서방님 네가 바위를 옮기면, 내가 싹 다 잡아줄게!"
 Story/D_extra_999_changeheart_015,{size=40}……等、等一下！{/size},"{size=40}……자, 잠깐 기다려!{/size}"
 Story/N_extra_999_changeheart_001,你嘴裡泛著毒物的苦澀與腥氣醒了過來。,당신은 입안에 독의 쓴맛과 비린맛이 느껴진 채로 일어났다.
 Story/N_extra_999_changeheart_002,醒來時什麼也不記得，也不知該說是幸還是不幸。,"깨어났을 때는 아무것도 기억나지 않았으니, 다행인지 불행인지 알 수 없었다."
@@ -184,7 +184,7 @@ Story/D_extra_haryeongseo_feast_table_045,"介紹一下，這位是李苓姊姊�
 나랑 마찬가지로 묘강 무령교의 무녀야.
 우연히 마주쳐서 같이 들어왔어."
 Story/D_extra_haryeongseo_feast_table_047,那寂蛇符，多半就是「那個」了吧。,"그 적사부가, 아무래도 ‘그것’인가 보네."
-Story/D_extra_haryeongseo_feast_table_048,這就是妳說的，巫靈教潛入的法子？,그게 너가 말한 무령교의 침투하는 방법이야?
+Story/D_extra_haryeongseo_feast_table_048,這就是妳說的，巫靈教潛入的法子？,그게 네가 말한 무령교의 침투하는 방법이야?
 Story/D_extra_haryeongseo_feast_table_049,剛剛半點聲音都沒漏出來，跟唐門的無音香挺像的啊。,"소리가 전혀 안 들리던데, 당문의 무음향과 되게 비슷하네."
 Story/D_extra_haryeongseo_feast_table_050,"妳們究竟是怎麼混進來的？
 跟方才半點聲音都聽不見有關嗎？","대체 어떻게 들어온 거야?
@@ -358,7 +358,7 @@ Story/D_extra_haryeongseo_feast_study_045,"我瞧這正是個好機會呢～
 Story/D_extra_haryeongseo_feast_study_046,姊……姊姊……,언…… 언니……
 Story/D_extra_haryeongseo_feast_study_047,我什麼都沒為姊姊做過……幹嘛對我這麼好。,난 언니한테 해준 것도 없는데…… 왜 이렇게 잘해주는 거야.
 Story/D_extra_haryeongseo_feast_study_048,哎呀～這傻丫頭～,어머~ 이 기지배~
-Story/D_extra_haryeongseo_feast_study_049,這死丫頭～往後妳就是巫靈教的門面了～得抬頭挺胸才行呀～？,이 망할 기지배~ 이젠 너가 무령교의 얼굴인데~ 당당해져야지~?
+Story/D_extra_haryeongseo_feast_study_049,這死丫頭～往後妳就是巫靈教的門面了～得抬頭挺胸才行呀～？,이 망할 기지배~ 이젠 네가 무령교의 얼굴인데~ 당당해져야지~?
 Story/D_extra_haryeongseo_feast_study_050,我知道了啦，等我一下……,알아. 잠시만……
 Story/T_extra_haryeongseo_feast_study_051,……,……
 Story/T_extra_haryeongseo_feast_study_052,我也該回自己該待的地方了。,난 이제 제자리로 돌아가야겠다.
@@ -718,7 +718,7 @@ Story/D_extra_haryeongseo_fortress_bokon_086,……小僧……,……소승은�
 Story/D_extra_haryeongseo_fortress_bokon_087,"行了行了，點到為止吧。勝負既已分曉，
 我看大夥兒也該散了。","자, 자. 여기까지 하시지요. 이미 결판은 난 거 같으니,
 이쯤에서 모두 해산하시는 게 좋을 것 같습니다."
-Story/D_extra_haryeongseo_fortress_bokon_088,{size=40}你算哪根蔥，少在這邊插嘴！我們要聽福韞給個交代！{/size},{size=40}너가 뭔데 껴들어? 복온의 대답을 들어야겠다!{/size}
+Story/D_extra_haryeongseo_fortress_bokon_088,{size=40}你算哪根蔥，少在這邊插嘴！我們要聽福韞給個交代！{/size},{size=40}네가 뭔데 껴들어? 복온의 대답을 들어야겠다!{/size}
 Story/D_extra_haryeongseo_fortress_bokon_089,"就是啊！放著朝廷那幫腐官不管，跑來這兒唸什麼經？！
 該受教訓的是那些狗官，輪得到我們嗎？","그래! 왜 조정의 썩은 놈들은 냅두고, 여기 와서 설법인데?!
 깨달음은 그 놈들이 필요하지, 우리가 필요하냐?"
@@ -804,7 +804,7 @@ Story/D_extra_haryeongseo_fortress_bokon_112,拿去，喝了。,"자, 마셔."
 Story/D_extra_haryeongseo_fortress_bokon_113,哦，真的好多了耶？謝啦，靈犀。,"오, 진짜 괜찮은데? 고마워, 령서야."
 Story/D_extra_haryeongseo_fortress_bokon_114,"嘖……我本來是想讓那臭和尚挨頓揍的，
 誰叫你傻傻衝上去替他擋刀啊。","아오…… 저 땡중놈을 쳐맞게 하려 한 건데,
-왜 너가 대신 맞고 난리야."
+왜 네가 대신 맞고 난리야."
 Story/D_extra_haryeongseo_fortress_bokon_115,多謝二位施主。,고맙습니다. 두 분 다.
 Story/D_extra_haryeongseo_fortress_bokon_116,嗯？謝我幹嘛？,응? 난 왜?
 Story/D_extra_haryeongseo_fortress_bokon_117,"說來慚愧，小僧竟無言以對。方才還以為靈犀姑娘有所感觸，
@@ -916,7 +916,7 @@ Story/D_extra_haryeongseo_fortress_friend_016,啊，原來是要銀子啊，等�
 Story/D_extra_haryeongseo_fortress_friend_017,趙活，咱們交個朋友吧？,"조활, 우리 친구할래?"
 Story/D_extra_haryeongseo_fortress_friend_018,呃？怎麼突然說這個？,어? 갑자기?
 Story/D_extra_haryeongseo_fortress_friend_019,"你明明只是想好心幫我，
-卻硬要扯成什麼交易來讓我心安，這點我可不喜歡。","너가 억지로 내 마음을 편하게 해준다고
+卻硬要扯成什麼交易來讓我心安，這點我可不喜歡。","네가 억지로 내 마음을 편하게 해준다고
 호의를 베풀려는 걸 전부 거래와 연관 짓는 게 마음에 안 들어."
 Story/D_extra_haryeongseo_fortress_friend_020,"我早就看明白了，你是個好人。
 打從山寨那時起，你就一直想幫我。
@@ -1054,10 +1054,10 @@ Story/D_extra_haryeongseo_gangneung_hangout_021,"謝謝妳，靈犀。不過這�
 Story/D_extra_haryeongseo_gangneung_hangout_022,"少把這種事當作理所當然！你有什麼好矮人一截的？
 那些動輒出口傷人的傢伙，才真是心裡有鬼，
 非得踩低別人才能圖個痛快。
-你又有哪裡比不上人了？","그런 걸 당연하게 여기지 마. 너가 뭐가 꿀릴 게 있다고 그래?
+你又有哪裡比不上人了？","그런 걸 당연하게 여기지 마. 네가 뭐가 꿀릴 게 있다고 그래?
 남을 함부로 욕하는 이들이야말로 꿀릴 게 있으니
 남을 까내려야 직성이 풀리는 사람들이야.
-너가 부족한 점이 뭐가 있어?"
+네가 부족한 점이 뭐가 있어?"
 Story/D_extra_haryeongseo_gangneung_hangout_023,……長得醜啊。,……못생겼지.
 Story/D_extra_haryeongseo_gangneung_hangout_024,就為了這種事？真沒出息。,그런 걸 신경 쓰는 거야? 한심하긴.
 Story/D_extra_haryeongseo_gangneung_hangout_025,"你這人遠不是區區皮相能衡量的，
@@ -1067,7 +1067,7 @@ Story/D_extra_haryeongseo_gangneung_hangout_026,……！！！,……!!
 Story/T_extra_haryeongseo_gangneung_hangout_027,靈犀竟然會說出這種話……？,령서가 이런 말을 한다고……?
 Story/D_extra_haryeongseo_gangneung_hangout_028,"再說了，世上覺得你這張臉順眼的人，可比你想的還多。
 你這麼看輕自己，反倒對不住那些人呢。","그리고 생각보다 네 외모를 보고도 괜찮다고 생각하는 사람들이 있어.
-너가 그렇게 생각하는 건 그 사람들에게 잘못하는 거라고."
+네가 그렇게 생각하는 건 그 사람들에게 잘못하는 거라고."
 Story/D_extra_haryeongseo_gangneung_hangout_029,"連親生父母都嫌我醜把我給扔了……
 我哪還敢奢望世上會有這種人。","내 친부모도 나를 못생겼다고 버렸는데……
 내가 어찌 그런 사람이 있을 거라 기대하겠어."
@@ -1146,7 +1146,7 @@ Story/D_extra_haryeongseo_gangneung_hangout_063,"哼哼，這還差不多。那�
 Story/D_extra_haryeongseo_gangneung_hangout_064,喔～妳又能拿我怎樣啊～,응~ 니가 뭘 할 수 있는데~
 Story/D_extra_haryeongseo_gangneung_hangout_065,『偶就先忍泥～看偶怎麼收死泥～』,그뜨구로 츠믈흐믄~ 그믄 은들 줄 을아~
 Story/D_extra_haryeongseo_gangneung_hangout_066,"光靠一張嘴就以為自己很厲害啦？
-不知道的還以為妳是武林盟主呢！不服氣就來打一場啊。","말만 그렇게 하면 너가 센 줄 알아?
+不知道的還以為妳是武林盟主呢！不服氣就來打一場啊。","말만 그렇게 하면 네가 센 줄 알아?
 누가 보면 무림맹주인 줄 알겠어? 꼬우면 한 번 붙어보던가."
 Story/D_extra_haryeongseo_gangneung_hangout_067,"喔，妳發過誓不傷人，所以動不了手是吧？哈哈哈！
 真是蠢斃了。","아, 남을 해치지 않겠다고 말해버려서 못 싸우던가? 하하하!
@@ -1168,7 +1168,7 @@ Story/D_extra_haryeongseo_gangneung_hangout_073,是啊，明知你名聲狼藉�
 Story/D_extra_haryeongseo_gangneung_hangout_074,"不過就算是對你這種垃圾許下的承諾，終究也是承諾，
 正如你說的，我立過誓不傷人，
 又怎會對你動手？只好從此一刀兩斷，權當沒這回事罷了。","그래도 너 같은 쓰레기와 한 약속도 약속이라,
-너가 말한 대로 남을 해치지 않겠다는 약조를 했으니
+네가 말한 대로 남을 해치지 않겠다는 약조를 했으니
 너와 어찌 싸우겠어? 그저 마음의 연을 끊고 넘어갈 수밖에 없겠네."
 Story/D_extra_haryeongseo_gangneung_hangout_075,以後別再來跟我套交情。垃圾。,앞으로 나한테 아는 척하지 마. 쓰레기.
 Story/O_extra_haryeongseo_gangneung_hangout_076,嗤笑一聲走人。,비웃고 넘긴다.
@@ -1245,7 +1245,7 @@ Story/D_extra_haryeongseo_gangneung_iling_018,怎麼樣～連男人都拐在身�
 Story/D_extra_haryeongseo_gangneung_iling_019,"這點是我不對，可巫靈教那幫人實在太陰險了。
 我要是敢寄信，他們用咒術占卜出我的下落根本輕而易舉。","그건 미안, 무령교 사람들이 워낙 독해야지.
 편지를 보냈다간 주술로 내 위치를 점치는 건 일도 아니니까."
-Story/D_extra_haryeongseo_gangneung_iling_020,不過妳倒也～算是長了點腦子嘛～～,그래도 너가~ 생각이라는 걸~~
+Story/D_extra_haryeongseo_gangneung_iling_020,不過妳倒也～算是長了點腦子嘛～～,그래도 네가~ 생각이라는 걸~~
 Story/D_extra_haryeongseo_gangneung_iling_021,還知道動腦筋嘛～姊姊可真開心～,하는구나~ 이 언니는 기뻐~
 Story/D_extra_haryeongseo_gangneung_iling_022,最近該不會還拿生老鼠跟蜈蚣～當零嘴啃吧～？,요새도 생쥐나 지네~ 날로 먹고 다니는 건 아니지~?
 Story/D_extra_haryeongseo_gangneung_iling_023,那……那是修練嘛。只要是巫靈教的人都會做的……！,그…… 그건 수련이잖아. 무령교 사람이면 다 하는……!
@@ -1405,7 +1405,7 @@ Story/D_extra_haryeongseo_gangneung_iling_112,"真的？那就有勞啦。
 나중에 무령교에 돌아가서도 동생들과 언니들한테 한번 해주면 다들 좋아할 거야.
 한 번도 귀주를 벗어난 적 없는 이들이 태반이니까."
 Story/D_extra_haryeongseo_gangneung_iling_113,"啊，說起來妳來中原也過了好幾個月啦。
-差不多開始想念巫靈教的日子了吧？","아, 그러고 보니 너가 중원에 온 지도 벌써 몇 달이 지났네.
+差不多開始想念巫靈教的日子了吧？","아, 그러고 보니 네가 중원에 온 지도 벌써 몇 달이 지났네.
 슬슬 무령교 생활이 그리운 거 아냐?"
 Story/D_extra_haryeongseo_gangneung_iling_114,"呵呵，才不會呢。
 我到現在才算明白，自己以前根本是條井底之蛇。","후훗, 그럴 일은 없어.
@@ -1566,7 +1566,7 @@ Story/D_extra_haryeongseo_gangneung_iling_alba_074,是，確實是我教的。�
 Story/D_extra_haryeongseo_gangneung_iling_alba_075,她還說回去要煮給師姐們吃呢。這姑娘人真好。,돌아가면 사저들한테 해주겠다 그러더라고요. 참 착하단 말이죠.
 Story/D_extra_haryeongseo_gangneung_iling_alba_076,犀兒那孩子啊～嘴巴上總是不饒人～心腸其實軟得很～,서아도 말야~ 남들한테 막말은 하지만~ 마음이 참 여려~
 Story/D_extra_haryeongseo_gangneung_iling_alba_077,"我原本還擔心她在中原～混在正派裡頭會不會吃虧～幸好有你這
-毒蛤蟆～好歹替她當了回稱職的家丁呢～","중원에서~ 정파들 사이로~ 괜찮을까 생각했는데~ 독개굴 너가~
+毒蛤蟆～好歹替她當了回稱職的家丁呢～","중원에서~ 정파들 사이로~ 괜찮을까 생각했는데~ 독개굴 네가~
 그래도 하인 노릇을~ 좀 해줘서 다행이야~"
 Story/D_extra_haryeongseo_gangneung_iling_alba_078,你的小命本宮可不管～就算拚了這條命～也得把她伺候好囉～,니 목숨은 알 바 아니니~ 그 목숨을 바쳐서라도~ 잘 챙겨주렴~
 Story/D_extra_haryeongseo_gangneung_iling_alba_079,您怎麼能這麼說呢！,어찌 말씀을 그렇게 하십니까!
@@ -1697,7 +1697,7 @@ Story/D_extra_haryeongseo_gangneung_scholar_006,"被罵成這樣還啞口無言�
 네놈들이 무공도 못하는 것이, 언변도 딸려 말도 못하니,
 내가 이 강릉에 와 너처럼 쓸모없는 쓰레기는 처음 보는구나."
 Story/D_extra_haryeongseo_gangneung_scholar_007,"算了，我算懂你為何當面嘴賤了。
-自知這輩子出不了頭，一腦子自卑嫉妒滿得沒處宣洩罷了。","그래, 왜 너가 앞담을 깠는지 이제 알겠다.
+自知這輩子出不了頭，一腦子自卑嫉妒滿得沒處宣洩罷了。","그래, 왜 네가 앞담을 깠는지 이제 알겠다.
 평생을 유명해지지 못할 자기 처지를 깨닫고 남들에 대한 자격지심만 뇌수에 차올라 빠지지 않는 거겠지."
 Story/D_extra_haryeongseo_gangneung_scholar_008,"我那朋友以南宮世家友人身分來此，將與你們這輩子見不到的人物面
 對面交談，你們可曾有過那種機會？瞧你這副嘴臉，年紀看起來都花
@@ -1773,9 +1773,9 @@ Story/D_extra_haryeongseo_y1m10_pre_004,！！！,!!
 Story/D_extra_haryeongseo_y1m10_pre_005,趙活，嚇我一跳。,조활. 깜짝 놀랐네.
 Story/D_extra_haryeongseo_y1m10_pre_006,"嗯，要準備些東西正好來外堡附近採買，
 遠遠就看見妳了。","응, 준비해야 할 게 이것저것 있어서 마침 외성 근처로 나왔는데,
-너가 보이길래."
+네가 보이길래."
 Story/D_extra_haryeongseo_y1m10_pre_007,咦？妳剛才是不是藏了什麼？,어라? 방금 뭔가 숨기지 않았어?
-Story/D_extra_haryeongseo_y1m10_pre_008,我藏不藏關你什麼事？,내가 숨기든 말든 너가 무슨 상관인데?
+Story/D_extra_haryeongseo_y1m10_pre_008,我藏不藏關你什麼事？,내가 숨기든 말든 네가 무슨 상관인데?
 Story/D_extra_haryeongseo_y1m10_pre_009,"喂，咱們交情少說也有一兩個月了，
 這點小事還不能過問喔？未免太見外了吧。","야, 말 튼 지 이제 한두 달은 됐는데
 슬슬 이 정도는 상관해도 되는 거 아니야? 거참 너무하네."
@@ -1856,7 +1856,7 @@ Story/D_extra_haryeongseo_y1m10_pre_045,"真的耶，這我倒沒料到。
 Story/D_extra_haryeongseo_y1m10_pre_046,這回變蟲子了啊？唔……好臭，這陣子鼻子倒是不會塞了。,이젠 곤충이냐? 으…… 냄새. 한동안 코 막힐 일은 없겠네.
 Story/D_extra_haryeongseo_y1m10_pre_047,哦……不錯嘛，還挺有兩下子的？,오호…… 뭐야? 제법인데?
 Story/D_extra_haryeongseo_y1m10_pre_048,"還不是妳讓著我。
-我可都看見妳好幾次故意把暗器往偏處射了。","너가 봐줘서잖아.
+我可都看見妳好幾次故意把暗器往偏處射了。","네가 봐줘서잖아.
 중간중간 일부러 이상한 데 암기 던지는 거 다 봤거든?"
 Story/D_extra_haryeongseo_y1m10_pre_049,咦？這都被你看出來了？算你厲害。,어라? 그걸 눈치챘어? 제법인데?
 Story/D_extra_haryeongseo_y1m10_pre_050,都跟妳討教過幾回了，這點門道還看不出來？,너한테 몇 번을 수업받았는데 그것도 모르겠냐?
@@ -1923,7 +1923,7 @@ Story/D_extra_haryeongseo_y1m10_pre_083,很好，說定了。到時候敢裝傻�
 Story/D_extra_haryeongseo_y1m10_pre_084,這可是巴蜀舌王的金口玉言，哪敢不從。,"다름 아닌 파촉설왕의 말인데, 당연히 그래야지."
 Story/D_extra_haryeongseo_y1m10_pre_085,什麼鬼外號？我在這兒該不會真被人這麼叫吧？,뭐야? 그 별호는? 나 설마 여기서 그렇게 불려?
 Story/D_extra_haryeongseo_y1m10_pre_086,"咦？對啊，聽說妳靠嘴功贏過了福韞法師，
-大家就封妳為巴蜀舌王啦。","어? 응, 너가 그 복온 스님을 상대로 구공으로 이겼다고
+大家就封妳為巴蜀舌王啦。","어? 응, 네가 그 복온 스님을 상대로 구공으로 이겼다고
 파촉설왕이라고 하던데?"
 Story/D_extra_haryeongseo_y1m10_pre_087,我還以為妳早就知道了呢。,틀림없이 너도 아는 줄 알았는데.
 Story/D_extra_haryeongseo_y1m10_pre_088,很遺憾，我還是頭一回聽說。,"안타깝지만, 처음 들어."
@@ -2036,7 +2036,7 @@ Story/T_extra_haryeongseo_y1m10_pre_142,"竟連誓都發了，真叫人意外。
 Story/O_extra_haryeongseo_y1m10_pre_143,這樣就夠了,그걸로 됐다
 Story/O_extra_haryeongseo_y1m10_pre_144,還不夠。,아직 부족하다.
 Story/D_extra_haryeongseo_y1m10_pre_145,"好吧，既然妳都這麼說了。
-不過我還真好奇妳到底有什麼法子。","그래, 너가 그렇게까지 말한다면.
+不過我還真好奇妳到底有什麼法子。","그래, 네가 그렇게까지 말한다면.
 근데 진짜 무슨 방법인지 궁금해지긴 하네."
 Story/D_extra_haryeongseo_y1m10_pre_146,我趙活在此立誓，在江陵遇見夏靈犀時，絕不裝作不認識。,"나 조활은, 하령서를 강릉에서 만나면 절대 모른 척하지 않을 것을 맹세한다."
 Story/D_extra_haryeongseo_y1m10_pre_147,不行，這誓言還不太夠。,"안 돼, 그 맹세론 좀 부족해."
@@ -2055,12 +2055,12 @@ Story/D_extra_haryeongseo_y1m10_pre_151,"我夏靈犀立誓，在江陵絕不帶
 Story/D_extra_haryeongseo_y1m10_pre_152,多謝妳肯遷就我的任性。那我也……,억지를 들어줘서 고마워. 그럼 나도……
 Story/D_extra_haryeongseo_y1m10_pre_153,我趙活在此立誓，在江陵遇見夏靈犀時，絕不裝作不認識。,"나 조활은, 하령서를 강릉에서 만나면 절대 모른 척하지 않을 것을 맹세한다."
 Story/D_extra_haryeongseo_y1m10_pre_154,並且立誓，定會讓夏靈犀平安無事地回來。,그리고 하령서가 다치지 않고 돌아오게 할 것을 맹세한다.
-Story/D_extra_haryeongseo_y1m10_pre_155,你其實沒必要做到這地步的。,너가 굳이 그래줄 필요까진 없는데 말이지.
+Story/D_extra_haryeongseo_y1m10_pre_155,你其實沒必要做到這地步的。,네가 굳이 그래줄 필요까진 없는데 말이지.
 Story/D_extra_haryeongseo_y1m10_pre_156,這只是我自己的決心罷了。,그냥 내 나름의 각오야.
 Story/D_extra_haryeongseo_y1m10_pre_157,"一言既出，便如劇毒。
 約定是器皿，誓言是蓋子，須得小心別教它摔碎了。","한 번 뱉은 말은 맹독과 같다.
 약속은 그릇이고, 맹세는 뚜껑이니, 깨지지 않도록 조심해야 할 것이다."
-Story/D_extra_haryeongseo_y1m10_pre_158,這是妳說過的話，所以我一定要守住這個約定。,"너가 한 말이니, 난 이 약속을 꼭 지켜야 해."
+Story/D_extra_haryeongseo_y1m10_pre_158,這是妳說過的話，所以我一定要守住這個約定。,"네가 한 말이니, 난 이 약속을 꼭 지켜야 해."
 Story/D_extra_haryeongseo_y1m10_pre_159,……,……
 Story/D_extra_haryeongseo_y1m10_pre_160,呵呵，你這人……還挺會哄我開心的嘛。,"후후, 너 말야. 내 비위를 꽤나 잘 맞추는구나."
 Story/D_extra_haryeongseo_y1m10_pre_161,"江陵見了，趙活。本來只是想藉著買賣的名義去玩玩，
@@ -2176,7 +2176,7 @@ Story/D_extra_haryeongseo_y1m5_043,咒術能有多厲害。頂多就手腳發麻
 Story/D_extra_haryeongseo_y1m5_044,喂！這不就死了嗎！,아니! 죽는 거잖아!
 Story/D_extra_haryeongseo_y1m5_045,哎呀，老實說我跟五毒教也沒交情，詳情不太清楚。,"에이, 솔직히 나도 오독교랑은 연이 없어서 자세한 건 모르겠다."
 Story/D_extra_haryeongseo_y1m5_046,"到底有沒有詛咒，你搶過來試試不就知道了。
-走啦師弟，快出發吧！","저주가 있는지는 그건 너가 한번 뺏어봐라.
+走啦師弟，快出發吧！","저주가 있는지는 그건 네가 한번 뺏어봐라.
 자 사제야, 빨리 가자꾸나!"
 Story/D_extra_haryeongseo_y1m5_047,啥？你拿我當擋煞的替死鬼啊？！,예? 아니 저주 받이로 쓰려는 거였습니까?!
 Story/D_extra_haryeongseo_y1m5_048,"詛咒先不說，大師兄你還好，那邊滿山遍野都是山賊，
@@ -2216,7 +2216,7 @@ Story/D_extra_haryeongseo_y1m5_069,狗蛋，又是你小子幹的？！,개똥�
 Story/D_extra_haryeongseo_y1m5_070,頭目，饒命啊……,"두목, 한 번만 봐주……"
 Story/D_extra_haryeongseo_y1m5_071,幹得好！,잘했다!
 Story/D_extra_haryeongseo_y1m5_072,"原以為狗蛋你小子整天遊手好閒，
-沒料到還有這等手藝啊。","개똥이 너가 아주 한량인 줄 알았는데,
+沒料到還有這等手藝啊。","개똥이 네가 아주 한량인 줄 알았는데,
 알고 보니 이런 재주가 있었구나."
 Story/D_extra_haryeongseo_y1m5_073,從今兒起你就是老子的專屬木匠！給老子好好露兩手！,네놈은 이제 내 전속 목수다! 아주 그냥 네 솜씨를 바짝 발휘해보라!
 Story/D_extra_haryeongseo_y1m5_074,……！,……!
@@ -2592,7 +2592,7 @@ Story/D_extra_haryeongseo_y1m5_5_045,"妳……妳這臭娘們，老子對妳掏
 Story/D_extra_haryeongseo_y1m5_5_046,"饒不了你！你這小雜碎！都是你害的對吧？
 肯定是你教壞夫人的！
 老子先宰了你，再去找唐布衣算帳！","용서 못한다! 이 조무래기 자식! 너 때문이지?
-너가 부인한테 나쁜 영향을 준 거지!
+네가 부인한테 나쁜 영향을 준 거지!
 당포의보다 널 먼저 족쳐주마!"
 Story/D_extra_haryeongseo_y1m5_5_047,我明明一句話都沒說啊。,난 아무 말도 안 했는데.
 Story/D_extra_haryeongseo_y1m5_5_048,{size=50}管你那麼多！老子先宰了你！{/size},{size=50}어쩌라고! 너부터 죽어!{/size}
@@ -2662,7 +2662,7 @@ Story/D_extra_haryeongseo_y1m5_6_026,喂，野豬。,"어이, 멧돼지."
 Story/D_extra_haryeongseo_y1m5_6_027,唔……唔呃。,으……으윽.
 Story/D_extra_haryeongseo_y1m5_6_028,"雖說你把我囚禁起來、還想強逼成親，
 但你也替我殺了擄我來的人，待我也算客氣，
-沒虧待過我。","비록 너가 날 감금하고 모욕하려 한 건 맞지만,
+沒虧待過我。","비록 네가 날 감금하고 모욕하려 한 건 맞지만,
 넌 나를 납치한 사람들을 죽여주고 또 나쁘지 않은 대우를 해주려고
 노력을 했지."
 Story/D_extra_haryeongseo_y1m5_6_029,"看在這份上就提醒你一句，今天備下的喜宴酒菜，
@@ -2672,7 +2672,7 @@ Story/D_extra_haryeongseo_y1m5_6_030,！！！,!!
 Story/D_extra_haryeongseo_y1m5_6_031,什……！妳是什麼時候……？妳明明一直待在倉庫裡……,뭣……! 어느 틈에……? 넌 창고에만 있었는데……
 Story/D_extra_haryeongseo_y1m5_6_032,"堂堂巫靈教巫女，連這點小手段都辦不到嗎？
 你若真敢對我動手動腳，早一命嗚呼了。","무령교의 무녀가 그 정도도 못할까?
-너가 날 진심으로 취하려 했다면 바로 죽였을 건데."
+네가 날 진심으로 취하려 했다면 바로 죽였을 건데."
 Story/D_extra_haryeongseo_y1m5_6_033,"長得那麼醜還偏偏假好心，真是多此一舉。總之，該說的我都說了。
 唐門眾弟子，謝啦，我這邊辦完了。","못생긴 주제에 쓸데없이 친절해가지고. 암튼, 난 경고했어.
 당문 제자들, 고마워, 이제 볼일 다 봤어."
@@ -2759,7 +2759,7 @@ Story/D_extra_haryeongseo_y1m5_7_034,"唔喔！那我們豈不是搶了那綠林
 師弟，你趕緊回去頂替人家當寨主小弟吧。
 當左右手大概是沒指望了，
 勉強當個右腳大拇指應該還湊合吧？","헉! 그럼 우리가 저 녹림호걸의 부하를 한 명 뺏은 꼴이로구나!
-사제야, 너가 빨리 돌아가서 채주의 부하가 돼 주거라.
+사제야, 네가 빨리 돌아가서 채주의 부하가 돼 주거라.
 채주의 오른팔까지는 무리고,
 아마 오른 엄지발가락쯤은 될 수 있지 않겠냐?"
 Story/D_extra_haryeongseo_y1m5_7_035,"放屁！那大師兄你搶了人家山賊的壓寨夫人，
@@ -2890,7 +2890,7 @@ Story/D_extra_haryeongseo_y1m5_7_080,"靈犀姑娘言重了。唐門與五毒教
 Story/D_extra_haryeongseo_y1m5_7_081,不，我真的……,"아니, 진짜로 나는……"
 Story/D_extra_haryeongseo_y1m5_7_082,"對對對，師弟說得是。師兄我還有地方要去，
 你就替我好好招待姑娘吧。","그래그래, 사제야. 이 사형은 이제 어디를 좀 들러야겠으니,
-너가 손님대접을 좀 해라."
+네가 손님대접을 좀 해라."
 Story/T_extra_haryeongseo_y1m5_7_083,"那女人打剛才起就一直用懷疑的眼神瞄我……
 八成認出我是誰了，得趕緊開溜才行。","저 여자, 아까부터 날 의심스러운 눈초리로 보는 것이 아무래도……
 내가 누군지 눈치챈 모양이니 빠르게 튀어야겠어."
@@ -2926,7 +2926,7 @@ Story/T_extra_haryeongseo_y1m5_7_097,"再欠下去……回巫靈教之前可沒
 창고보단 벌레나 산짐승들이 더 많을 테니……"
 Story/T_extra_haryeongseo_y1m5_7_098,反正也很快就得回巫靈教了，別再多欠人情債。,"무령교에도 어차피 금방 돌아가야 하고, 굳이 빚을 늘리지는 말자."
 Story/D_extra_haryeongseo_y1m5_7_099,"我先走一步了。對了，你在倉庫順手拿的那本秘笈，
-就送你吧。反正我也早練成了。","먼저 일어나 볼게. 아, 그리고 너가 창고에서 챙겼던 그 비급,
+就送你吧。反正我也早練成了。","먼저 일어나 볼게. 아, 그리고 네가 창고에서 챙겼던 그 비급,
 가져도 돼. 어차피 난 다 익히기도 했고."
 Story/D_extra_haryeongseo_y1m5_7_100,啊，果然是姑娘的東西啊。,"아, 역시 아가씨 거였나요."
 Story/T_extra_haryeongseo_y1m5_7_101,"果然還是心存戒備啊……說得也是，
@@ -2968,7 +2968,7 @@ Story/D_extra_haryeongseo_y1m7_013,"該死，暗器也用光了……這下到�
 진짜 힘들어 죽겠네. 가출하면 개고생이라더니……"
 Story/D_extra_haryeongseo_y1m7_014,咦，靈犀姑娘。妳在這兒做什麼？,"어라, 령서 아가씨. 여기서 뭐 하시는 겁니까?"
 Story/D_extra_haryeongseo_y1m7_015,……？啊，是那時候的唐門弟子……,"……? 아, 그때의 당문 제자……"
-Story/D_extra_haryeongseo_y1m7_016,幹嘛。你怎麼會在這裡？跟蹤我啊？,뭐야. 너가 왜 여기 있어? 내 뒤를 밟은 거야?
+Story/D_extra_haryeongseo_y1m7_016,幹嘛。你怎麼會在這裡？跟蹤我啊？,뭐야. 네가 왜 여기 있어? 내 뒤를 밟은 거야?
 Story/D_extra_haryeongseo_y1m7_017,"沒有啊，我來砍柴的。
 我背後這一大捆柴火，在妳眼裡像裝飾嗎？","아뇨. 나무하러 왔는데요.
 제 뒤에 가득 담긴 땔감은 장식으로 보이십니까?"
@@ -2998,7 +2998,7 @@ Story/D_extra_haryeongseo_y1m7_024,"哈，長得跟吞了毒蛤蟆的毒魚一�
 上次你從山賊手裡救了我，我道過謝了，
 秘笈也給你了。別管我，我自己會想辦法。","하아, 독개구리를 삼킨 독물고기 같이 생겨놓고선,
 남의 일에 왜 그리 참견이니?
-너가 그때 산적들한테서 구해준 건 감사도 표했고,
+네가 그때 산적들한테서 구해준 건 감사도 표했고,
 그래서 비급도 줬잖아. 그냥 내버려둬. 내가 알아서 하려니까."
 Story/D_extra_haryeongseo_y1m7_025,吞了毒蛤蟆的毒魚……？,독개구리를 삼킨 독물고기……?
 Story/N_extra_haryeongseo_y1m7_002,吱！嘻吱吱！,끼익! 킥 끽 끼익!
@@ -3014,7 +3014,7 @@ Story/D_extra_haryeongseo_y1m7_028,"反正當初也是託妳的福才賺了點�
 不必給什麼謝禮，就當我還妳一個人情。","애초에 그쪽 덕분에 번 돈이 있으니까.
 뭘 주실 필요도 없어요. 제가 은혜 한 번 갚는다고 생각하세요."
 Story/D_extra_haryeongseo_y1m7_029,"什麼？你什麼時候託我的福賺錢了？
-我們明明才見過一次面。","뭐? 너가 언제 나 덕분에 돈을 벌었어?
+我們明明才見過一次面。","뭐? 네가 언제 나 덕분에 돈을 벌었어?
 너랑 나랑 한 번밖에 안 봤는데."
 Story/D_extra_haryeongseo_y1m7_030,"妳話真多，當初妳、我還有大師兄三個人剿滅山賊，
 戰利品卻只有我跟大師兄平分，
@@ -3205,7 +3205,7 @@ Story/D_extra_haryeongseo_y1m7_2_049,"巫靈教的巫女本來就會生吃毒蟲
 살아있고 생생할수록 효과가 있다고 믿고."
 Story/D_extra_haryeongseo_y1m7_2_050,"還有這東西……叫什麼包子的，長得跟人頭似的真瘮人……
 還是你吃吧。","그리고 이거…… 만두라는 거 사람 머리 같아서 징그러운데……
-그냥 너가 먹어."
+그냥 네가 먹어."
 Story/T_extra_haryeongseo_y1m7_2_006,生吃蟲子沒問題……反倒怕吃包子？這女人……真是奇葩。,벌레는 괜찮은데…… 만두는 안 괜찮은 건가? 거참…… 신기하네.
 Story/D_extra_haryeongseo_y1m7_2_051,"唐門確實會靠吃藥膳來練抗毒、抗麻。
 不過那好歹也算烹飪的一種嘛，
@@ -3333,7 +3333,7 @@ Story/D_extra_haryeongseo_y1m7_2_095,"對，這樣順耳多了。呼，總算活
 只要做成交易，就不用擔心欠誰人情了。","그래, 좋네. 하, 진짜 살 거 같다…… 그래,
 거래를 하면 되는 거구나, 그러면 누구한테 빚질 걱정이 없네."
 Story/D_extra_haryeongseo_y1m7_2_096,妳這麼討厭欠人人情啊？,빚지는 게 싫어?
-Story/D_extra_haryeongseo_y1m7_2_097,關你什麼事，像吞了毒鳥的毒蛤蟆似的。,너가 신경 쓸 게 아냐. 독새를 삼킨 독개구리 같은 게.
+Story/D_extra_haryeongseo_y1m7_2_097,關你什麼事，像吞了毒鳥的毒蛤蟆似的。,네가 신경 쓸 게 아냐. 독새를 삼킨 독개구리 같은 게.
 Story/D_extra_haryeongseo_y1m7_2_098,……,……
 Story/D_extra_haryeongseo_y1m7_2_099,好歹也統一一下說法吧。那隻毒蛤蟆胃口還真大，吞了那麼多東西。,적어도 하나로 통일을 하던가. 독개구리 그놈 참 삼킨 것도 많네.
 Story/D_extra_haryeongseo_y1m7_2_100,"誰叫你表情那麼豐富，一種說法哪夠形容，
@@ -3366,7 +3366,7 @@ Story/D_extra_haryeongseo_y1m7_3_001,對了，靈犀，妳這陣子都住哪兒�
 Story/D_extra_haryeongseo_y1m7_3_002,"山裡的山洞啊。
 見那兒有個帶水流的洞窟，就暫時落腳了。","산가의 동굴에서 머물렀지.
 물이 흐르는 동굴이 있길래, 그곳에 자리를 잡고 있어."
-Story/D_extra_haryeongseo_y1m7_3_003,那怎麼行。妳既然踏進了唐門的地界，就是我唐門的客人。,그럼 안 되지. 너가 당문의 영역에 온 이상 넌 당문의 손님이야.
+Story/D_extra_haryeongseo_y1m7_3_003,那怎麼行。妳既然踏進了唐門的地界，就是我唐門的客人。,그럼 안 되지. 네가 당문의 영역에 온 이상 넌 당문의 손님이야.
 Story/D_extra_haryeongseo_y1m7_3_004,"不如去唐門外堡住下吧？那裡既安全，
 又位在四通八達的巴蜀要道，妳想到處走走也方便。","당문의 외성에서 머무는 건 어때? 머물기에도 안전하고,
 교통이 좋은 파촉 땅에 있으니 이곳저곳 돌아보기에도 좋을 거야."
@@ -3379,7 +3379,7 @@ Story/D_extra_haryeongseo_y1m7_3_008,房租當然得照付啊，妳想哪去了�
 Story/D_extra_haryeongseo_y1m7_3_009,"況且這錢也不是進我口袋，是歸入唐門公帳的。
 我現在可是以唐門弟子的身分，在向妳推銷外堡這筆生意呢。","거기다 나한테 내는 것도 아닌, 당문의 자산으로 들어가는 거야.
 나는 지금 당문의 제자로서, 너에게 외성이란 상품을 팔고 있는 거지."
-Story/D_extra_haryeongseo_y1m7_3_010,妳會覺得這叫欠人情，八成是心思太單純了吧。,이걸 빚이라 생각하는 건 아마 너가 너무 순수하기 때문이겠지.
+Story/D_extra_haryeongseo_y1m7_3_010,妳會覺得這叫欠人情，八成是心思太單純了吧。,이걸 빚이라 생각하는 건 아마 네가 너무 순수하기 때문이겠지.
 Story/D_extra_haryeongseo_y1m7_3_011,單純？說我？,순수하다고? 내가?
 Story/D_extra_haryeongseo_y1m7_3_012,……真是什麼鬼話都聽過了。,……진짜 별소리를 다 듣네.
 Story/D_extra_haryeongseo_y1m7_3_013,"我這就去幫妳張羅一間房。
@@ -3440,7 +3440,7 @@ Story/D_extra_haryeongseo_y1m7_qa_004,他是不是就是飛俠唐布衣？,혹�
 Story/D_extra_haryeongseo_y1m7_qa_005,呃？對啊，正是。,"어? 응, 맞는데?"
 Story/D_extra_haryeongseo_y1m7_qa_006,哦……原來如此。人倒是不壞……,아…… 그렇군. 나쁜 사람은 아니던데……
 Story/D_extra_haryeongseo_y1m7_qa_007,咦？妳認識我們大師兄？,어? 우리 대사형을 알아?
-Story/D_extra_haryeongseo_y1m7_qa_008,少管閒事。,너가 신경 쓸 건 없어.
+Story/D_extra_haryeongseo_y1m7_qa_008,少管閒事。,네가 신경 쓸 건 없어.
 Story/D_extra_haryeongseo_y1m7_qa_009,真見外，說這話多傷感情……,"거 참, 섭섭하게……"
 Story/T_extra_haryeongseo_y1m7_qa_001,靈犀這表情怎麼悶悶不樂的，莫非是看上我們大師兄了？,"령서가 되게 심란한 표정이네, 혹시 우리 대사형이 마음에 들었나?"
 Story/T_extra_haryeongseo_y1m7_qa_002,"雖說大師兄確實很有魅力……
@@ -3543,9 +3543,9 @@ Story/D_extra_haryeongseo_y1m7_qa_046,"況且還有小師妹呢。
 얼굴은 토끼처럼 귀엽고 움직이는 건 다람쥐처럼 날래서,
 보고만 있으면 마음이 착 가라앉는다니까,
 아무리 힘들어도 소사매를 보면 항상 기운이 나."
-Story/D_extra_haryeongseo_y1m7_qa_047,哼……行吧，你說了算。,"흠…… 그래, 너가 그렇다면 그런 거겠지."
+Story/D_extra_haryeongseo_y1m7_qa_047,哼……行吧，你說了算。,"흠…… 그래, 네가 그렇다면 그런 거겠지."
 Story/D_extra_haryeongseo_y1m7_qa_048,笑什麼？不許笑。,뭐야? 웃지 마.
-Story/D_extra_haryeongseo_y1m7_qa_049,沒啦，只是沒想到妳會幫我說話，嚇了一跳。,"아니, 설마 너가 편들어 줄지는 몰랐네. 깜짝 놀랐어."
+Story/D_extra_haryeongseo_y1m7_qa_049,沒啦，只是沒想到妳會幫我說話，嚇了一跳。,"아니, 설마 네가 편들어 줄지는 몰랐네. 깜짝 놀랐어."
 Story/D_extra_haryeongseo_y1m7_qa_050,"我看起來像是聽到這種事還會裝聾作啞的人嗎？
 聽見不講理的事，我當然也會生氣啊。","넌 내가 그런 이야기를 듣고도 아무 얘기도 안 할 사람으로 보이니?
 불합리한 이야기를 들으면 나도 당연히 화가 나지."
@@ -3727,7 +3727,7 @@ Story/D_extra_haryeongseo_y1m7_qa_120,"先說好，這可不是要讓妳欠人�
 Story/D_extra_haryeongseo_y1m7_qa_121,光靠這些也能做交易？,그런 걸로 거래가 돼?
 Story/D_extra_haryeongseo_y1m7_qa_122,"那當然，這消息賣給我們四師兄，少說能換幾錠銀兩呢。
 妳習以為常的事，運作得當照樣價值不菲。","당연하지, 우리 사사형한테 팔면 은자 몇 개는 받을 수 있는 정보인걸?
-너가 흔히 아는 것도, 잘만 하면 큰 가치를 가지는 법이야."
+네가 흔히 아는 것도, 잘만 하면 큰 가치를 가지는 법이야."
 Story/D_extra_haryeongseo_y1m7_qa_123,……好吧，我考慮看看。,……좋아. 생각해볼게.
 Story/N_extra_haryeongseo_y1m7_qa_001,你說完，大口咬下一口包子。,당신은 그렇게 말하며 만두를 크게 한입 베어 물었다.
 Story/T_extra_haryeongseo_y1m7_qa_015,唔……真噁心，簡直像在啃人腦袋似的。,으…… 끔찍해. 진짜 사람 머리를 뜯어먹는 거 같아.
@@ -3864,7 +3864,7 @@ Story/D_extra_haryeongseo_zhaohua_051,客官～銀兩恕不退還喔～,손님~ 
 Story/D_extra_haryeongseo_zhaohua_052,"唉，唐和這小子，大白天的就跑來嫖妓。
 非得再被二師兄狠狠收拾一頓才肯長記性。","에휴, 당화 저 놈, 한낮부터 계집질이라니. 이사형한테 또 죽도록 혼나야 정신 차리지."
 Story/D_extra_haryeongseo_zhaohua_053,……,……
-Story/D_extra_haryeongseo_zhaohua_054,原來不是你啊。,너가 아니었구나.
+Story/D_extra_haryeongseo_zhaohua_054,原來不是你啊。,네가 아니었구나.
 Story/D_extra_haryeongseo_zhaohua_055,？什麼不是我？啊，那傢伙？,"? 뭐가? 아, 쟤?"
 Story/D_extra_haryeongseo_zhaohua_056,"唉，連妳也認錯了啊。
 師兄們也是這樣，害我三不五時就替那小子背黑鍋受罰，冤枉死了。","에휴, 너도 헷갈려하는구나. 
@@ -28498,7 +28498,7 @@ Story/D_extra_haryeongseo_y1m10_pre_E01,"哈哈哈！既然要殺，不如試試
 八竿子打不著的遠房親戚通通問候一遍，直罵到他腦充血當場氣絕。","하하하! 기왕 죽일 거면 말로 한번 죽여 보는 건 어때? 그놈의 애비 애미, 사촌의 팔촌까지 전부 욕해 가며 머리에 모든 피가 쏠릴 때까지 욕을 쏟아붓는 거야."
 Story/D_extra_haryeongseo_y1m10_pre_E02,這主意倒不錯。靠一張嘴罵死皇帝的女人，我豈不是頭一個？,그거 나쁘지 않은걸. 황제를 말로 죽이는 여자는 내가 최초가 되는 건가?
 Story/D_extra_haryeongseo_y1m10_pre_E03,"沒錯，連我們掌門都辦不到的事，妳這剛踏進中原的新人居然辦到了。
-多威風啊？","그래, 우리 장문인도 해내지 못한 걸, 중원에 처음 나온 너가 해내는 거지.
+多威風啊？","그래, 우리 장문인도 해내지 못한 걸, 중원에 처음 나온 네가 해내는 거지.
 얼마나 대단해?"
 Story/N_extra_haryeongseo_y1m10_pre_E04,"你們倆就這樣大剌剌地扯了半天怎麼把皇帝罵死，就算這兒是巴蜀
 地界，到底也是大宋江山，外堡居民聽在耳裡個個嚇得魂飛魄散。
