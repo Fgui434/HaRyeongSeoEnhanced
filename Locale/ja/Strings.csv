@@ -1,6 +1,6 @@
 ﻿key,translation,korean
 PlayerInfo/Lover/25,夏霊犀,하령서
-Story/M_Lover_25,心上人が夏霊犀に変わった,마음에 둔 사람이 하령서로 변했다
+Story/M_Lover_25,想い人が夏霊犀に変わった,마음에 둔 사람이 하령서로 변했다
 Character/special910,黒洞寨主,흑동채주
 CombatCharacter/Name/special910,黒洞寨主,흑동채주
 Character/special900,李苓,이령
@@ -46,7 +46,7 @@ CombatAction/curse_hrs_y1m5_bait,山賊誘導,산적유도
 CombatSkill/Name/HRS_Buff_OpportunitySeized,機会捕捉,기회포착
 CombatSkill/Desc/HRS_Buff_OpportunitySeized,機会捕捉：口功が山賊誘導に変化し、少しずつ山賊を入口から遠ざけるよう誘導する。,"기회포착 : 구공이 산적유도로 변화하며, 조금씩 산적을 입구에서 멀리 떨어지도록 유도한다."
 CombatSkill/Name/HRS_Support_825,夏霊犀,하령서
-CombatSkill/Desc/HRS_Support_825,夏霊犀《毒功のごとき口功》：相手は絶招を使用できず、毎回合相手の気力を10ずつ削る。,"하령서《독공 같은 구공》: 상대가 절초를 사용하지 못하고, 매 회합 상대의 기력을 10씩 깎는다."
+CombatSkill/Desc/HRS_Support_825,夏霊犀《毒功のごとき口功》：相手は絶招を使用できず、毎ターン相手の気力を10ずつ削る。,"하령서《독공 같은 구공》: 상대가 절초를 사용하지 못하고, 매 회합 상대의 기력을 10씩 깎는다."
 Story/O_extra_999_changeheart_002,飾らず率直に,거침없고 솔직해야지
 Story/D_extra_999_changeheart_001,飾らず率直に、何事にも信念を持たねば。,"거침없고 솔직하며, 모든 일에 신념을 가져야지."
 Story/D_extra_999_changeheart_003,旦那様、早く参りましょう。お義母様がお待ちですよ。,서방님. 빨리 가시죠. 어머님이 기다리시겠어요.
@@ -6705,25 +6705,25 @@ Story/D_HRS_Y2M7_555,"今の幸せに酔いしれてはいけない。
 Story/D_HRS_Y2M7_556,……,……
 Story/D_HRS_Y2M7_557,……わかってる。,……알고 있어.
 CombatSkill/Name/HRS_Y2M7_Mask_1,覆面の者,복면인
-CombatSkill/Desc/HRS_Y2M7_Mask_1,覆面の者《暗中襲撃》：毎回合50%の確率で少量のダメージを与える。,복면인《암중습격》: 매 회합 50% 확률로 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_Y2M7_Mask_1,覆面の者《暗中襲撃》：毎ターン50%の確率で少量のダメージを与える。,복면인《암중습격》: 매 회합 50% 확률로 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_Y2M7_Mask_2,覆面の者,복면인
-CombatSkill/Desc/HRS_Y2M7_Mask_2,覆面の者《暗中襲撃》：毎回合50%の確率で少量のダメージを与える。,복면인《암중습격》: 매 회합 50% 확률로 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_Y2M7_Mask_2,覆面の者《暗中襲撃》：毎ターン50%の確率で少量のダメージを与える。,복면인《암중습격》: 매 회합 50% 확률로 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_Y2M7_Mask_3,覆面の者,복면인
-CombatSkill/Desc/HRS_Y2M7_Mask_3,覆面の者《暗中襲撃》：毎回合50%の確率で少量のダメージを与える。,복면인《암중습격》: 매 회합 50% 확률로 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_Y2M7_Mask_3,覆面の者《暗中襲撃》：毎ターン50%の確率で少量のダメージを与える。,복면인《암중습격》: 매 회합 50% 확률로 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_Y2M7_Mask_4,覆面の者,복면인
-CombatSkill/Desc/HRS_Y2M7_Mask_4,覆面の者《暗中襲撃》：毎回合50%の確率で少量のダメージを与える。,복면인《암중습격》: 매 회합 50% 확률로 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_Y2M7_Mask_4,覆面の者《暗中襲撃》：毎ターン50%の確率で少量のダメージを与える。,복면인《암중습격》: 매 회합 50% 확률로 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_Y2M7_Mask_5,覆面の者,복면인
-CombatSkill/Desc/HRS_Y2M7_Mask_5,覆面の者《暗中襲撃》：毎回合50%の確率で少量のダメージを与える。,복면인《암중습격》: 매 회합 50% 확률로 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_Y2M7_Mask_5,覆面の者《暗中襲撃》：毎ターン50%の確率で少量のダメージを与える。,복면인《암중습격》: 매 회합 50% 확률로 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_Y2M7_Mask_6,覆面の者,복면인
-CombatSkill/Desc/HRS_Y2M7_Mask_6,覆面の者《暗中襲撃》：毎回合50%の確率で少量のダメージを与える。,복면인《암중습격》: 매 회합 50% 확률로 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_Y2M7_Mask_6,覆面の者《暗中襲撃》：毎ターン50%の確率で少量のダメージを与える。,복면인《암중습격》: 매 회합 50% 확률로 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_Y2M7_HealMark,戦闘分岐,전투 분기
 CombatSkill/Desc/HRS_Y2M7_HealMark,,
 CombatSkill/Name/HRS_Y2M7_PoisonMark,戦闘分岐,전투 분기
 CombatSkill/Desc/HRS_Y2M7_PoisonMark,,
 CombatSkill/Name/HRS_Y2M7_HaRyeongSeo,夏霊犀,하령서
-CombatSkill/Desc/HRS_Y2M7_HaRyeongSeo,夏霊犀《医毒双全》：毎回合50%の確率であなたを少量回復する。回復しなかった場合、相手の毒・麻痺の蓄積値をそれぞれ30%上げる。,하령서《의독쌍전》: 매 회합 50% 확률로 당신을 소량 치료한다. 치료하지 않으면 상대의 중독·마비 축적치를 각각 30% 올린다.
+CombatSkill/Desc/HRS_Y2M7_HaRyeongSeo,夏霊犀《医毒双全》：毎ターン50%の確率であなたを少量回復する。回復しなかった場合、相手の毒・麻痺の蓄積値をそれぞれ30%上げる。,하령서《의독쌍전》: 매 회합 50% 확률로 당신을 소량 치료한다. 치료하지 않으면 상대의 중독·마비 축적치를 각각 30% 올린다.
 CombatSkill/Name/HRS_Y2M7_Adept,霊師,령사
-CombatSkill/Desc/HRS_Y2M7_Adept,霊師《無影奪命》：2回合ごとに覆面の者の助っ人を1人排除する。,령사《무영탈명》: 2회합마다 복면인 조력자 한 명을 제거한다.
+CombatSkill/Desc/HRS_Y2M7_Adept,霊師《無影奪命》：2ターンごとに覆面の者の助っ人を1人排除する。,령사《무영탈명》: 2회합마다 복면인 조력자 한 명을 제거한다.
 Story/D_HRS_Y2M5_001,趙少侠、いらっしゃいますか？,"조 소협, 계십니까?"
 Story/D_HRS_Y2M5_002,ああ、瑞笙。何かご用ですか？,"아, 서생, 무슨 일이오?"
 Story/D_HRS_Y2M5_003,教えを乞いに参りました。本日お暇でしたら、私に女をご教授いただけませんか。,"가르침을 청하러 왔습니다. 오늘 한가하시다면, 제게 여자를 알려주시지요."
@@ -9195,7 +9195,7 @@ Misc/Desc/825004,"じっくり煮込めば茹で豚になり、その出汁で�
 사용 시 심상 +40 단합 +3"
 CombatSkill/Name/HRS_Y2M9_EXHAUSTED,激務に疲れた男,격무에 지친 남자
 CombatSkill/Desc/HRS_Y2M9_EXHAUSTED,"激務に疲れた男：なんだか負けたがっているようだ。
-毎回合、自分自身に大ダメージを与える。
+毎ターン、自分自身に大ダメージを与える。
 与えるダメージが90％減少する。","격무에 지친 남자: 뭔가 패배하고 싶어하는 것 같다.
 매 회합 자기 자신에게 큰 피해를 입힌다.
 가하는 피해가 90% 감소한다."
@@ -9571,7 +9571,7 @@ Library/Desc/10905,"これほどとなれば天地開闢以来どころか、
 우주가 개벽한 이래로 최초일것이다."
 CombatSkill/Name/HRS_KT_LESSON_Snake,夏霊犀の同魂蛇,하령서의 동혼사
 CombatSkill/Desc/HRS_KT_LESSON_Snake,"夏霊犀の同魂蛇《毒牙》：火閃電の首に巻き付きあなたを攻撃する。
-毎回合、低確率で火閃電に[体勢崩し]を付与し、高確率であなたに中程度の麻痺蓄積ダメージを与える。","하령서의 동혼사《독니》: 화섬전의 목에 감겨 당신을 공격한다.
+毎ターン、低確率で火閃電に[体勢崩し]を付与し、高確率であなたに中程度の麻痺蓄積ダメージを与える。","하령서의 동혼사《독니》: 화섬전의 목에 감겨 당신을 공격한다.
 매 회합 낮은 확률로 화섬전에게 [균형 상실] 상태를 부여하고, 높은 확률로 당신에게 중간 정도의 마비 축적 피해를 입힌다."
 Position/type/hrs_training,修練,수련
 Position/title/hrs_kongtong_lesson,暗器の稽古,암기 수업
@@ -10221,14 +10221,14 @@ PlayerTalent/Name/825003,我行我道,아행아도
 PlayerTalent/Desc/825003,"己がそうと信じるなら、
 何ものも俺を阻めはしない。
 
-外れた暗器が2回合後に同じ威力の被害を与える
+外れた暗器が2ターン後に同じ威力の被害を与える
 毒・麻痺の蓄積値も同様に適用される。","내가 그렇다고 믿는다면,
 그 무엇이 나를 막을 수 있겠는가.
 
 적중하지 않은 암기가 2회합 후 동일한 피해 부여
 독·마비 축적치도 함께 적용된다."
 CombatSkill/Name/B825003_1,我行我道,아행아도
-CombatSkill/Desc/B825003_1,"外れた暗器が2回合後に同じ威力の被害を与える
+CombatSkill/Desc/B825003_1,"外れた暗器が2ターン後に同じ威力の被害を与える
 毒・麻痺の蓄積値も同様に適用される。","적중하지 않은 암기가 2회합 후 동일한 피해 부여
 독·마비 축적치도 함께 적용된다."
 DiceHeader/HRS_LESSON_FOOD_DEST,あなたが用意した場所は,당신이 준비한 장소는
@@ -12434,10 +12434,10 @@ CombatSkill/Name/HRS_FINAL_DARKNESS,暗影暗闘,암영암투
 CombatSkill/Desc/HRS_FINAL_DARKNESS,相手は見えない。すべての攻撃の命中率が0になる。,상대는 보이지 않는다. 모든 공격의 명중률이 0이 된다.
 CombatSkill/Name/HRS_FINAL_TIDE,黒き波,검은 물결
 CombatSkill/Desc/HRS_FINAL_TIDE,"暗器以外のダメージをすべて無効化する。
-この回合に相手が暗器を使った場合、攻撃が外れる。","암기 외의 모든 피해가 먹히지 않는다.
+このターンに相手が暗器を使った場合、攻撃が外れる。","암기 외의 모든 피해가 먹히지 않는다.
 이번 회합에 상대가 암기를 사용했다면 공격이 빗나간다."
 CombatSkill/Name/HRS_MYDEFINITION_DART,残影暗器,잔영암기
-CombatSkill/Desc/HRS_MYDEFINITION_DART,外れた暗器のダメージと毒・麻痺の蓄積値が、2回合後に適用される。,빗나간 암기의 피해와 독·마비 축적치가 2회합 뒤 적용된다.
+CombatSkill/Desc/HRS_MYDEFINITION_DART,外れた暗器のダメージと毒・麻痺の蓄積値が、2ターン後に適用される。,빗나간 암기의 피해와 독·마비 축적치가 2회합 뒤 적용된다.
 PlayerTalent/Name/825090,巫霊教暗器,무령교암기
 CombatSkill/Name/HRS_WulingDart_3,巫霊教暗器Lv3,무령교암기Lv3
 PlayerTalent/Desc/825090,"[決闘]
@@ -13076,10 +13076,10 @@ Story/O_HRS_WL_FINALE_REFUTE,反論する,반박한다.
 Story/O_HRS_WL_WINDOW_SHY,照れる,쑥스러워한다.
 Story/O_HRS_WL_WINDOW_KICK,蹴り飛ばされる,걷어차인다.
 CombatSkill/Name/HRS_WL_SnakeReserve,毒蛇,독사
-CombatSkill/Desc/HRS_WL_SnakeReserve,毒蛇《交代攻撃》：毎回合少量のダメージを与える。前の毒蛇が倒れると代わりに戦場に出る。,독사《교대공격》: 매 회합 소량의 피해를 입힌다. 앞의 독사가 쓰러지면 대신 전장에 들어온다.
+CombatSkill/Desc/HRS_WL_SnakeReserve,毒蛇《交代攻撃》：毎ターン少量のダメージを与える。前の毒蛇が倒れると代わりに戦場に出る。,독사《교대공격》: 매 회합 소량의 피해를 입힌다. 앞의 독사가 쓰러지면 대신 전장에 들어온다.
 CombatSkill/Name/HRS_WL_Reserve,五仙陣,오선진
 CombatSkill/Desc/HRS_WL_Reserve,"五仙陣《毒蛇援護》：倒れた蛇の代わりに別の蛇が現れる。
-2回合ごとに新たな蛇が追加される。","오선진《독사 지원》: 쓰러진 뱀을 다른 뱀이 대신한다.
+2ターンごとに新たな蛇が追加される。","오선진《독사 지원》: 쓰러진 뱀을 다른 뱀이 대신한다.
 2회합마다 새로운 뱀이 추가된다."
 CombatSkill/Name/HRS_WL_FourSnakes,五仙陣,오선진
 CombatSkill/Desc/HRS_WL_FourSnakes,五仙陣《毒蛇の交代》：毒蛇を倒すと次の毒蛇が現れる。4体目の毒蛇を倒せば勝利となる。,오선진《독사의 교대》: 독사를 쓰러뜨리면 다음 독사가 나타난다. 네 번째 독사를 쓰러뜨리면 승리한다.
@@ -13089,43 +13089,43 @@ CombatTalking/HRS_WL_Formation_Rescue_Talk_01,"クヒャヒャ！　どこの馬
 너, 뭐 하는 놈이냐?"
 CombatTalking/HRS_WL_Formation_Rescue_Talk_02,……！　貴殿は何者だ？,……! 당신은 누구시오?
 CombatSkill/Name/HRS_WL_Group_Snake,蛇の群れ,뱀 무리
-CombatSkill/Desc/HRS_WL_Group_Snake,蛇の群れ《毒陣挟撃》：2回合ごとに中程度のダメージを与える。,뱀 무리《독진 협공》: 2회합마다 중간 정도의 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Group_Snake,蛇の群れ《毒陣挟撃》：2ターンごとに中程度のダメージを与える。,뱀 무리《독진 협공》: 2회합마다 중간 정도의 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Group_Toad,ヒキガエルの群れ,두꺼비 무리
-CombatSkill/Desc/HRS_WL_Group_Toad,ヒキガエルの群れ《毒陣挟撃》：2回合ごとに中程度のダメージを与える。,두꺼비 무리《독진 협공》: 2회합마다 중간 정도의 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Group_Toad,ヒキガエルの群れ《毒陣挟撃》：2ターンごとに中程度のダメージを与える。,두꺼비 무리《독진 협공》: 2회합마다 중간 정도의 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Spider_Pulse,蜘蛛の群れ,거미 무리
-CombatSkill/Desc/HRS_WL_Spider_Pulse,蜘蛛の群れ《毒陣挟撃》：2回合ごとに中程度の麻痺蓄積ダメージを与える。,거미 무리《독진 협공》: 2회합마다 중간 정도의 마비 축적 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Spider_Pulse,蜘蛛の群れ《毒陣挟撃》：2ターンごとに中程度の麻痺蓄積ダメージを与える。,거미 무리《독진 협공》: 2회합마다 중간 정도의 마비 축적 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Group_Spider,蜘蛛の群れ,거미 무리
-CombatSkill/Desc/HRS_WL_Group_Spider,蜘蛛の群れ《毒陣挟撃》：2回合ごとに中程度の麻痺蓄積ダメージを与える。,거미 무리《독진 협공》: 2회합마다 중간 정도의 마비 축적 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Group_Spider,蜘蛛の群れ《毒陣挟撃》：2ターンごとに中程度の麻痺蓄積ダメージを与える。,거미 무리《독진 협공》: 2회합마다 중간 정도의 마비 축적 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Scorpion_Pulse,蠍の群れ,전갈 무리
-CombatSkill/Desc/HRS_WL_Scorpion_Pulse,蠍の群れ《毒陣挟撃》：2回合ごとに中程度の毒蓄積ダメージを与える。,전갈 무리《독진 협공》: 2회합마다 중간 정도의 독 축적 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Scorpion_Pulse,蠍の群れ《毒陣挟撃》：2ターンごとに中程度の毒蓄積ダメージを与える。,전갈 무리《독진 협공》: 2회합마다 중간 정도의 독 축적 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Group_Scorpion,蠍の群れ,전갈 무리
-CombatSkill/Desc/HRS_WL_Group_Scorpion,蠍の群れ《毒陣挟撃》：2回合ごとに中程度の毒蓄積ダメージを与える。,전갈 무리《독진 협공》: 2회합마다 중간 정도의 독 축적 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Group_Scorpion,蠍の群れ《毒陣挟撃》：2ターンごとに中程度の毒蓄積ダメージを与える。,전갈 무리《독진 협공》: 2회합마다 중간 정도의 독 축적 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Centipede_D004,昏迷,혼미
-CombatSkill/Desc/HRS_WL_Centipede_D004,昏迷：ムカデの群れが付与した状態。1回合持続する。,혼미: 지네 무리가 가한 상태. 1회합 동안 지속된다.
+CombatSkill/Desc/HRS_WL_Centipede_D004,昏迷：ムカデの群れが付与した状態。1ターン持続する。,혼미: 지네 무리가 가한 상태. 1회합 동안 지속된다.
 CombatSkill/Name/HRS_WL_Centipede_B001,怒り,분노
-CombatSkill/Desc/HRS_WL_Centipede_B001,怒り：ムカデの群れが付与した状態。1回合持続する。,분노: 지네 무리가 가한 상태. 1회합 동안 지속된다.
+CombatSkill/Desc/HRS_WL_Centipede_B001,怒り：ムカデの群れが付与した状態。1ターン持続する。,분노: 지네 무리가 가한 상태. 1회합 동안 지속된다.
 CombatSkill/Name/HRS_WL_Centipede_D017,体勢崩し,균형 상실
-CombatSkill/Desc/HRS_WL_Centipede_D017,体勢崩し：ムカデの群れが付与した状態。1回合持続する。,균형 상실: 지네 무리가 가한 상태. 1회합 동안 지속된다.
+CombatSkill/Desc/HRS_WL_Centipede_D017,体勢崩し：ムカデの群れが付与した状態。1ターン持続する。,균형 상실: 지네 무리가 가한 상태. 1회합 동안 지속된다.
 CombatSkill/Name/HRS_WL_Centipede_D005,恐怖,공포
-CombatSkill/Desc/HRS_WL_Centipede_D005,恐怖：ムカデの群れが付与した状態。1回合持続する。,공포: 지네 무리가 가한 상태. 1회합 동안 지속된다.
+CombatSkill/Desc/HRS_WL_Centipede_D005,恐怖：ムカデの群れが付与した状態。1ターン持続する。,공포: 지네 무리가 가한 상태. 1회합 동안 지속된다.
 CombatSkill/Name/HRS_WL_Centipede_Pulse,ムカデの群れ,지네 무리
 CombatSkill/Desc/HRS_WL_Centipede_Pulse,ムカデの群れ《毒気》：[幻覚]・[怒り]・[体勢崩し]・[恐怖]のいずれかを付与する。,지네 무리《독기》: [환각]·[분노]·[균형 상실]·[겁에 질림] 중 하나를 부여한다.
 CombatSkill/Name/HRS_WL_Group_Centipede,ムカデの群れ,지네 무리
-CombatSkill/Desc/HRS_WL_Group_Centipede,ムカデの群れ《毒気》：3回合ごとに[幻覚]・[怒り]・[体勢崩し]・[恐怖]のいずれかを付与する。,지네 무리《독기》: 3회합마다 [환각]·[분노]·[균형 상실]·[겁에 질림] 중 하나를 부여한다.
+CombatSkill/Desc/HRS_WL_Group_Centipede,ムカデの群れ《毒気》：3ターンごとに[幻覚]・[怒り]・[体勢崩し]・[恐怖]のいずれかを付与する。,지네 무리《독기》: 3회합마다 [환각]·[분노]·[균형 상실]·[겁에 질림] 중 하나를 부여한다.
 CombatCharacter/Name/hrsWulingSojuja,小珠子,소주자
 CombatCharacter/Name/hrsWulingDiscipleM3,巫霊教弟子,무령교 제자
 CombatSkill/Name/HRS_WL_Cave_Guard_1,巫霊教弟子,무령교 제자
-CombatSkill/Desc/HRS_WL_Cave_Guard_1,巫霊教弟子《包囲》：毎回合、少量のダメージを与える。,무령교 제자《포위》: 매 회합 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Cave_Guard_1,巫霊教弟子《包囲》：毎ターン、少量のダメージを与える。,무령교 제자《포위》: 매 회합 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Cave_Guard_2,巫霊教弟子,무령교 제자
-CombatSkill/Desc/HRS_WL_Cave_Guard_2,巫霊教弟子《包囲》：毎回合、少量のダメージを与える。,무령교 제자《포위》: 매 회합 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Cave_Guard_2,巫霊教弟子《包囲》：毎ターン、少量のダメージを与える。,무령교 제자《포위》: 매 회합 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_WL_Cave_Guard_3,巫霊教弟子,무령교 제자
-CombatSkill/Desc/HRS_WL_Cave_Guard_3,巫霊教弟子《包囲》：毎回合、少量のダメージを与える。,무령교 제자《포위》: 매 회합 소량의 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Cave_Guard_3,巫霊教弟子《包囲》：毎ターン、少量のダメージを与える。,무령교 제자《포위》: 매 회합 소량의 피해를 입힌다.
 CombatSkill/Name/HRS_WL_CarryH,左手霊犀,좌수령서
-CombatSkill/Desc/HRS_WL_CarryH,左手霊犀《片手の重み》：片手に夏霊犀を抱えているため、奇数回合は行動できない。,좌수령서《한 손의 무게》: 한 손에 하령서를 들고 있어 홀수 회합에는 행동할 수 없다.
+CombatSkill/Desc/HRS_WL_CarryH,左手霊犀《片手の重み》：片手に夏霊犀を抱えているため、奇数ターンは行動できない。,좌수령서《한 손의 무게》: 한 손에 하령서를 들고 있어 홀수 회합에는 행동할 수 없다.
 CombatSkill/Name/HRS_WL_Rescuer_Remove,正体不明の救援者,정체불명의 구원자
 CombatSkill/Desc/HRS_WL_Rescuer_Remove,正体不明の救援者《毒針》：相手の助っ人を一人排除する。,정체불명의 구원자《독침》: 상대 조력자 하나를 제거한다.
 CombatSkill/Name/HRS_WL_UnknownRescuer,正体不明の救援者,정체불명의 구원자
-CombatSkill/Desc/HRS_WL_UnknownRescuer,正体不明の救援者《毒針》：毎回合、中程度のダメージを与え、相手の毒蓄積値を50%上昇させる。2回合ごとに相手の助っ人を一人排除する。,정체불명의 구원자《독침》: 매 회합 중간 정도의 피해를 입히고 상대의 독 축적치를 50% 올린다. 2회합마다 상대 조력자 하나를 제거한다.
+CombatSkill/Desc/HRS_WL_UnknownRescuer,正体不明の救援者《毒針》：毎ターン、中程度のダメージを与え、相手の毒蓄積値を50%上昇させる。2ターンごとに相手の助っ人を一人排除する。,정체불명의 구원자《독침》: 매 회합 중간 정도의 피해를 입히고 상대의 독 축적치를 50% 올린다. 2회합마다 상대 조력자 하나를 제거한다.
 CombatTalking/HRS_WL_Cave_Guard_T1_Talk_01,聖女様を降ろせ、この野郎！！！,"성녀님을 내려놔라, 이놈!!"
 CombatTalking/HRS_WL_Cave_Guard_T1_Talk_02,黙って退け！　あっちへ失せろ！,닥치고 비켜! 저리 꺼지란 말이야!
 CombatTalking/HRS_WL_Cave_Guard_T4_Talk_01,ぐあっ！！！　誰だ！　誰が俺に毒針を……！！,으악!! 누구야! 누가 독침을 나한테……!
@@ -13136,13 +13136,13 @@ CombatSkill/Desc/HRS_WL_MadNeedle,狂龍針《狂乱》：常に怒り状態と�
 CombatSkill/Name/HRS_WL_ArtificialMonster,人工の怪物,인공의 괴물
 CombatSkill/Desc/HRS_WL_ArtificialMonster,人工の怪物《毒無効》：毒蓄積と中毒状態が無効。麻痺は通じる。,인공의 괴물《독 면역》: 독 축적과 중독 상태에 면역이다. 마비는 통한다.
 CombatSkill/Name/HRS_WL_DeepWound,深い内傷,깊은 내상
-CombatSkill/Desc/HRS_WL_DeepWound,深い内傷《行動不能》：偶数回合は行動できない。,깊은 내상《행동 불능》: 짝수 회합에는 행동할 수 없다.
+CombatSkill/Desc/HRS_WL_DeepWound,深い内傷《行動不能》：偶数ターンは行動できない。,깊은 내상《행동 불능》: 짝수 회합에는 행동할 수 없다.
 CombatSkill/Name/HRS_WL_DeepWound_Pulse,深い内傷,깊은 내상
-CombatSkill/Desc/HRS_WL_DeepWound_Pulse,深い内傷《行動不能》：この回合は行動できない。,깊은 내상《행동 불능》: 이번 회합은 행동할 수 없다.
+CombatSkill/Desc/HRS_WL_DeepWound_Pulse,深い内傷《行動不能》：このターンは行動できない。,깊은 내상《행동 불능》: 이번 회합은 행동할 수 없다.
 CombatSkill/Name/HRS_WL_Mercy,手加減,봐주기
-CombatSkill/Desc/HRS_WL_Mercy,手加減《力を収める》：この回合、攻撃と暗器はダメージを与えない。絶招はダメージを与える。,봐주기《힘을 거두다》: 이번 회합 찌르기와 암기는 피해를 입히지 않는다. 절초는 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_Mercy,手加減《力を収める》：このターン、攻撃と暗器はダメージを与えない。絶招はダメージを与える。,봐주기《힘을 거두다》: 이번 회합 찌르기와 암기는 피해를 입히지 않는다. 절초는 피해를 입힌다.
 CombatSkill/Name/HRS_WL_RescuePlan,救出作戦,구출 작전
-CombatSkill/Desc/HRS_WL_RescuePlan,救出作戦《手加減》：防御が手加減に変化する。使用すると次の回合の攻撃と暗器のダメージがなくなる。,구출 작전《봐주기》: 맞을 준비가 봐주기로 변화한다. 사용 시 다음 회합 찌르기와 암기 피해가 사라진다.
+CombatSkill/Desc/HRS_WL_RescuePlan,救出作戦《手加減》：防御が手加減に変化する。使用すると次のターンの攻撃と暗器のダメージがなくなる。,구출 작전《봐주기》: 맞을 준비가 봐주기로 변화한다. 사용 시 다음 회합 찌르기와 암기 피해가 사라진다.
 CombatAction/HRS_WL_mercy,手加減,봐주기
 CombatSkill/Name/HRS_WL_SnakeInsert,蛇護針,사호침
 CombatSkill/Desc/HRS_WL_SnakeInsert,蛇護針《同魂蛇挿入》：攻撃を命中させると同魂蛇を挿入する。一度しか使えない。,사호침《동혼사 삽입》: 찌르기를 명중 시키면 동혼사를 삽입한다. 한 번만 사용할 수 있다.
@@ -13163,9 +13163,9 @@ CombatSkill/Desc/HRS_WL_Dragon_2,龍飛天閃《流れを捻る》：境界2以�
 CombatSkill/Name/HRS_WL_Dragon_3,龍飛天閃,용비천섬
 CombatSkill/Desc/HRS_WL_Dragon_3,龍飛天閃《流れを捻る》：境界2以上のとき、暗器が変化する。気を10消費し、ダメージなしで麻痺蓄積値が4倍になる。相手に麻痺3段階があると、暗器ダメージが2倍になる。,용비천섬《흐름을 꼬다》: 축기 2 이상일 때 암기가 변화한다. 기 10을 소모하며 피해 없이 마비 축적치가 4배가 된다. 상대에게 마비 3단계가 있으면 암기 피해가 2배가 된다.
 CombatSkill/Name/HRS_WL_FinalNangjo,凌照,능조
-CombatSkill/Desc/HRS_WL_FinalNangjo,凌照《銀蛇追撃》：毎回合、大ダメージを与える。,능조《은사추격》: 매 회합 큰 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_FinalNangjo,凌照《銀蛇追撃》：毎ターン、大ダメージを与える。,능조《은사추격》: 매 회합 큰 피해를 입힌다.
 CombatSkill/Name/HRS_WL_FinalH,夏霊犀,하령서
-CombatSkill/Desc/HRS_WL_FinalH,夏霊犀《同魂蛇》：毎回合、相手に中程度の麻痺蓄積ダメージを与える。,하령서《동혼사》: 매 회합 상대에게 중간 정도의 마비 축적 피해를 입힌다.
+CombatSkill/Desc/HRS_WL_FinalH,夏霊犀《同魂蛇》：毎ターン、相手に中程度の麻痺蓄積ダメージを与える。,하령서《동혼사》: 매 회합 상대에게 중간 정도의 마비 축적 피해를 입힌다.
 CombatTalking/HRS_WL_F_Open_Plan_01,"さあ、巫霊教の皆よ、これを暴いたのは俺一人ではない！
 中原から来た侠客が俺と共に巫霊教の秘密を探り、証拠を掴んだのだ！","자, 무령교의 모든 이들이여, 이 사실을 밝혀낸 건 나 혼자뿐이 아니다!
 중원에서 온 협객이 나와 함께 무령교의 비밀을 파헤치며 증거를 찾는 것을 도왔지!"
@@ -13273,7 +13273,7 @@ CombatTalking/HRS_WL_F_SnakeTalk_02,"……霊犀の同魂蛇だ。
 CombatTalking/HRS_WL_F_SnakeTalk_03,"こいつを安全に蛟龍の口の中へ送り込むには……
 蛟龍を痺れさせる必要があるな。","이 녀석이 교룡의 입속으로 안전하게 들어가려면……
 교룡을 마비시킬 필요가 있어."
-CombatTalking/HRS_WL_F_SnakeTalk_04,救出作戦《手加減》：防御が手加減に変化する。使用すると次の回合の攻撃と暗器のダメージがなくなる。,구출 작전《봐주기》: 맞을 준비가 봐주기로 변화한다. 사용 시 다음 회합 찌르기와 암기 피해가 사라진다.
+CombatTalking/HRS_WL_F_SnakeTalk_04,救出作戦《手加減》：防御が手加減に変化する。使用すると次のターンの攻撃と暗器のダメージがなくなる。,구출 작전《봐주기》: 맞을 준비가 봐주기로 변화한다. 사용 시 다음 회합 찌르기와 암기 피해가 사라진다.
 CombatTalking/HRS_WL_F_ReadyTalk_01,……よし！　あとは近づいて、霊犀の同魂蛇を喉に放り込めばいい！,"……됐다! 이제 접근해서, 령서의 동혼사를 목에 집어넣으면 돼!"
 CombatTalking/HRS_WL_F_InsertTalk_01,"……よし！　成功だ！
 ふう……危うく食われるところだったぜ。","……됐다! 성공이다!
@@ -13520,7 +13520,7 @@ Story/D_HRS_WL_ARRIVAL_0017,{size=24}おい……お前、霊獣に向かって�
 Story/D_HRS_WL_ARRIVAL_0018,"いや、正直見張りをしてるのも生きた心地がしないんですよ。今すぐにでも逃げ出したいくらいで。
 この前だって、俺のダチが任務からの帰り道に食われたんですから。あいつに何の罪があるっていうんです……","아니, 솔직히 경비 서는 것도 쫄리다니까요. 당장 지금이라도 벗어나고 싶어요.
 얼마 전엔 제 친구가 임무 후 복귀하다 삼켜졌다니까요? 걔한테 무슨 죄가 있다고……"
-Story/D_HRS_WL_ARRIVAL_0019,"{size=24}おい、神聖冒瀆だぞ。聞かなかったことにしてやるから他言するな。
+Story/D_HRS_WL_ARRIVAL_0019,"{size=24}おい、神聖冒涜だぞ。聞かなかったことにしてやるから他言するな。
 それもこの祭事さえ終われば安心できるんだろうが。{/size}","{size=24}야, 신성모독이야. 못 들은 척해줄 테니까 딴 사람한테는 말하지 말아라.
 그것도 이 행사만 끝나면 안심할 수 있는 거 아니겠냐?{/size}"
 Story/D_HRS_WL_ARRIVAL_0020,とにかく、姑娘。留学生だろうとすでに退去令が出ている。さっさと帰りな。,"아무튼, 낭자. 유학생이어도 이미 축객령이 내려졌소. 이만 돌아가시오."
@@ -23299,9 +23299,9 @@ CombatTalking/HRS_Y3M_NJ_T3_03,武彪……！,무표……!
 CombatTalking/HRS_Y3M_NJ_T3_04,さあ、これで一人きりだな。,"자, 이제 혼자 남았군."
 CombatTalking/HRS_Y3M_NJ_T3_05,くそっ、くそっ……！,"제길, 제길……!"
 CombatSkill/Name/HRS_Y3M_HaRyeongSeo,夏霊犀,하령서
-CombatSkill/Desc/HRS_Y3M_HaRyeongSeo,夏霊犀《万毒倍増》：毎回合、相手の中毒・麻痺蓄積値を2倍にし、少量のダメージを与える。,"하령서《만독배증》: 매 회합 상대의 중독·마비 축적치를 두 배로 만들고, 소량의 피해를 입힌다."
+CombatSkill/Desc/HRS_Y3M_HaRyeongSeo,夏霊犀《万毒倍増》：毎ターン、相手の中毒・麻痺蓄積値を2倍にし、少量のダメージを与える。,"하령서《만독배증》: 매 회합 상대의 중독·마비 축적치를 두 배로 만들고, 소량의 피해를 입힌다."
 CombatSkill/Name/HRS_Y3M_Mupyo,武彪,무표
-CombatSkill/Desc/HRS_Y3M_Mupyo,武彪：2回合ごとに敵へ中程度のダメージを与える。,무표: 두 회합에 한 번 적에게 중간 정도의 피해를 준다.
+CombatSkill/Desc/HRS_Y3M_Mupyo,武彪：2ターンごとに敵へ中程度のダメージを与える。,무표: 두 회합에 한 번 적에게 중간 정도의 피해를 준다.
 CombatSkill/Name/HRS_WulingPoison_7,巫霊教毒術Lv7,무령교독술Lv7
 CombatSkill/Desc/HRS_WulingPoison_7,巫霊教毒術Lv7：毒、麻痺蓄積値17%上昇。,"무령교독술Lv7: 독, 마비 축적치 17% 상승."
 CombatSkill/Name/HRS_WulingPoison_4,巫霊教毒術Lv4,무령교독술Lv4
@@ -23313,43 +23313,43 @@ CombatSkill/Desc/HRS_WulingPoison_5,巫霊教毒術Lv5：毒、麻痺蓄積値12
 CombatSkill/Name/HRS_WulingDart_7,巫霊教暗器Lv7,무령교암기Lv7
 CombatSkill/Desc/HRS_WulingDart_7,巫霊教暗器Lv7：暗器命中率12%増加、暗器ダメージ12%増加、暗器ダイス6個追加。,"무령교암기Lv7: 암기 명중률 12% 증가, 암기 피해 12% 증가, 암기 주사위 6개 추가."
 CombatSkill/Name/HRS_Y3M_Yosa,妖蛇幻相,요사환상
-CombatSkill/Desc/HRS_Y3M_Yosa,妖蛇幻相：蛇が脱皮するように顔を変える。毎回合ランダムで呑天吸元、残魂揺動、金蟾解殻、西夏王略、同魂金蛇のいずれかを繰り出す。,"요사환상: 뱀이 허물을 벗듯 얼굴을 바꾼다. 매 회합 무작위로 탄천흡원, 잔혼요동, 금섬해각, 서하왕략, 동혼금사 중 하나를 펼친다."
+CombatSkill/Desc/HRS_Y3M_Yosa,妖蛇幻相：蛇が脱皮するように顔を変える。毎ターンランダムで呑天吸元、残魂揺動、金蟾解殻、西夏王略、同魂金蛇のいずれかを繰り出す。,"요사환상: 뱀이 허물을 벗듯 얼굴을 바꾼다. 매 회합 무작위로 탄천흡원, 잔혼요동, 금섬해각, 서하왕략, 동혼금사 중 하나를 펼친다."
 CombatSkill/Name/HRS_Y3M_Talgak,脱殻反噬,탈각반서
-CombatSkill/Desc/HRS_Y3M_Talgak,脱殻反噬：奪った殻が魂を拒む。毎回合最大体力の3%を失う代わりに、ダメージが6%ずつ増加する（最大30%）。,탈각반서: 빼앗은 껍데기가 혼을 거부한다. 매 회합 최대 체력의 3%를 잃는 대신 피해가 6%씩 늘어난다(최대 30%).
+CombatSkill/Desc/HRS_Y3M_Talgak,脱殻反噬：奪った殻が魂を拒む。毎ターン最大体力の3%を失う代わりに、ダメージが6%ずつ増加する（最大30%）。,탈각반서: 빼앗은 껍데기가 혼을 거부한다. 매 회합 최대 체력의 3%를 잃는 대신 피해가 6%씩 늘어난다(최대 30%).
 CombatSkill/Name/HRS_Y3M_Talgak_1,脱殻反噬 1段,탈각반서 1단
-CombatSkill/Desc/HRS_Y3M_Talgak_1,脱殻反噬：奪った殻が魂を拒む。毎回合最大体力の3%を失う代わりに、ダメージが6%ずつ増加する（最大30%）。現在ダメージ+6%。,탈각반서: 빼앗은 껍데기가 혼을 거부한다. 매 회합 최대 체력의 3%를 잃는 대신 피해가 6%씩 늘어난다(최대 30%). 현재 피해 +6%.
+CombatSkill/Desc/HRS_Y3M_Talgak_1,脱殻反噬：奪った殻が魂を拒む。毎ターン最大体力の3%を失う代わりに、ダメージが6%ずつ増加する（最大30%）。現在ダメージ+6%。,탈각반서: 빼앗은 껍데기가 혼을 거부한다. 매 회합 최대 체력의 3%를 잃는 대신 피해가 6%씩 늘어난다(최대 30%). 현재 피해 +6%.
 CombatSkill/Name/HRS_Y3M_Talgak_2,脱殻反噬 2段,탈각반서 2단
-CombatSkill/Desc/HRS_Y3M_Talgak_2,脱殻反噬：奪った殻が魂を拒む。毎回合最大体力の3%を失う代わりに、ダメージが6%ずつ増加する（最大30%）。現在ダメージ+12%。,탈각반서: 빼앗은 껍데기가 혼을 거부한다. 매 회합 최대 체력의 3%를 잃는 대신 피해가 6%씩 늘어난다(최대 30%). 현재 피해 +12%.
+CombatSkill/Desc/HRS_Y3M_Talgak_2,脱殻反噬：奪った殻が魂を拒む。毎ターン最大体力の3%を失う代わりに、ダメージが6%ずつ増加する（最大30%）。現在ダメージ+12%。,탈각반서: 빼앗은 껍데기가 혼을 거부한다. 매 회합 최대 체력의 3%를 잃는 대신 피해가 6%씩 늘어난다(최대 30%). 현재 피해 +12%.
 CombatSkill/Name/HRS_Y3M_Talgak_3,脱殻反噬 3段,탈각반서 3단
-CombatSkill/Desc/HRS_Y3M_Talgak_3,脱殻反噬：奪った殻が魂を拒む。毎回合最大体力の3%を失う代わりに、ダメージが6%ずつ増加する（最大30%）。現在ダメージ+18%。,탈각반서: 빼앗은 껍데기가 혼을 거부한다. 매 회합 최대 체력의 3%를 잃는 대신 피해가 6%씩 늘어난다(최대 30%). 현재 피해 +18%.
+CombatSkill/Desc/HRS_Y3M_Talgak_3,脱殻反噬：奪った殻が魂を拒む。毎ターン最大体力の3%を失う代わりに、ダメージが6%ずつ増加する（最大30%）。現在ダメージ+18%。,탈각반서: 빼앗은 껍데기가 혼을 거부한다. 매 회합 최대 체력의 3%를 잃는 대신 피해가 6%씩 늘어난다(최대 30%). 현재 피해 +18%.
 CombatSkill/Name/HRS_Y3M_Talgak_4,脱殻反噬 4段,탈각반서 4단
-CombatSkill/Desc/HRS_Y3M_Talgak_4,脱殻反噬：奪った殻が魂を拒む。毎回合最大体力の3%を失う代わりに、ダメージが6%ずつ増加する（最大30%）。現在ダメージ+24%。,탈각반서: 빼앗은 껍데기가 혼을 거부한다. 매 회합 최대 체력의 3%를 잃는 대신 피해가 6%씩 늘어난다(최대 30%). 현재 피해 +24%.
+CombatSkill/Desc/HRS_Y3M_Talgak_4,脱殻反噬：奪った殻が魂を拒む。毎ターン最大体力の3%を失う代わりに、ダメージが6%ずつ増加する（最大30%）。現在ダメージ+24%。,탈각반서: 빼앗은 껍데기가 혼을 거부한다. 매 회합 최대 체력의 3%를 잃는 대신 피해가 6%씩 늘어난다(최대 30%). 현재 피해 +24%.
 CombatSkill/Name/HRS_Y3M_Talgak_5,脱殻反噬 5段,탈각반서 5단
-CombatSkill/Desc/HRS_Y3M_Talgak_5,脱殻反噬：奪った殻が魂を拒む。毎回合最大体力の3%を失う代わりに、ダメージが6%ずつ増加する（最大30%）。現在ダメージ+30%。,탈각반서: 빼앗은 껍데기가 혼을 거부한다. 매 회합 최대 체력의 3%를 잃는 대신 피해가 6%씩 늘어난다(최대 30%). 현재 피해 +30%.
+CombatSkill/Desc/HRS_Y3M_Talgak_5,脱殻反噬：奪った殻が魂を拒む。毎ターン最大体力の3%を失う代わりに、ダメージが6%ずつ増加する（最大30%）。現在ダメージ+30%。,탈각반서: 빼앗은 껍데기가 혼을 거부한다. 매 회합 최대 체력의 3%를 잃는 대신 피해가 6%씩 늘어난다(최대 30%). 현재 피해 +30%.
 CombatSkill/Name/HRS_Y3M_Tancheon_2,呑天吸元,탄천흡원
-CombatSkill/Desc/HRS_Y3M_Tancheon_2,呑天吸元：奪った気勢で、この回合のダメージが2倍になる。,탄천흡원: 빼앗은 기세로 이번 회합 피해가 2배가 된다.
+CombatSkill/Desc/HRS_Y3M_Tancheon_2,呑天吸元：奪った気勢で、このターンのダメージが2倍になる。,탄천흡원: 빼앗은 기세로 이번 회합 피해가 2배가 된다.
 CombatSkill/Name/HRS_Y3M_Tancheon_3,呑天吸元,탄천흡원
-CombatSkill/Desc/HRS_Y3M_Tancheon_3,呑天吸元：奪った気勢で、この回合のダメージが3倍になる。,탄천흡원: 빼앗은 기세로 이번 회합 피해가 3배가 된다.
+CombatSkill/Desc/HRS_Y3M_Tancheon_3,呑天吸元：奪った気勢で、このターンのダメージが3倍になる。,탄천흡원: 빼앗은 기세로 이번 회합 피해가 3배가 된다.
 CombatSkill/Name/HRS_Y3M_Geumseom_1,金蟾解殻,금섬해각
-CombatSkill/Desc/HRS_Y3M_Geumseom_1,金蟾解殻：毒と麻痺を殻ごと脱ぎ捨てた。2回合の間、全能力+10%。,금섬해각: 독과 마비를 허물째 벗어 던졌다. 2회합 동안 모든 능력 +10%.
+CombatSkill/Desc/HRS_Y3M_Geumseom_1,金蟾解殻：毒と麻痺を殻ごと脱ぎ捨てた。2ターンの間、全能力+10%。,금섬해각: 독과 마비를 허물째 벗어 던졌다. 2회합 동안 모든 능력 +10%.
 CombatSkill/Name/HRS_Y3M_Geumseom_2,金蟾解殻,금섬해각
-CombatSkill/Desc/HRS_Y3M_Geumseom_2,金蟾解殻：毒と麻痺を殻ごと脱ぎ捨てた。2回合の間、全能力+20%。,금섬해각: 독과 마비를 허물째 벗어 던졌다. 2회합 동안 모든 능력 +20%.
+CombatSkill/Desc/HRS_Y3M_Geumseom_2,金蟾解殻：毒と麻痺を殻ごと脱ぎ捨てた。2ターンの間、全能力+20%。,금섬해각: 독과 마비를 허물째 벗어 던졌다. 2회합 동안 모든 능력 +20%.
 CombatSkill/Name/HRS_Y3M_Geumseom_3,金蟾解殻,금섬해각
-CombatSkill/Desc/HRS_Y3M_Geumseom_3,金蟾解殻：毒と麻痺を殻ごと脱ぎ捨てた。2回合の間、全能力+30%。,금섬해각: 독과 마비를 허물째 벗어 던졌다. 2회합 동안 모든 능력 +30%.
+CombatSkill/Desc/HRS_Y3M_Geumseom_3,金蟾解殻：毒と麻痺を殻ごと脱ぎ捨てた。2ターンの間、全能力+30%。,금섬해각: 독과 마비를 허물째 벗어 던졌다. 2회합 동안 모든 능력 +30%.
 CombatSkill/Name/HRS_Y3M_Geumseom_4,金蟾解殻,금섬해각
-CombatSkill/Desc/HRS_Y3M_Geumseom_4,金蟾解殻：毒と麻痺を殻ごと脱ぎ捨てた。2回合の間、全能力+40%。,금섬해각: 독과 마비를 허물째 벗어 던졌다. 2회합 동안 모든 능력 +40%.
+CombatSkill/Desc/HRS_Y3M_Geumseom_4,金蟾解殻：毒と麻痺を殻ごと脱ぎ捨てた。2ターンの間、全能力+40%。,금섬해각: 독과 마비를 허물째 벗어 던졌다. 2회합 동안 모든 능력 +40%.
 CombatSkill/Name/HRS_Y3M_Geumseom_5,金蟾解殻,금섬해각
-CombatSkill/Desc/HRS_Y3M_Geumseom_5,金蟾解殻：毒と麻痺を殻ごと脱ぎ捨てた。2回合の間、全能力+50%。,금섬해각: 독과 마비를 허물째 벗어 던졌다. 2회합 동안 모든 능력 +50%.
+CombatSkill/Desc/HRS_Y3M_Geumseom_5,金蟾解殻：毒と麻痺を殻ごと脱ぎ捨てた。2ターンの間、全能力+50%。,금섬해각: 독과 마비를 허물째 벗어 던졌다. 2회합 동안 모든 능력 +50%.
 CombatSkill/Name/HRS_Y3M_Geumseom_6,金蟾解殻,금섬해각
-CombatSkill/Desc/HRS_Y3M_Geumseom_6,金蟾解殻：毒と麻痺を殻ごと脱ぎ捨てた。2回合の間、全能力+60%。,금섬해각: 독과 마비를 허물째 벗어 던졌다. 2회합 동안 모든 능력 +60%.
+CombatSkill/Desc/HRS_Y3M_Geumseom_6,金蟾解殻：毒と麻痺を殻ごと脱ぎ捨てた。2ターンの間、全能力+60%。,금섬해각: 독과 마비를 허물째 벗어 던졌다. 2회합 동안 모든 능력 +60%.
 CombatSkill/Name/HRS_Y3M_Geumseom_7,金蟾解殻,금섬해각
-CombatSkill/Desc/HRS_Y3M_Geumseom_7,金蟾解殻：毒と麻痺を殻ごと脱ぎ捨てた。2回合の間、全能力+70%。,금섬해각: 독과 마비를 허물째 벗어 던졌다. 2회합 동안 모든 능력 +70%.
+CombatSkill/Desc/HRS_Y3M_Geumseom_7,金蟾解殻：毒と麻痺を殻ごと脱ぎ捨てた。2ターンの間、全能力+70%。,금섬해각: 독과 마비를 허물째 벗어 던졌다. 2회합 동안 모든 능력 +70%.
 CombatSkill/Name/HRS_Y3M_Geumseom_8,金蟾解殻,금섬해각
-CombatSkill/Desc/HRS_Y3M_Geumseom_8,金蟾解殻：毒と麻痺を殻ごと脱ぎ捨てた。2回合の間、全能力+80%。,금섬해각: 독과 마비를 허물째 벗어 던졌다. 2회합 동안 모든 능력 +80%.
+CombatSkill/Desc/HRS_Y3M_Geumseom_8,金蟾解殻：毒と麻痺を殻ごと脱ぎ捨てた。2ターンの間、全能力+80%。,금섬해각: 독과 마비를 허물째 벗어 던졌다. 2회합 동안 모든 능력 +80%.
 CombatSkill/Name/HRS_Y3M_Geumseom_9,金蟾解殻,금섬해각
-CombatSkill/Desc/HRS_Y3M_Geumseom_9,金蟾解殻：毒と麻痺を殻ごと脱ぎ捨てた。2回合の間、全能力+90%。,금섬해각: 독과 마비를 허물째 벗어 던졌다. 2회합 동안 모든 능력 +90%.
+CombatSkill/Desc/HRS_Y3M_Geumseom_9,金蟾解殻：毒と麻痺を殻ごと脱ぎ捨てた。2ターンの間、全能力+90%。,금섬해각: 독과 마비를 허물째 벗어 던졌다. 2회합 동안 모든 능력 +90%.
 CombatSkill/Name/HRS_Y3M_Geumseom_10,金蟾解殻,금섬해각
-CombatSkill/Desc/HRS_Y3M_Geumseom_10,金蟾解殻：毒と麻痺を殻ごと脱ぎ捨てた。2回合の間、全能力+100%。,금섬해각: 독과 마비를 허물째 벗어 던졌다. 2회합 동안 모든 능력 +100%.
+CombatSkill/Desc/HRS_Y3M_Geumseom_10,金蟾解殻：毒と麻痺を殻ごと脱ぎ捨てた。2ターンの間、全能力+100%。,금섬해각: 독과 마비를 허물째 벗어 던졌다. 2회합 동안 모든 능력 +100%.
 CombatSkill/Name/HRS_Y3M_Wangryak_1,西夏王略 Lv1,서하왕략 Lv1
 CombatSkill/Desc/HRS_Y3M_Wangryak_1,西夏王略：西夏王家の軍略。戦術Lv1。,서하왕략: 서하 왕가의 군략. 전술 Lv1.
 CombatSkill/Name/HRS_Y3M_Wangryak_2,西夏王略 Lv2,서하왕략 Lv2
@@ -23369,13 +23369,13 @@ CombatSkill/Desc/HRS_Y3M_Wangryak_8,西夏王略：西夏王家の軍略。戦�
 CombatSkill/Name/HRS_Y3M_Wangryak_9,西夏王略 Lv9,서하왕략 Lv9
 CombatSkill/Desc/HRS_Y3M_Wangryak_9,西夏王略：西夏王家の軍略。戦術Lv9。,서하왕략: 서하 왕가의 군략. 전술 Lv9.
 CombatSkill/Name/HRS_Y3M_Seoyeorim,徐如林,서여림
-CombatSkill/Desc/HRS_Y3M_Seoyeorim,徐如林：技能「戦術」の等級に応じて、毎回合追加の気力を得る。,서여림: 기능 「전술」 등급에 따라 매 회합 추가 기력을 얻는다.
+CombatSkill/Desc/HRS_Y3M_Seoyeorim,徐如林：技能「戦術」の等級に応じて、毎ターン追加の気力を得る。,서여림: 기능 「전술」 등급에 따라 매 회합 추가 기력을 얻는다.
 CombatSkill/Name/HRS_Y3M_Face_Tancheon,呑天吸元,탄천흡원
-CombatSkill/Desc/HRS_Y3M_Face_Tancheon,呑天吸元：相手の直前の連撃数×10の気力を奪い、連撃数が2以上ならこの回合のダメージがその倍率（最大3倍）になる。,"탄천흡원: 상대의 직전 연격수×10만큼 기력을 빼앗고, 연격수가 2 이상이면 이번 회합 피해가 그 배율(최대 3배)이 된다."
+CombatSkill/Desc/HRS_Y3M_Face_Tancheon,呑天吸元：相手の直前の連撃数×10の気力を奪い、連撃数が2以上ならこのターンのダメージがその倍率（最大3倍）になる。,"탄천흡원: 상대의 직전 연격수×10만큼 기력을 빼앗고, 연격수가 2 이상이면 이번 회합 피해가 그 배율(최대 3배)이 된다."
 CombatSkill/Name/HRS_Y3M_Face_Janhon,残魂揺動,잔혼요동
 CombatSkill/Desc/HRS_Y3M_Face_Janhon,残魂揺動：殻の内に残る魂が揺らぎ、自ら力尽きる。,잔혼요동: 껍데기 속 남은 혼이 요동쳐 스스로 탈진한다.
 CombatSkill/Name/HRS_Y3M_Face_Geumseom,金蟾解殻,금섬해각
-CombatSkill/Desc/HRS_Y3M_Face_Geumseom,金蟾解殻：金色の蟾蜍が脱皮するように毒と麻痺を脱ぎ捨て、脱いだ分だけ2回合の間、全能力が上がる。,"금섬해각: 금두꺼비가 허물을 풀듯 독과 마비를 벗어 던지고, 벗은 만큼 2회합 동안 모든 능력이 오른다."
+CombatSkill/Desc/HRS_Y3M_Face_Geumseom,金蟾解殻：金色の蟾蜍が脱皮するように毒と麻痺を脱ぎ捨て、脱いだ分だけ2ターンの間、全能力が上がる。,"금섬해각: 금두꺼비가 허물을 풀듯 독과 마비를 벗어 던지고, 벗은 만큼 2회합 동안 모든 능력이 오른다."
 CombatSkill/Name/HRS_Y3M_Face_Wangryak,西夏王略,서하왕략
 CombatSkill/Desc/HRS_Y3M_Face_Wangryak,西夏王略：西夏王家の軍略により、戦術等級が1上がる。,서하왕략: 서하 왕가의 군략으로 전술 등급이 1 오른다.
 CombatSkill/Name/HRS_Y3M_Face_Donghon,同魂金蛇,동혼금사
@@ -24007,7 +24007,7 @@ Story/D_HRS_Y3M_RD_078,"富豪も乞食も、美形も醜男も、
 Story/D_HRS_Y3M_RD_079,……,……
 Story/D_HRS_Y3M_RD_080,{size=40}勝手なことを抜かすな！{/size},{size=40}함부로 말하지 마!{/size}
 Story/D_HRS_Y3M_RD_081,"何度見ても吐き気のする醜さだ。
-生きていること自体が、この世への冒瀆だな。","다시 봐도 더럽게 못생겼군.
+生きていること自体が、この世への冒涜だな。","다시 봐도 더럽게 못생겼군.
 살아 있는 것 자체가 곧 이 세상에 대한 모욕이겠구나."
 Story/D_HRS_Y3M_RD_082,徐兄、こいつを始末すれば世直しで名声も上がりますな？,"서 형, 이놈을 해치우면, 세상을 이롭게 한 공로로 명성이 올라가지 않겠소?"
 Story/D_HRS_Y3M_RD_083,"愚かなクズめ、最初から貴様は独りだ。
@@ -26734,7 +26734,7 @@ Library/Desc/10943,"あなたは手を貸してくれた者を傷つけ、
 その姉の手によってあえなく殺された。","당신은 당신을 도와준 이에게 상처를 주었고,
 그녀의 언니에게 그대로 살해당했다."
 CombatSkill/Name/HRS_Support_902,銀蛇公子,은사공자
-CombatSkill/Desc/HRS_Support_902,銀蛇公子《銀蛇気縛》：3回合ごとに相手の気力を大量に削り、毒と麻痺の値を上昇させる。,"은사공자《은사기박》: 상대의 기력을 세턴마다 대량으로 깎으며, 독과 마비 수치를 올린다."
+CombatSkill/Desc/HRS_Support_902,銀蛇公子《銀蛇気縛》：3ターンごとに相手の気力を大量に削り、毒と麻痺の値を上昇させる。,"은사공자《은사기박》: 상대의 기력을 세턴마다 대량으로 깎으며, 독과 마비 수치를 올린다."
 Story/D_HRS_Y4C_LEAVE_001,趙活、準備できたわ。,"조활, 준비됐어."
 Story/D_HRS_Y4C_LEAVE_002,あれ、荷物は？ 全部まとめたのか？,"어라, 짐은? 다 챙긴 거야?"
 Story/D_HRS_Y4C_LEAVE_003,まあね。留学してた時もこうだったし、唐門に初めて来た時もそうだったでしょ。,"뭐. 유학 다닐 때도 이랬고, 당문에 처음 왔을 때도 이랬는걸."
@@ -27835,7 +27835,7 @@ Story/N_HRS_S0802_E_WIN,"あなたは相手の隙を突き、肋骨を痛めた�
 彼は「さすが唐門の連中だ」と舌打ちすると、休みに戻っていった。","당신은 상대의 약점을 노려 갈비뼈가 상한 은사공자를 이겼다!
 그는 과연 당문 놈이라며 혀를 차고는 쉬러 돌아갔다."
 CombatSkill/Name/HRS_Y4_DREAM_Yosa,妖蛇幻相,요사환상
-CombatSkill/Desc/HRS_Y4_DREAM_Yosa,妖蛇幻相：蛇が脱皮するように貌を変える。毎回合ランダムで呑天吸元、金蟾解殻、西夏王略、同魂金蛇のいずれかを繰り出す。,"요사환상: 뱀이 허물을 벗듯 얼굴을 바꾼다. 매 회합 무작위로 탄천흡원, 금섬해각, 서하왕략, 동혼금사 중 하나를 펼친다."
+CombatSkill/Desc/HRS_Y4_DREAM_Yosa,妖蛇幻相：蛇が脱皮するように貌を変える。毎ターンランダムで呑天吸元、金蟾解殻、西夏王略、同魂金蛇のいずれかを繰り出す。,"요사환상: 뱀이 허물을 벗듯 얼굴을 바꾼다. 매 회합 무작위로 탄천흡원, 금섬해각, 서하왕략, 동혼금사 중 하나를 펼친다."
 LegendInfo/HRS_LG_Y1M5_001,"この日、あなたは鼻歌まじりに厨房を掃いていた。厨房はなぜか泥だらけの足跡でいっぱいだったが、犯人はすぐに見つかった。
 
 泥まみれの靴のまま踏み込んできた大師兄と鉢合わせ、二人は顔を合わせるなり口喧嘩を始めた。唐門では日に何度も見られるお馴染みの光景だった。","이날 당신은 콧노래를 부르며 부엌을 쓸고 있었다. 부엌은 무슨 일인지 흙 묻은 발자국으로 가득했고, 당신은 곧바로 그 범인을 찾을 수 있었다.
@@ -28567,7 +28567,7 @@ Story/T_HRS_TH_RECALL_28B,"そのすべてがあたしの思い出となり、
 하지만, 더는 안 돼. 내가 너의 조각이 되기 전에,
 이 모든 이야기에는 종지부가 필요하지."
 CombatSkill/Name/HRS_Y4_SURA_H,夏霊犀,하령서
-CombatSkill/Desc/HRS_Y4_SURA_H,夏霊犀《同魂蛇》：毎回合、相手に中程度の麻痺蓄積ダメージを与える。,하령서《동혼사》: 매 회합 상대에게 중간 정도의 마비 축적 피해를 입힌다.
+CombatSkill/Desc/HRS_Y4_SURA_H,夏霊犀《同魂蛇》：毎ターン、相手に中程度の麻痺蓄積ダメージを与える。,하령서《동혼사》: 매 회합 상대에게 중간 정도의 마비 축적 피해를 입힌다.
 Story/D_HRS_Y2M5_001_SF,阿活、いるか？,"아활, 있어?"
 Story/D_HRS_Y2M5_002_SF,ああ、阿笙か。どうしたんだ？,"아, 아생, 무슨 일이야?"
 Story/D_HRS_Y2M5_003_SF,教えを請いに来たんだ。今日暇なら、俺に女心を教えてくれ。,"가르침을 청하러 왔어. 오늘 한가하면, 나한테 여자를 좀 알려 줘."
@@ -29512,10 +29512,10 @@ PlayerTalent/Desc/825219,"[決闘]
 境界2以上の時、防御が蚩尤霧に変化","[결투]
 축기가 2 이상일 때, 맞을 준비가 치우무로 변화"
 CombatSkill/Name/HRS_WL_ChiyouFog_1,蚩尤霧,치우무
-CombatSkill/Desc/HRS_WL_ChiyouFog_1,境界2以上の時、防御が蚩尤霧に変化する。気力を20消費して高確率で攻撃を回避し、今回の戦闘中、相手の抗毒・抗麻を30下げる（累積可能）。相手が攻撃に成功すると元に戻る。,"축기가 2 이상일 때, 맞을 준비가 치우무로 변화한다. 기력 20을 소모하며 공격을 높은 확률로 회피하고, 이번 전투 동안 상대의 항독, 항마를 30 깎는다(누적 가능). 상대가 공격에 성공하면 원래대로 돌아온다."
+CombatSkill/Desc/HRS_WL_ChiyouFog_1,境界2以上の時、防御が蚩尤霧に変化する。気力を20消費して高確率で攻撃を回避し、今回の戦闘中、相手の対毒・対麻痺を30下げる（累積可能）。相手が攻撃に成功すると元に戻る。,"축기가 2 이상일 때, 맞을 준비가 치우무로 변화한다. 기력 20을 소모하며 공격을 높은 확률로 회피하고, 이번 전투 동안 상대의 항독, 항마를 30 깎는다(누적 가능). 상대가 공격에 성공하면 원래대로 돌아온다."
 CombatAction/HRS_WL_chiyou,蚩尤霧,치우무
 CombatSkill/Name/HRS_WL_ChiyouFogDebuff,蚩尤霧,치우무
-CombatSkill/Desc/HRS_WL_ChiyouFogDebuff,蚩尤霧の霧に包まれ、抗毒・抗麻が下がった。攻撃に成功すると元に戻る。,치우무의 안개에 휩싸여 항독·항마가 깎였다. 공격에 성공하면 원래대로 돌아온다.
+CombatSkill/Desc/HRS_WL_ChiyouFogDebuff,蚩尤霧の霧に包まれ、対毒・対麻痺が下がった。攻撃に成功すると元に戻る。,치우무의 안개에 휩싸여 항독·항마가 깎였다. 공격에 성공하면 원래대로 돌아온다.
 Story/D_HRS_Y3_MANSU_001,霊犀、こっちだ。,령서야. 이쪽이야.
 Story/D_HRS_Y3_MANSU_002,……,……
 Story/D_HRS_Y3_MANSU_003,なるほど……このお方が……,그렇군…… 이분께서……
@@ -29919,12 +29919,12 @@ Equip/Desc/Poison_825231,"夏霊犀が唐門の毒と香を、万仙血の儀式
 정해진 형(形)이 없어, 바르면 독이 되고 피우면 향이 되며, 침에 먹이면 고(蠱)처럼 스며들고,
 이 독은 당신의 의도를 따라갈 것이다."
 CombatSkill/Name/HRS_MH_Cheonbyeon_1,忘形千変散,망형천변산
-CombatSkill/Desc/HRS_MH_Cheonbyeon_1,忘形千変散：毒・麻痺の蓄積値を与える際、相手の抗毒と抗麻のうち低い方の蓄積値が30%増加する。等しい場合は両方増加する。,"망형천변산: 독·마비 축적치를 유발할 때, 상대의 항독과 항마 중 낮은 쪽의 축적치가 30% 증가한다. 둘이 같으면 모두 증가한다."
+CombatSkill/Desc/HRS_MH_Cheonbyeon_1,忘形千変散：毒・麻痺の蓄積値を与える際、相手の対毒と対麻痺のうち低い方の蓄積値が30%増加する。等しい場合は両方増加する。,"망형천변산: 독·마비 축적치를 유발할 때, 상대의 항독과 항마 중 낮은 쪽의 축적치가 30% 증가한다. 둘이 같으면 모두 증가한다."
 UpgradeItemRelationDesc/HRS_MH_Skill,機能：忘形千変散,기능: 망형천변산
 PlayerTalent/Name/HRS_MH_Cheonbyeon,忘形千変散,망형천변산
 PlayerTalent/Name/825222,忘形千変散,망형천변산
 PlayerTalent/Desc/825222,"[決闘]
-毒・麻痺の蓄積値を与える際、相手の抗毒と抗麻のうち低い方の蓄積値が30%増加する。","[결투]
+毒・麻痺の蓄積値を与える際、相手の対毒と対麻痺のうち低い方の蓄積値が30%増加する。","[결투]
 독·마비 축적치를 유발할 때, 상대의 항독과 항마 중 낮은 쪽의 축적치가 30% 증가한다."
 Story/D_HRS_Y2M1_001,ふう……今日も掃除が終わらないな。,후우…… 오늘도 청소가 끝나질 않네.
 Story/T_HRS_Y2M1_002,ん……？　この気配は？,음……? 이 느낌은?
