@@ -1,6 +1,6 @@
 # 夏靈犀非官方更新模組
 
-![夏靈犀非官方更新模組](site/readme-banner.ko.jpg)
+![夏靈犀非官方更新模組](site/readme-banner.zh-TW.jpg)
 
 [한국어](README.md) | [简体中文](README.zh-CN.md) | **繁體中文** | [日本語](README.ja.md)
 
