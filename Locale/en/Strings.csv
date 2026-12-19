@@ -7945,7 +7945,7 @@ Story/D_HRS_LESSON_FOOD_YZ_213,,"뭐, 나름 재밌는 경험이긴 했…… �
 빨리 돌아가서 물이나 좀 먹어야겠어."
 Story/N_HRS_LESSON_FOOD_YZ_214,,"당신과 하령서는 접대소로 돌아오자마자 물부터 들이켰다.
 저녁 내내 맛집을 찾아 헤매고 텁텁한 보존식을 삼켰으니, 맹물 한 바가지가 그리 달 수 없었다."
-Story/O_HRS_FOOD_PIG_TAIL,,"돼지 꼬리 (심상 +40, 단합 +3)"
+Story/O_HRS_FOOD_PIG_TAIL,,돼지 꼬리
 Story/N_HRS_FOOD_PIG_TAIL,,돼지 꼬리를 요리해 먹었다. 심상 +40 · 단합 +3
 Story/N_HRS_TH_TALBAEK_0032,,"당신은 오늘도 보물찾기라는 막막함을 가지고 탈백봉을 올라왔다.
 마침 바둑을 두려는데, 하령서가 따라와 아무것도 모르면서 훈수를 두기 시작했다."
@@ -16796,7 +16796,7 @@ Consume/Desc/825230,,"금섬낭자 이령이 전수한 처방으로 빚은 환�
 Misc/Name/825219,,이령의 속옷
 Misc/Title/825219,,이령의 속옷
 Misc/Desc/825219,,이령에게 받은 속옷. 휴식할 때 사용하면 심상이 회복되지만 도덕이 떨어진다. 사용해도 사라지지 않는다.
-Story/O_HRS_ILING_UNDERWEAR_USE,,이령의 속옷 (심상 +40 · 도덕 -1 · 사용 후 유지)
+Story/O_HRS_ILING_UNDERWEAR_USE,,이령의 속옷
 Story/D_HRS_WL_YONGCHU_WALK_TOGETHER,,"당신은 오늘도 사람들의 눈총을 피해 용추의 외곽을 산책했다.
 그러나 사람들과 어울리지 못하는 이는 당신뿐이 아니었고,
 하령서도 자신을 피하는 사람들을 피해 용추 근처를 산책하고 있었다.
